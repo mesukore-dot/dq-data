@@ -1,0 +1,48 @@
+{
+  "id": "5B12E0006",
+  "name": "ダークファンタズマ",
+  "furigana": "だーくふぁんたずま",
+  "english_name": "Shadeshifter",
+  "page_url": "https://dqfan527.xsrv.jp/2023/04/18/darkfantazuma/",
+  "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ダークファンタズマ.webp",
+  "monster_family": "ほのおのせんし族",
+  "search_keywords": [
+    "Shadeshifter",
+    "公式イラストあり"
+  ],
+  "first_appearance": "DQMSL",
+  "appearances": [
+    "DQ10",
+    "DQ11",
+    "DQMSL",
+    "MSP",
+    "TACT"
+  ],
+  "main_family": "エレメント系",
+  "sub_family": "-",
+  "other_families": [],
+  "release_date": "2015年1月31日",
+  "related_items": [],
+  "related_characters": [],
+  "zukan_no": "No.00702",
+  "prev_id": "5B12E0005",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2023/06/10/gold-man-dq3/",
+  "next_id": "5B13Z0001",
+  "next_page_url": "https://dqfan527.xsrv.jp/2023/11/30/grotwyrm/",
+  "color_variants": [
+    {
+      "id": "3D12E0004",
+      "name": "ほのおのせんし",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ほのおのせんし.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/07/29/honoonosenshi/"
+    },
+    {
+      "id": "4C12E0007",
+      "name": "ブリザードマン",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ブリザードマン.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/05/02/blizzard-man/"
+    }
+  ],
+  "related_items_details": [],
+  "related_characters_details": []
+}
