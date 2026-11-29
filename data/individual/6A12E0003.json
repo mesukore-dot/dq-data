@@ -1,0 +1,72 @@
+{
+  "id": "6A12E0003",
+  "name": "マネマネ",
+  "furigana": "まねまね",
+  "english_name": "Float-o-copier",
+  "page_url": "https://dqfan527.xsrv.jp/2023/07/29/manemane/",
+  "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/マネマネ.webp",
+  "monster_family": "メラゴースト族",
+  "search_keywords": [
+    "Float-o-copier",
+    "公式イラストあり"
+  ],
+  "first_appearance": "DQ4",
+  "appearances": [
+    "DQ4",
+    "DQ4_PS",
+    "DQM1",
+    "DQM1_3DS",
+    "DQM1_SP",
+    "DQM2",
+    "DQM2_3DS",
+    "DQM2_SP",
+    "DQM3",
+    "FTR1",
+    "FTR2",
+    "DQSW",
+    "DQH2",
+    "DQMB",
+    "MSP",
+    "RIV",
+    "KSKS"
+  ],
+  "main_family": "エレメント系",
+  "sub_family": "-",
+  "other_families": [],
+  "release_date": "1990年2月11日",
+  "related_items": [],
+  "related_characters": [],
+  "zukan_no": "No.00794",
+  "prev_id": "6A12E0002",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2023/06/10/dars-gizumo/",
+  "next_id": "6A13Z0001",
+  "next_page_url": "https://dqfan527.xsrv.jp/2024/05/31/drakenstein/",
+  "color_variants": [
+    {
+      "id": "1F12E0004",
+      "name": "メラゴースト",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/メラゴースト.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/07/29/mera-ghost/"
+    },
+    {
+      "id": "2E12E0003",
+      "name": "さまようたましい",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/さまようたましい.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/07/29/samayoutamashi/"
+    },
+    {
+      "id": "4C12E0004",
+      "name": "亡者のひとだま",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/亡者のひとだま.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2024/10/26/dead-mans-soul/"
+    },
+    {
+      "id": "5B12E0004",
+      "name": "ドルマージュ",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ドルマージュ.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/11/30/dolma-ju/"
+    }
+  ],
+  "related_items_details": [],
+  "related_characters_details": []
+}
