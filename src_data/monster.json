@@ -38,6 +38,73 @@
     "related_characters": []
   },
   {
+    "id": "5B12E0006",
+    "name": "ダークファンタズマ",
+    "furigana": "だーくふぁんたずま",
+    "english_name": "Shadeshifter",
+    "page_url": "https://dqfan527.xsrv.jp/2023/04/18/darkfantazuma/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ダークファンタズマ.webp",
+    "monster_family": "ほのおのせんし族",
+    "search_keywords": ["Shadeshifter","公式イラストあり"],
+    "first_appearance": "DQMSL",
+    "appearances": [
+      "DQ10","DQ11",
+      "DQMSL","MSP","TACT"
+    ],
+    "main_family": "エレメント系",
+    "sub_family": "-",
+    "other_families": [],
+    "release_date": "2015年1月31日",
+    "related_items": [],
+    "related_characters": []
+  },
+  {
+    "id": "4C12E0007",
+    "name": "ブリザードマン",
+    "furigana": "ぶりざーどまん",
+    "english_name": "Blizzybody",
+    "page_url": "https://dqfan527.xsrv.jp/2023/05/02/blizzard-man/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ブリザードマン.webp",
+    "monster_family": "ほのおのせんし族",
+    "search_keywords": ["Blizzybody","氷・雪","公式イラストあり"],
+    "first_appearance": "DQ4",
+    "appearances": [
+      "DQ4","DQ4_PS","DQ5","DQ5_PS2","DQ5_DS","DQ10","DQ11",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQMJ2_P",
+      "DQMB",
+      "DQMSL","MSP","STAR","WALK","TACT"
+    ],
+    "main_family": "エレメント系",
+    "sub_family": "氷・雪",
+    "other_families": [],
+    "release_date": "1990年2月11日",
+    "related_items": [],
+    "related_characters": []
+  },
+  {
+    "id": "3D12E0004",
+    "name": "ほのおのせんし",
+    "furigana": "ほのおのせんし",
+    "english_name": "Flamethrower",
+    "page_url": "https://dqfan527.xsrv.jp/2023/07/29/honoonosenshi/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ほのおのせんし.webp",
+    "monster_family": "ほのおのせんし族",
+    "search_keywords": ["Flamethrower","炎・マグマ","公式イラストあり"],
+    "first_appearance": "DQ4",
+    "appearances": [
+      "DQ4","DQ4_PS","DQ5","DQ5_PS2","DQ5_DS","DQ10","DQ11",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQMJ2_P",
+      "DQMB",
+      "DQMSL","MSP","STAR","RIV","WALK","TACT","KSKS","DQSG"
+    ],
+    "main_family": "エレメント系",
+    "sub_family": "炎・マグマ",
+    "other_families": [],
+    "release_date": "1990年2月11日",
+    "related_items": [],
+    "related_characters": []
+  },
+  {
     "id": "4C12E0006",
     "name": "レッドサイクロン",
     "furigana": "れっどさいくろん",
@@ -45,7 +112,7 @@
     "page_url": "https://dqfan527.xsrv.jp/2023/07/29/red-cyclone/",
     "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/レッドサイクロン.webp",
     "monster_family": "かまいたち族",
-    "search_keywords": ["Whirly girly","公式イラストあり"],
+    "search_keywords": ["Whirly girly","公式イラスト待機中"],
     "first_appearance": "DQ4",
     "appearances": [
       "DQ4","DQ4_PS","DQ9","DQ11",
