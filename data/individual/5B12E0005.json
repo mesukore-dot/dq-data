@@ -1,0 +1,50 @@
+{
+  "id": "5B12E0005",
+  "name": "おうごんまじん",
+  "furigana": "おうごんまじん",
+  "english_name": "Gold Digger",
+  "page_url": "https://dqfan527.xsrv.jp/2023/06/10/gold-man-dq3/",
+  "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/おうごんまじん.webp",
+  "monster_family": "ようがんまじん族",
+  "search_keywords": [
+    "Gold Digger",
+    "ゴールドマン",
+    "ごーるどまん",
+    "公式イラストあり"
+  ],
+  "first_appearance": "DQ3",
+  "appearances": [
+    "DQ2_HD2D",
+    "DQ3",
+    "DQ3_SFC",
+    "DQ3_GBC",
+    "DQ3_HD2D"
+  ],
+  "main_family": "エレメント系",
+  "sub_family": "-",
+  "other_families": [],
+  "release_date": "1988年2月10日",
+  "related_items": [],
+  "related_characters": [],
+  "zukan_no": "No.00699",
+  "prev_id": "5B12E0004",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2023/11/30/dolma-ju/",
+  "next_id": "5B13Z0001",
+  "next_page_url": "https://dqfan527.xsrv.jp/2023/11/30/grotwyrm/",
+  "color_variants": [
+    {
+      "id": "4C12E0003",
+      "name": "ようがんまじん",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ようがんまじん.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/06/09/heat-gizumo/"
+    },
+    {
+      "id": "5B12E0003",
+      "name": "ひょうがまじん",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ひょうがまじん.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/06/10/frost-gizumo/"
+    }
+  ],
+  "related_items_details": [],
+  "related_characters_details": []
+}
