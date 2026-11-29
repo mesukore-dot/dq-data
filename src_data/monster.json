@@ -38,6 +38,71 @@
     "related_characters": []
   },
   {
+    "id": "6A13Z0015",
+    "name": "妖剣士オーレン",
+    "furigana": "ようけんしおーれん",
+    "english_name": "Oren Wraithblade",
+    "page_url": "https://dqfan527.xsrv.jp/2024/08/25/oren-wraithblade/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/妖剣士オーレン.webp",
+    "monster_family": "妖剣士オーレン族",
+    "search_keywords": ["Oren Wraithblade","ボス","公式イラストあり"],
+    "first_appearance": "DQ10",
+    "appearances": [
+      "DQ10","DQ10_OFF",
+      "DQM2_3DS","DQM2_SP","DQMJ3","DQMJ3_P",
+      "DQBS","XB",
+      "DQMSL","MSP","STAR","RIV","TACT"
+    ],
+    "main_family": "ゾンビ系",
+    "sub_family": "-",
+    "other_families": [],
+    "release_date": "2012年8月2日",
+    "related_items": [],
+    "related_characters": []
+  },
+  {
+    "id": "5B13Z0024",
+    "name": "バイキングソウル",
+    "furigana": "ばいきんぐそうる",
+    "english_name": "Viking Soul",
+    "page_url": "https://dqfan527.xsrv.jp/2023/05/25/viking-soul/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/バイキングソウル.webp",
+    "monster_family": "ぼうれい剣士族",
+    "search_keywords": ["Viking Soul","公式イラストあり"],
+    "first_appearance": "DQ10",
+    "appearances": [
+      "DQ10","DQ10_OFF",
+      "RIV","TACT"
+    ],
+    "main_family": "ゾンビ系",
+    "sub_family": "-",
+    "other_families": [],
+    "release_date": "2012年8月2日",
+    "related_items": [],
+    "related_characters": []
+  },
+  {
+    "id": "5B13Z0023",
+    "name": "シルバーマント",
+    "furigana": "しるばーまんと",
+    "english_name": "Silver cloak",
+    "page_url": "https://dqfan527.xsrv.jp/2025/01/22/silver-cloak/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/シルバーマント.webp",
+    "monster_family": "ぼうれい剣士族",
+    "search_keywords": ["Silver cloak","公式イラストあり"],
+    "first_appearance": "DQ10",
+    "appearances": [
+      "DQ10","DQ10_OFF",
+      "DQMSL","MSP","STAR","RIV","TACT"
+    ],
+    "main_family": "ゾンビ系",
+    "sub_family": "-",
+    "other_families": [],
+    "release_date": "2012年8月2日",
+    "related_items": [],
+    "related_characters": []
+  },
+  {
     "id": "2E13Z0007-1",
     "name": "マッドスミス",
     "furigana": "まっどすみす",
