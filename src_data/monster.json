@@ -38,6 +38,68 @@
     "related_characters": []
   },
   {
+    "id": "3D13Z0017",
+    "name": "ダーククラブ",
+    "furigana": "だーくくらぶ",
+    "english_name": "-",
+    "page_url": "https://dqfan527.xsrv.jp/2026/04/18/dark-club/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ダーククラブ.webp",
+    "monster_family": "ダーククラブ族",
+    "search_keywords": ["公式イラストあり"],
+    "first_appearance": "DQM2",
+    "appearances": [
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP"
+    ],
+    "main_family": "ゾンビ系",
+    "sub_family": "-",
+    "other_families": [],
+    "release_date": "1998年9月25日",
+    "related_items": [],
+    "related_characters": []
+  },
+  {
+    "id": "2E13Z0013",
+    "name": "やたがらす",
+    "furigana": "やたがらす",
+    "english_name": "-",
+    "page_url": "https://dqfan527.xsrv.jp/2026/04/18/yatagarasu/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/やたがらす.webp",
+    "monster_family": "やたがらす族",
+    "search_keywords": ["公式イラストあり"],
+    "first_appearance": "DQM2",
+    "appearances": [
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP"
+    ],
+    "main_family": "ゾンビ系",
+    "sub_family": "-",
+    "other_families": [],
+    "release_date": "1998年9月25日",
+    "related_items": [],
+    "related_characters": []
+  },
+  {
+    "id": "7S13Z0005",
+    "name": "月夜の将",
+    "furigana": "つきよのしょう",
+    "english_name": "-",
+    "page_url": "https://dqfan527.xsrv.jp/2023/03/11/tukiyonosyou/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/月夜の将.webp",
+    "monster_family": "妖剣士オーレン族",
+    "search_keywords": ["ボス","公式イラストあり"],
+    "first_appearance": "DQ10",
+    "appearances": [
+      "DQ10",
+      "DQMJ3","DQMJ3_P",
+      "DQMSL","WALK"
+    ],
+    "main_family": "ゾンビ系",
+    "sub_family": "-",
+    "other_families": [],
+    "release_date": "2014年7月24日",
+    "related_items": [],
+    "related_characters": []
+  },
+  {
     "id": "6A13Z0015",
     "name": "妖剣士オーレン",
     "furigana": "ようけんしおーれん",
