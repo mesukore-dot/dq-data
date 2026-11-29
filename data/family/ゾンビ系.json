@@ -700,6 +700,29 @@
     "zukan_no": "No.00235"
   },
   {
+    "id": "2E13Z0013",
+    "name": "やたがらす",
+    "furigana": "やたがらす",
+    "page_url": "https://dqfan527.xsrv.jp/2026/04/18/yatagarasu/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/やたがらす.webp",
+    "search_keywords": [
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQM2",
+    "appearances": [
+      "DQM1",
+      "DQM1_3DS",
+      "DQM1_SP",
+      "DQM2",
+      "DQM2_3DS",
+      "DQM2_SP"
+    ],
+    "main_family": "ゾンビ系",
+    "sub_family": "-",
+    "release_date": "1998年9月25日",
+    "zukan_no": "No.00236"
+  },
+  {
     "id": "3D13Z0001",
     "name": "バンパイア",
     "furigana": "ばんぱいあ",
@@ -723,7 +746,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00388"
+    "zukan_no": "No.00389"
   },
   {
     "id": "3D13Z0002",
@@ -760,7 +783,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1986年5月27日",
-    "zukan_no": "No.00389"
+    "zukan_no": "No.00390"
   },
   {
     "id": "3D13Z0003",
@@ -817,7 +840,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1986年5月27日",
-    "zukan_no": "No.00390"
+    "zukan_no": "No.00391"
   },
   {
     "id": "3D13Z0004",
@@ -850,7 +873,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1986年5月27日",
-    "zukan_no": "No.00391"
+    "zukan_no": "No.00392"
   },
   {
     "id": "3D13Z0005",
@@ -900,7 +923,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00392"
+    "zukan_no": "No.00393"
   },
   {
     "id": "3D13Z0006",
@@ -951,7 +974,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00393"
+    "zukan_no": "No.00394"
   },
   {
     "id": "3D13Z0007",
@@ -981,7 +1004,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00394"
+    "zukan_no": "No.00395"
   },
   {
     "id": "3D13Z0008",
@@ -1030,7 +1053,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00395"
+    "zukan_no": "No.00396"
   },
   {
     "id": "3D13Z0009",
@@ -1057,7 +1080,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00396"
+    "zukan_no": "No.00397"
   },
   {
     "id": "3D13Z0010",
@@ -1095,7 +1118,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00397"
+    "zukan_no": "No.00398"
   },
   {
     "id": "3D13Z0011",
@@ -1119,7 +1142,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00398"
+    "zukan_no": "No.00399"
   },
   {
     "id": "3D13Z0012",
@@ -1144,7 +1167,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00399"
+    "zukan_no": "No.00400"
   },
   {
     "id": "3D13Z0013",
@@ -1174,7 +1197,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00400"
+    "zukan_no": "No.00401"
   },
   {
     "id": "3D13Z0014",
@@ -1194,7 +1217,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2000年8月26日",
-    "zukan_no": "No.00401"
+    "zukan_no": "No.00402"
   },
   {
     "id": "3D13Z0015",
@@ -1233,7 +1256,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2004年11月27日",
-    "zukan_no": "No.00402"
+    "zukan_no": "No.00403"
   },
   {
     "id": "3D13Z0016",
@@ -1275,7 +1298,30 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2004年11月27日",
-    "zukan_no": "No.00403"
+    "zukan_no": "No.00404"
+  },
+  {
+    "id": "3D13Z0017",
+    "name": "ダーククラブ",
+    "furigana": "だーくくらぶ",
+    "page_url": "https://dqfan527.xsrv.jp/2026/04/18/dark-club/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ダーククラブ.webp",
+    "search_keywords": [
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQM2",
+    "appearances": [
+      "DQM1",
+      "DQM1_3DS",
+      "DQM1_SP",
+      "DQM2",
+      "DQM2_3DS",
+      "DQM2_SP"
+    ],
+    "main_family": "ゾンビ系",
+    "sub_family": "-",
+    "release_date": "1998年9月25日",
+    "zukan_no": "No.00405"
   },
   {
     "id": "4C13Z0001",
@@ -1298,7 +1344,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2015年4月30日",
-    "zukan_no": "No.00554"
+    "zukan_no": "No.00556"
   },
   {
     "id": "4C13Z0002",
@@ -1320,7 +1366,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2015年4月30日",
-    "zukan_no": "No.00555"
+    "zukan_no": "No.00557"
   },
   {
     "id": "4C13Z0003",
@@ -1352,7 +1398,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00556"
+    "zukan_no": "No.00558"
   },
   {
     "id": "4C13Z0004",
@@ -1374,7 +1420,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00557"
+    "zukan_no": "No.00559"
   },
   {
     "id": "4C13Z0005",
@@ -1423,7 +1469,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00558"
+    "zukan_no": "No.00560"
   },
   {
     "id": "4C13Z0006",
@@ -1462,7 +1508,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1986年5月27日",
-    "zukan_no": "No.00559"
+    "zukan_no": "No.00561"
   },
   {
     "id": "4C13Z0007",
@@ -1498,7 +1544,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00560"
+    "zukan_no": "No.00562"
   },
   {
     "id": "4C13Z0008",
@@ -1526,7 +1572,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00561"
+    "zukan_no": "No.00563"
   },
   {
     "id": "4C13Z0009",
@@ -1571,7 +1617,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00562"
+    "zukan_no": "No.00564"
   },
   {
     "id": "4C13Z0010",
@@ -1590,7 +1636,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2025年10月30日",
-    "zukan_no": "No.00563"
+    "zukan_no": "No.00565"
   },
   {
     "id": "4C13Z0011",
@@ -1617,7 +1663,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00564"
+    "zukan_no": "No.00566"
   },
   {
     "id": "4C13Z0012",
@@ -1648,7 +1694,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00565"
+    "zukan_no": "No.00567"
   },
   {
     "id": "4C13Z0013",
@@ -1688,7 +1734,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00566"
+    "zukan_no": "No.00568"
   },
   {
     "id": "4C13Z0014",
@@ -1726,7 +1772,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00567"
+    "zukan_no": "No.00569"
   },
   {
     "id": "4C13Z0015",
@@ -1747,7 +1793,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00568"
+    "zukan_no": "No.00570"
   },
   {
     "id": "4C13Z0016",
@@ -1771,7 +1817,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00569"
+    "zukan_no": "No.00571"
   },
   {
     "id": "4C13Z0017",
@@ -1802,7 +1848,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00570"
+    "zukan_no": "No.00572"
   },
   {
     "id": "4C13Z0018",
@@ -1836,7 +1882,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00571"
+    "zukan_no": "No.00573"
   },
   {
     "id": "4C13Z0019",
@@ -1864,7 +1910,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00572"
+    "zukan_no": "No.00574"
   },
   {
     "id": "4C13Z0020",
@@ -1886,7 +1932,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00573"
+    "zukan_no": "No.00575"
   },
   {
     "id": "4C13Z0021",
@@ -1922,7 +1968,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2000年8月26日",
-    "zukan_no": "No.00574"
+    "zukan_no": "No.00576"
   },
   {
     "id": "4C13Z0021-1",
@@ -1941,7 +1987,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2013年2月7日",
-    "zukan_no": "No.00575"
+    "zukan_no": "No.00577"
   },
   {
     "id": "4C13Z0022",
@@ -1966,7 +2012,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2000年8月26日",
-    "zukan_no": "No.00576"
+    "zukan_no": "No.00578"
   },
   {
     "id": "4C13Z0023",
@@ -2003,7 +2049,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2004年11月27日",
-    "zukan_no": "No.00577"
+    "zukan_no": "No.00579"
   },
   {
     "id": "4C13Z0024",
@@ -2036,7 +2082,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2004年11月27日",
-    "zukan_no": "No.00578"
+    "zukan_no": "No.00580"
   },
   {
     "id": "4C13Z0025",
@@ -2063,7 +2109,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2004年11月27日",
-    "zukan_no": "No.00579"
+    "zukan_no": "No.00581"
   },
   {
     "id": "4C13Z0026",
@@ -2097,7 +2143,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2004年11月27日",
-    "zukan_no": "No.00580"
+    "zukan_no": "No.00582"
   },
   {
     "id": "5B13Z0001",
@@ -2126,7 +2172,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2000年8月26日",
-    "zukan_no": "No.00704"
+    "zukan_no": "No.00706"
   },
   {
     "id": "5B13Z0002",
@@ -2150,7 +2196,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00705"
+    "zukan_no": "No.00707"
   },
   {
     "id": "5B13Z0003",
@@ -2190,7 +2236,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00706"
+    "zukan_no": "No.00708"
   },
   {
     "id": "5B13Z0004",
@@ -2235,7 +2281,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1986年5月27日",
-    "zukan_no": "No.00707"
+    "zukan_no": "No.00709"
   },
   {
     "id": "5B13Z0005",
@@ -2284,7 +2330,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00708"
+    "zukan_no": "No.00710"
   },
   {
     "id": "5B13Z0006",
@@ -2303,7 +2349,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2025年10月30日",
-    "zukan_no": "No.00709"
+    "zukan_no": "No.00711"
   },
   {
     "id": "5B13Z0007",
@@ -2321,7 +2367,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2025年10月30日",
-    "zukan_no": "No.00710"
+    "zukan_no": "No.00712"
   },
   {
     "id": "5B13Z0008",
@@ -2352,7 +2398,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00711"
+    "zukan_no": "No.00713"
   },
   {
     "id": "5B13Z0009",
@@ -2399,7 +2445,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00712"
+    "zukan_no": "No.00714"
   },
   {
     "id": "5B13Z0010",
@@ -2425,7 +2471,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00713"
+    "zukan_no": "No.00715"
   },
   {
     "id": "5B13Z0011",
@@ -2452,7 +2498,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00714"
+    "zukan_no": "No.00716"
   },
   {
     "id": "5B13Z0012",
@@ -2478,7 +2524,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00715"
+    "zukan_no": "No.00717"
   },
   {
     "id": "5B13Z0013",
@@ -2511,7 +2557,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00716"
+    "zukan_no": "No.00718"
   },
   {
     "id": "5B13Z0014",
@@ -2536,7 +2582,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00717"
+    "zukan_no": "No.00719"
   },
   {
     "id": "5B13Z0015",
@@ -2556,7 +2602,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00718"
+    "zukan_no": "No.00720"
   },
   {
     "id": "5B13Z0016",
@@ -2576,7 +2622,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00719"
+    "zukan_no": "No.00721"
   },
   {
     "id": "5B13Z0017",
@@ -2600,7 +2646,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00720"
+    "zukan_no": "No.00722"
   },
   {
     "id": "5B13Z0018",
@@ -2633,7 +2679,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2000年8月26日",
-    "zukan_no": "No.00721"
+    "zukan_no": "No.00723"
   },
   {
     "id": "5B13Z0019",
@@ -2654,7 +2700,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2000年8月26日",
-    "zukan_no": "No.00722"
+    "zukan_no": "No.00724"
   },
   {
     "id": "5B13Z0020",
@@ -2674,7 +2720,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2000年8月26日",
-    "zukan_no": "No.00723"
+    "zukan_no": "No.00725"
   },
   {
     "id": "5B13Z0020-1",
@@ -2693,7 +2739,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2013年2月7日",
-    "zukan_no": "No.00724"
+    "zukan_no": "No.00726"
   },
   {
     "id": "5B13Z0021",
@@ -2718,7 +2764,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2004年11月27日",
-    "zukan_no": "No.00725"
+    "zukan_no": "No.00727"
   },
   {
     "id": "5B13Z0022",
@@ -2758,7 +2804,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2004年11月27日",
-    "zukan_no": "No.00726"
+    "zukan_no": "No.00728"
   },
   {
     "id": "5B13Z0023",
@@ -2783,7 +2829,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2012年8月2日",
-    "zukan_no": "No.00727"
+    "zukan_no": "No.00729"
   },
   {
     "id": "5B13Z0024",
@@ -2805,7 +2851,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2012年8月2日",
-    "zukan_no": "No.00728"
+    "zukan_no": "No.00730"
   },
   {
     "id": "6A13Z0001",
@@ -2830,7 +2876,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00809"
+    "zukan_no": "No.00811"
   },
   {
     "id": "6A13Z0002",
@@ -2857,7 +2903,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00810"
+    "zukan_no": "No.00812"
   },
   {
     "id": "6A13Z0003",
@@ -2879,7 +2925,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1996年12月6日",
-    "zukan_no": "No.00811"
+    "zukan_no": "No.00813"
   },
   {
     "id": "6A13Z0004",
@@ -2906,7 +2952,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1996年12月6日",
-    "zukan_no": "No.00812"
+    "zukan_no": "No.00814"
   },
   {
     "id": "6A13Z0005",
@@ -2926,7 +2972,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2024年11月14日",
-    "zukan_no": "No.00813"
+    "zukan_no": "No.00815"
   },
   {
     "id": "6A13Z0006",
@@ -2958,7 +3004,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00814"
+    "zukan_no": "No.00816"
   },
   {
     "id": "6A13Z0007",
@@ -2979,7 +3025,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00815"
+    "zukan_no": "No.00817"
   },
   {
     "id": "6A13Z0008",
@@ -3005,7 +3051,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00816"
+    "zukan_no": "No.00818"
   },
   {
     "id": "6A13Z0009",
@@ -3025,7 +3071,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00817"
+    "zukan_no": "No.00819"
   },
   {
     "id": "6A13Z0010",
@@ -3058,7 +3104,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00818"
+    "zukan_no": "No.00820"
   },
   {
     "id": "6A13Z0011",
@@ -3079,7 +3125,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00819"
+    "zukan_no": "No.00821"
   },
   {
     "id": "6A13Z0012",
@@ -3102,7 +3148,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2009年7月11日",
-    "zukan_no": "No.00820"
+    "zukan_no": "No.00822"
   },
   {
     "id": "6A13Z0013",
@@ -3127,7 +3173,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2000年8月26日",
-    "zukan_no": "No.00821"
+    "zukan_no": "No.00823"
   },
   {
     "id": "6A13Z0014",
@@ -3157,7 +3203,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2009年7月11日",
-    "zukan_no": "No.00822"
+    "zukan_no": "No.00824"
   },
   {
     "id": "6A13Z0015",
@@ -3189,7 +3235,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2012年8月2日",
-    "zukan_no": "No.00823"
+    "zukan_no": "No.00825"
   },
   {
     "id": "7S13Z0001",
@@ -3208,7 +3254,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2025年10月30日",
-    "zukan_no": "No.00878"
+    "zukan_no": "No.00880"
   },
   {
     "id": "7S13Z0002",
@@ -3254,7 +3300,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00879"
+    "zukan_no": "No.00881"
   },
   {
     "id": "7S13Z0003",
@@ -3280,7 +3326,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2000年8月26日",
-    "zukan_no": "No.00880"
+    "zukan_no": "No.00882"
   },
   {
     "id": "7S13Z0004",
@@ -3306,7 +3352,30 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2004年11月27日",
-    "zukan_no": "No.00881"
+    "zukan_no": "No.00883"
+  },
+  {
+    "id": "7S13Z0005",
+    "name": "月夜の将",
+    "furigana": "つきよのしょう",
+    "page_url": "https://dqfan527.xsrv.jp/2023/03/11/tukiyonosyou/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/月夜の将.webp",
+    "search_keywords": [
+      "ボス",
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQ10",
+    "appearances": [
+      "DQ10",
+      "DQMJ3",
+      "DQMJ3_P",
+      "DQMSL",
+      "WALK"
+    ],
+    "main_family": "ゾンビ系",
+    "sub_family": "-",
+    "release_date": "2014年7月24日",
+    "zukan_no": "No.00884"
   },
   {
     "id": "8SS13Z0001",
@@ -3342,7 +3411,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2004年11月27日",
-    "zukan_no": "No.00921"
+    "zukan_no": "No.00924"
   },
   {
     "id": "8SS13Z0002",
@@ -3371,7 +3440,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2017年7月29日",
-    "zukan_no": "No.00922"
+    "zukan_no": "No.00925"
   },
   {
     "id": "8SS13Z0003",
@@ -3412,7 +3481,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00923"
+    "zukan_no": "No.00926"
   },
   {
     "id": "8SS13Z0004",
@@ -3450,7 +3519,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00924"
+    "zukan_no": "No.00927"
   },
   {
     "id": "8SS13Z0005",
@@ -3477,7 +3546,7 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2009年7月11日",
-    "zukan_no": "No.00925"
+    "zukan_no": "No.00928"
   },
   {
     "id": "8SS13Z0005-1",
@@ -3510,6 +3579,6 @@
     "main_family": "ゾンビ系",
     "sub_family": "-",
     "release_date": "2009年7月11日",
-    "zukan_no": "No.00926"
+    "zukan_no": "No.00929"
   }
 ]
