@@ -4856,6 +4856,25 @@
     "zukan_no": "No.00754"
   },
   {
+    "id": "6A01S0022",
+    "name": "スライムハーツ",
+    "furigana": "すらいむはーつ",
+    "page_url": "https://dqfan527.xsrv.jp/2023/10/27/slime-hearts/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/スライムハーツ.webp",
+    "search_keywords": [
+      "宝石",
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQMSL",
+    "appearances": [
+      "DQMSL"
+    ],
+    "main_family": "スライム系",
+    "sub_family": "-",
+    "release_date": "2015年5月18日",
+    "zukan_no": "No.00755"
+  },
+  {
     "id": "7S01S0001",
     "name": "ホミちょ",
     "furigana": "ほみちょ",
@@ -4871,7 +4890,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2024年11月14日",
-    "zukan_no": "No.00830"
+    "zukan_no": "No.00831"
   },
   {
     "id": "7S01S0002",
@@ -4907,7 +4926,7 @@
     "main_family": "スライム系",
     "sub_family": "メタル系",
     "release_date": "2000年8月26日",
-    "zukan_no": "No.00831"
+    "zukan_no": "No.00832"
   },
   {
     "id": "7S01S0003",
@@ -4927,7 +4946,7 @@
     "main_family": "スライム系",
     "sub_family": [],
     "release_date": "2026年6月25日",
-    "zukan_no": "No.00832"
+    "zukan_no": "No.00833"
   },
   {
     "id": "7S01S0004",
@@ -4946,7 +4965,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2021年4月1日",
-    "zukan_no": "No.00833"
+    "zukan_no": "No.00834"
   },
   {
     "id": "7S01S0005",
@@ -4976,7 +4995,7 @@
     "main_family": "スライム系",
     "sub_family": [],
     "release_date": "2001年3月9日",
-    "zukan_no": "No.00834"
+    "zukan_no": "No.00835"
   },
   {
     "id": "7S01S0006",
@@ -5000,7 +5019,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00835"
+    "zukan_no": "No.00836"
   },
   {
     "id": "7S01S0007",
@@ -5022,7 +5041,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2003年3月29日",
-    "zukan_no": "No.00836"
+    "zukan_no": "No.00837"
   },
   {
     "id": "7S01S0008",
@@ -5056,7 +5075,7 @@
     "main_family": "スライム系",
     "sub_family": [],
     "release_date": "2006年12月28日",
-    "zukan_no": "No.00837"
+    "zukan_no": "No.00838"
   },
   {
     "id": "7S01S0009",
@@ -5084,7 +5103,7 @@
     "main_family": "スライム系",
     "sub_family": [],
     "release_date": "2010年4月28日",
-    "zukan_no": "No.00838"
+    "zukan_no": "No.00839"
   },
   {
     "id": "7S01S0010",
@@ -5110,7 +5129,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2010年4月28日",
-    "zukan_no": "No.00839"
+    "zukan_no": "No.00840"
   },
   {
     "id": "7S01S0011",
@@ -5140,7 +5159,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2010年4月28日",
-    "zukan_no": "No.00840"
+    "zukan_no": "No.00841"
   },
   {
     "id": "7S01S0011-1",
@@ -5158,7 +5177,7 @@
     "main_family": "スライム系",
     "sub_family": [],
     "release_date": "2026年10月16日",
-    "zukan_no": "No.00841"
+    "zukan_no": "No.00842"
   },
   {
     "id": "7S01S0012",
@@ -5185,7 +5204,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2011年3月31日",
-    "zukan_no": "No.00842"
+    "zukan_no": "No.00843"
   },
   {
     "id": "7S01S0013",
@@ -5209,7 +5228,7 @@
     "main_family": "スライム系",
     "sub_family": [],
     "release_date": "2011年3月31日",
-    "zukan_no": "No.00843"
+    "zukan_no": "No.00844"
   },
   {
     "id": "7S01S0015",
@@ -5242,7 +5261,7 @@
       "物質系"
     ],
     "release_date": "2005年12月1日",
-    "zukan_no": "No.00844"
+    "zukan_no": "No.00845"
   },
   {
     "id": "7S01S0015-1",
@@ -5263,7 +5282,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2021年2月5日",
-    "zukan_no": "No.00845"
+    "zukan_no": "No.00846"
   },
   {
     "id": "7S01S0016",
@@ -5299,7 +5318,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2008年5月9日",
-    "zukan_no": "No.00846"
+    "zukan_no": "No.00847"
   },
   {
     "id": "7S01S0017",
@@ -5319,7 +5338,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2019年9月12日",
-    "zukan_no": "No.00847"
+    "zukan_no": "No.00848"
   },
   {
     "id": "7S01S0018",
@@ -5338,7 +5357,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2025年11月13日",
-    "zukan_no": "No.00848"
+    "zukan_no": "No.00849"
   },
   {
     "id": "7S01S0019",
@@ -5360,7 +5379,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2014年3月31日",
-    "zukan_no": "No.00849"
+    "zukan_no": "No.00850"
   },
   {
     "id": "7S01S0020",
@@ -5380,7 +5399,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2020年7月16日",
-    "zukan_no": "No.00850"
+    "zukan_no": "No.00851"
   },
   {
     "id": "7S01S0021",
@@ -5403,7 +5422,26 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2015年2月26日",
-    "zukan_no": "No.00851"
+    "zukan_no": "No.00852"
+  },
+  {
+    "id": "7S1S0022",
+    "name": "ルージュスライム",
+    "furigana": "るーじゅすらいむ",
+    "page_url": "https://dqfan527.xsrv.jp/2023/10/27/slime-hearts/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ルージュスライム.webp",
+    "search_keywords": [
+      "宝石",
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQMSL",
+    "appearances": [
+      "DQMSL"
+    ],
+    "main_family": "スライム系",
+    "sub_family": "-",
+    "release_date": "2018年12月31日",
+    "zukan_no": "No.00889"
   },
   {
     "id": "8SS01S0001",
@@ -5422,7 +5460,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2021年11月11日",
-    "zukan_no": "No.00888"
+    "zukan_no": "No.00890"
   },
   {
     "id": "8SS01S0002",
@@ -5474,7 +5512,7 @@
       "ゴールデン"
     ],
     "release_date": "2001年3月9日",
-    "zukan_no": "No.00889"
+    "zukan_no": "No.00891"
   },
   {
     "id": "8SS01S0002-1",
@@ -5492,7 +5530,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2017年12月1日",
-    "zukan_no": "No.00890"
+    "zukan_no": "No.00892"
   },
   {
     "id": "8SS01S0003",
@@ -5518,7 +5556,7 @@
     "main_family": "スライム系",
     "sub_family": [],
     "release_date": "2012年5月31日",
-    "zukan_no": "No.00891"
+    "zukan_no": "No.00893"
   },
   {
     "id": "8SS01S0004",
@@ -5542,7 +5580,7 @@
     "main_family": "スライム系",
     "sub_family": [],
     "release_date": "2012年5月31日",
-    "zukan_no": "No.00892"
+    "zukan_no": "No.00894"
   },
   {
     "id": "8SS01S0005",
@@ -5562,7 +5600,7 @@
     "main_family": "スライム系",
     "sub_family": [],
     "release_date": "2014年2月6日",
-    "zukan_no": "No.00893"
+    "zukan_no": "No.00895"
   },
   {
     "id": "8SS01S0006",
@@ -5589,7 +5627,7 @@
     "main_family": "スライム系",
     "sub_family": [],
     "release_date": "2011年3月31日",
-    "zukan_no": "No.00894"
+    "zukan_no": "No.00896"
   },
   {
     "id": "8SS01S0007",
@@ -5616,7 +5654,7 @@
     "main_family": "スライム系",
     "sub_family": [],
     "release_date": "2011年3月31日",
-    "zukan_no": "No.00895"
+    "zukan_no": "No.00897"
   },
   {
     "id": "8SS01S0008",
@@ -5641,7 +5679,7 @@
     "main_family": "スライム系",
     "sub_family": [],
     "release_date": "2011年3月31日",
-    "zukan_no": "No.00896"
+    "zukan_no": "No.00898"
   },
   {
     "id": "8SS01S0009",
@@ -5661,7 +5699,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2016年3月24日",
-    "zukan_no": "No.00897"
+    "zukan_no": "No.00899"
   },
   {
     "id": "8SS01S0010",
@@ -5684,7 +5722,7 @@
       "？？？系"
     ],
     "release_date": "2016年3月24日",
-    "zukan_no": "No.00898"
+    "zukan_no": "No.00900"
   },
   {
     "id": "8SS01S0011",
@@ -5710,7 +5748,7 @@
     "main_family": "スライム系",
     "sub_family": [],
     "release_date": "2011年3月31日",
-    "zukan_no": "No.00899"
+    "zukan_no": "No.00901"
   },
   {
     "id": "8SS01S0011-A",
@@ -5729,7 +5767,7 @@
     "main_family": "スライム系",
     "sub_family": "メタル系",
     "release_date": "2020年2月5日",
-    "zukan_no": "No.00900"
+    "zukan_no": "No.00902"
   },
   {
     "id": "8SS01S0012",
@@ -5747,7 +5785,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2017年8月11日",
-    "zukan_no": "No.00901"
+    "zukan_no": "No.00903"
   },
   {
     "id": "8SS01S0013",
@@ -5767,7 +5805,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2023年4月13日",
-    "zukan_no": "No.00902"
+    "zukan_no": "No.00904"
   },
   {
     "id": "8SS01S0014",
@@ -5787,7 +5825,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2020年7月16日",
-    "zukan_no": "No.00903"
+    "zukan_no": "No.00905"
   },
   {
     "id": "9X01S0001",
@@ -5810,7 +5848,7 @@
     "main_family": "スライム系",
     "sub_family": [],
     "release_date": "2012年5月31日",
-    "zukan_no": "No.00949"
+    "zukan_no": "No.00951"
   },
   {
     "id": "9X01S0002",
@@ -5837,7 +5875,7 @@
       "メタル系"
     ],
     "release_date": "2014年2月6日",
-    "zukan_no": "No.00950"
+    "zukan_no": "No.00952"
   },
   {
     "id": "CPM-CVS_FM01S0001",
@@ -5862,7 +5900,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2026年12月3日",
-    "zukan_no": "No.00997"
+    "zukan_no": "No.00999"
   },
   {
     "id": "CPM-CVS_LW01S0001",
@@ -5883,7 +5921,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2020年10月27日",
-    "zukan_no": "No.00998"
+    "zukan_no": "No.01000"
   },
   {
     "id": "CPM-DIV01S0001",
@@ -5904,7 +5942,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2021年5月15日",
-    "zukan_no": "No.01001"
+    "zukan_no": "No.01003"
   },
   {
     "id": "CPM-DL_CO01S0001",
@@ -5924,7 +5962,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2022年11月1日",
-    "zukan_no": "No.01002"
+    "zukan_no": "No.01004"
   },
   {
     "id": "CPM-DL_CO01S0002",
@@ -5944,7 +5982,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2025年10月30日",
-    "zukan_no": "No.01003"
+    "zukan_no": "No.01005"
   },
   {
     "id": "CPM-DL_CO01S0003",
@@ -5964,7 +6002,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2022年12月3日",
-    "zukan_no": "No.01004"
+    "zukan_no": "No.01006"
   },
   {
     "id": "CPM-DL_SU01S0001",
@@ -5986,7 +6024,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2026年12月3日",
-    "zukan_no": "No.01010"
+    "zukan_no": "No.01012"
   },
   {
     "id": "CPM-GGL01S0001",
@@ -6007,7 +6045,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2026年4月20日",
-    "zukan_no": "No.01013"
+    "zukan_no": "No.01015"
   },
   {
     "id": "CPM-ISL01S0001",
@@ -6029,7 +6067,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2021年5月15日",
-    "zukan_no": "No.01014"
+    "zukan_no": "No.01016"
   },
   {
     "id": "CPM-ISL01S0002",
@@ -6049,7 +6087,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2021年5月15日",
-    "zukan_no": "No.01015"
+    "zukan_no": "No.01017"
   },
   {
     "id": "CPM-ISL01S0003",
@@ -6070,7 +6108,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2021年5月15日",
-    "zukan_no": "No.01016"
+    "zukan_no": "No.01018"
   },
   {
     "id": "CPM-MAG_VJ01S0001",
@@ -6091,7 +6129,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2014年4月21日",
-    "zukan_no": "No.01018"
+    "zukan_no": "No.01020"
   },
   {
     "id": "CPM-MAG_VJ01S0002",
@@ -6111,7 +6149,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2014年7月18日",
-    "zukan_no": "No.01019"
+    "zukan_no": "No.01021"
   },
   {
     "id": "CPM-QSR_3101S0001",
@@ -6131,7 +6169,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2026年6月1日",
-    "zukan_no": "No.01022"
+    "zukan_no": "No.01024"
   },
   {
     "id": "CPM-QSR_LY01S0001",
@@ -6151,7 +6189,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2026年5月19日",
-    "zukan_no": "No.01023"
+    "zukan_no": "No.01025"
   },
   {
     "id": "CPM-QSR_MC01S0001",
@@ -6173,7 +6211,7 @@
     "main_family": "スライム系",
     "sub_family": [],
     "release_date": "2023年12月1日",
-    "zukan_no": "No.01024"
+    "zukan_no": "No.01026"
   },
   {
     "id": "CPM-QSR_YS01S0001",
@@ -6194,7 +6232,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2026年7月1日",
-    "zukan_no": "No.01025"
+    "zukan_no": "No.01027"
   },
   {
     "id": "CPM-QSR_YS01S0002",
@@ -6215,7 +6253,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2026年7月1日",
-    "zukan_no": "No.01026"
+    "zukan_no": "No.01028"
   },
   {
     "id": "CPM-QSR_YS01S0003",
@@ -6236,7 +6274,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2026年7月1日",
-    "zukan_no": "No.01027"
+    "zukan_no": "No.01029"
   },
   {
     "id": "CPM-SP01S0001",
@@ -6257,7 +6295,7 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2026年4月12日",
-    "zukan_no": "No.01031"
+    "zukan_no": "No.01033"
   },
   {
     "id": "CPM-SP01S0002",
@@ -6278,6 +6316,6 @@
     "main_family": "スライム系",
     "sub_family": "-",
     "release_date": "2021年5月7日",
-    "zukan_no": "No.01032"
+    "zukan_no": "No.01034"
   }
 ]
