@@ -38,6 +38,46 @@
     "related_characters": []
   },
   {
+    "id": "7S1S0022",
+    "name": "ルージュスライム",
+    "furigana": "るーじゅすらいむ",
+    "english_name": "-",
+    "page_url": "https://dqfan527.xsrv.jp/2023/10/27/slime-hearts/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ルージュスライム.webp",
+    "monster_family": "ダイヤモンドスライム族",
+    "search_keywords": ["宝石","公式イラストあり"],
+    "first_appearance": "DQMSL",
+    "appearances": [
+      "DQMSL"
+    ],
+    "main_family": "スライム系",
+    "sub_family": "-",
+    "other_families": [],
+    "release_date": "2018年12月31日",
+    "related_items": [],
+    "related_characters": []
+  },
+  {
+    "id": "6A01S0022",
+    "name": "スライムハーツ",
+    "furigana": "すらいむはーつ",
+    "english_name": "-",
+    "page_url": "https://dqfan527.xsrv.jp/2023/10/27/slime-hearts/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/スライムハーツ.webp",
+    "monster_family": "ダイヤモンドスライム族",
+    "search_keywords": ["宝石","公式イラストあり"],
+    "first_appearance": "DQMSL",
+    "appearances": [
+      "DQMSL"
+    ],
+    "main_family": "スライム系",
+    "sub_family": "-",
+    "other_families": [],
+    "release_date": "2015年5月18日",
+    "related_items": [],
+    "related_characters": []
+  },
+  {
     "id": "8SS13Z0007",
     "name": "ナレッチ",
     "furigana": "なれっち",
