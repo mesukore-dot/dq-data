@@ -1,0 +1,60 @@
+{
+  "id": "4C12E0004",
+  "name": "亡者のひとだま",
+  "furigana": "もうじゃのひとだま",
+  "english_name": "Dead Man's Soul",
+  "page_url": "https://dqfan527.xsrv.jp/2024/10/26/dead-mans-soul/",
+  "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/亡者のひとだま.webp",
+  "monster_family": "メラゴースト族",
+  "search_keywords": [
+    "Dead Man's Soul",
+    "公式イラストあり"
+  ],
+  "first_appearance": "DQ10",
+  "appearances": [
+    "DQ10",
+    "RIV",
+    "WALK",
+    "TACT",
+    "DQSG"
+  ],
+  "main_family": "エレメント系",
+  "sub_family": "-",
+  "other_families": [],
+  "release_date": "2015年4月30日",
+  "related_items": [],
+  "related_characters": [],
+  "zukan_no": "No.00544",
+  "prev_id": "4C12E0003",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2023/06/09/heat-gizumo/",
+  "next_id": "4C13Z0001",
+  "next_page_url": "https://dqfan527.xsrv.jp/2023/10/16/tatariozen/",
+  "color_variants": [
+    {
+      "id": "1F12E0004",
+      "name": "メラゴースト",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/メラゴースト.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/07/29/mera-ghost/"
+    },
+    {
+      "id": "2E12E0003",
+      "name": "さまようたましい",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/さまようたましい.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/07/29/samayoutamashi/"
+    },
+    {
+      "id": "5B12E0004",
+      "name": "ドルマージュ",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ドルマージュ.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/11/30/dolma-ju/"
+    },
+    {
+      "id": "6A12E0003",
+      "name": "マネマネ",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/マネマネ.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/07/29/manemane/"
+    }
+  ],
+  "related_items_details": [],
+  "related_characters_details": []
+}

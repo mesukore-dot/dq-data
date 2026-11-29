@@ -1,0 +1,72 @@
+{
+  "id": "2E12E0003",
+  "name": "さまようたましい",
+  "furigana": "さまようたましい",
+  "english_name": "Lost soul",
+  "page_url": "https://dqfan527.xsrv.jp/2023/07/29/samayoutamashi/",
+  "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/さまようたましい.webp",
+  "monster_family": "メラゴースト族",
+  "search_keywords": [
+    "Lost soul",
+    "公式イラストあり"
+  ],
+  "first_appearance": "DQ4",
+  "appearances": [
+    "DQ4",
+    "DQ4_PS",
+    "DQ8",
+    "DQ8_3D",
+    "DQ9",
+    "DQ10",
+    "DQ10_OFF",
+    "DQSW",
+    "DQH2",
+    "MSP",
+    "STAR",
+    "RIV",
+    "WALK",
+    "TACT",
+    "KSKS",
+    "champ",
+    "DQSG"
+  ],
+  "main_family": "エレメント系",
+  "sub_family": "-",
+  "other_families": [],
+  "release_date": "1990年2月11日",
+  "related_items": [],
+  "related_characters": [],
+  "zukan_no": "No.00220",
+  "prev_id": "2E12E0002",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2023/05/29/flame/",
+  "next_id": "2E13Z0001",
+  "next_page_url": "https://dqfan527.xsrv.jp/2026/10/25/halloween-ghost/",
+  "color_variants": [
+    {
+      "id": "1F12E0004",
+      "name": "メラゴースト",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/メラゴースト.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/07/29/mera-ghost/"
+    },
+    {
+      "id": "4C12E0004",
+      "name": "亡者のひとだま",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/亡者のひとだま.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2024/10/26/dead-mans-soul/"
+    },
+    {
+      "id": "5B12E0004",
+      "name": "ドルマージュ",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ドルマージュ.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/11/30/dolma-ju/"
+    },
+    {
+      "id": "6A12E0003",
+      "name": "マネマネ",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/マネマネ.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/07/29/manemane/"
+    }
+  ],
+  "related_items_details": [],
+  "related_characters_details": []
+}
