@@ -1,5 +1,5 @@
 {
-  "id": "7S1S0022",
+  "id": "7S01S0022",
   "name": "ルージュスライム",
   "furigana": "るーじゅすらいむ",
   "english_name": "-",
@@ -20,11 +20,23 @@
   "release_date": "2018年12月31日",
   "related_items": [],
   "related_characters": [],
-  "zukan_no": "No.00889",
-  "prev_id": "7S14Q1N030001",
-  "prev_page_url": "https://dqfan527.xsrv.jp/2023/06/09/kandata/",
-  "next_id": "8SS01S0001",
-  "next_page_url": "https://dqfan527.xsrv.jp/2026/07/06/holly-king/",
+  "zukan_no": "No.00853",
+  "prev_id": "7S01S0021",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2024/08/28/healix/",
+  "next_id": "7S02D0001",
+  "next_page_url": "https://dqfan527.xsrv.jp/2023/07/11/andorearu/",
+  "mamechishiki_pages": [
+    {
+      "first_appearance": "（平成30年）2018年12月31日、スマートフォン向けアプリ「ドラゴンクエストモンスターズ スーパーライト（DQMSL）」から登場。",
+      "works_count": "1作品(リメイク・アニメ・マンガ等は含めない数字)",
+      "what_kind": "さくら色にかがやく　ピンクダイヤモンドのスライム。華やかなビジュアルで　オスのまものたちを　ひきつける。",
+      "ability": "プリズムレイザーや　デイナマータで　てきを殲滅しつつ　なかまのスライム系モンスターたちを　かたくする。",
+      "personality": "きらめくライトメタルボディは　みんなのあこがれ。あまりにもモテるため　メスのまものたちに　嫉妬されてしまうことも…。",
+      "links": {
+        "variants_url": "#色違い"
+      }
+    }
+  ],
   "color_variants": [
     {
       "id": "6A01S0022",
