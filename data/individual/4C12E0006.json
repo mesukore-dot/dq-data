@@ -1,0 +1,53 @@
+{
+  "id": "4C12E0006",
+  "name": "レッドサイクロン",
+  "furigana": "れっどさいくろん",
+  "english_name": "Whirly girly",
+  "page_url": "https://dqfan527.xsrv.jp/2023/07/29/red-cyclone/",
+  "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/レッドサイクロン.webp",
+  "monster_family": "かまいたち族",
+  "search_keywords": [
+    "Whirly girly",
+    "公式イラストあり"
+  ],
+  "first_appearance": "DQ4",
+  "appearances": [
+    "DQ4",
+    "DQ4_PS",
+    "DQ9",
+    "DQ11",
+    "DQMJ3_P",
+    "DQMSL",
+    "MSP",
+    "STAR",
+    "RIV",
+    "KSKS"
+  ],
+  "main_family": "エレメント系",
+  "sub_family": "-",
+  "other_families": [],
+  "release_date": "1990年2月11日",
+  "related_items": [],
+  "related_characters": [],
+  "zukan_no": "No.00550",
+  "prev_id": "4C12E0005",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2023/06/10/horo-ghost/",
+  "next_id": "4C13Z0001",
+  "next_page_url": "https://dqfan527.xsrv.jp/2023/10/16/tatariozen/",
+  "color_variants": [
+    {
+      "id": "2E12E0005",
+      "name": "かまいたち",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/かまいたち.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/07/29/kamaitachi-2/"
+    },
+    {
+      "id": "3D12E0003",
+      "name": "うずしおキング",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/うずしおキング.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/07/29/uzushio-king/"
+    }
+  ],
+  "related_items_details": [],
+  "related_characters_details": []
+}
