@@ -1,0 +1,59 @@
+{
+  "id": "5B13Z0024",
+  "name": "バイキングソウル",
+  "furigana": "ばいきんぐそうる",
+  "english_name": "Viking Soul",
+  "page_url": "https://dqfan527.xsrv.jp/2023/05/25/viking-soul/",
+  "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/バイキングソウル.webp",
+  "monster_family": "ぼうれい剣士族",
+  "search_keywords": [
+    "Viking Soul",
+    "公式イラストあり"
+  ],
+  "first_appearance": "DQ10",
+  "appearances": [
+    "DQ10",
+    "DQ10_OFF",
+    "RIV",
+    "TACT"
+  ],
+  "main_family": "ゾンビ系",
+  "sub_family": "-",
+  "other_families": [],
+  "release_date": "2012年8月2日",
+  "related_items": [],
+  "related_characters": [],
+  "zukan_no": "No.00728",
+  "prev_id": "5B13Z0023",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2025/01/22/silver-cloak/",
+  "next_id": "5B14Q1N050001",
+  "next_page_url": "https://dqfan527.xsrv.jp/2023/05/02/petitta-ku/",
+  "color_variants": [
+    {
+      "id": "3D13Z0015",
+      "name": "ぼうれい剣士",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ぼうれいけんし.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/11/30/boureikenshi/"
+    },
+    {
+      "id": "4C13Z0023",
+      "name": "ソードファントム",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ソードファントム.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/04/24/sword-fantome/"
+    },
+    {
+      "id": "5B13Z0021",
+      "name": "ダークナイト",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ダークナイト.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2024/06/30/invisible-swordsman/"
+    },
+    {
+      "id": "5B13Z0023",
+      "name": "シルバーマント",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/シルバーマント.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2025/01/22/silver-cloak/"
+    }
+  ],
+  "related_items_details": [],
+  "related_characters_details": []
+}
