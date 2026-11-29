@@ -1,0 +1,78 @@
+{
+  "id": "2E13Z0007-1",
+  "name": "マッドスミス",
+  "furigana": "まっどすみす",
+  "english_name": "Lumberin jack",
+  "page_url": "https://dqfan527.xsrv.jp/2024/10/26/lumberin-jack/",
+  "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/マッドスミス.webp",
+  "monster_family": "くさったしたい族",
+  "search_keywords": [
+    "Lumberin jack",
+    "転生モンスター",
+    "公式イラストあり"
+  ],
+  "first_appearance": "DQ10",
+  "appearances": [
+    "DQ10",
+    "DQ10_OFF",
+    "DQM2_3DS",
+    "DQM2_SP",
+    "DQMJ3",
+    "DQMJ3_P",
+    "MSP",
+    "STAR",
+    "WALK",
+    "TACT"
+  ],
+  "main_family": "ゾンビ系",
+  "sub_family": "-",
+  "other_families": [],
+  "release_date": "2012年12月26日",
+  "related_items": [],
+  "related_characters": [],
+  "zukan_no": "No.00230",
+  "prev_id": "2E13Z0007",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2023/05/27/kusattashitai/",
+  "next_id": "2E13Z0008",
+  "next_page_url": "https://dqfan527.xsrv.jp/2023/06/12/animal-zombie/",
+  "color_variants": [
+    {
+      "id": "1F14Q1N070002",
+      "name": "エテポンゲ",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/04/エテポンゲ.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2024/10/26/putric-stinkenheimer/"
+    },
+    {
+      "id": "2E13Z0007",
+      "name": "くさったしたい",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/くさったしたい.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/05/27/kusattashitai/"
+    },
+    {
+      "id": "3D13Z0008",
+      "name": "リビングデッド",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/リビングデッド.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/05/27/living-dead/"
+    },
+    {
+      "id": "4C13Z0009",
+      "name": "どくどくゾンビ",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/どくどくゾンビ.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/06/11/dokudoku-zombie/"
+    },
+    {
+      "id": "5B13Z0005",
+      "name": "グール",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/グール.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/05/30/gool/"
+    },
+    {
+      "id": "5B13Z0017",
+      "name": "ポイズンゾンビ",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ポイズンゾンビ.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2024/01/24/poison-zombie/"
+    }
+  ],
+  "related_items_details": [],
+  "related_characters_details": []
+}
