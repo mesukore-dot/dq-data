@@ -25,12 +25,24 @@
     "-"
   ],
   "related_characters": [],
-  "zukan_no": "No.01031",
+  "zukan_no": "No.01033",
   "prev_id": "CPM-QSR_YS10M0002",
   "prev_page_url": "https://dqfan527.xsrv.jp/2026/07/02/hitokui-benishoga-bako/",
   "next_id": "CPM-SP01S0002",
   "next_page_url": "https://dqfan527.xsrv.jp/2024/10/05/fighters-knight/",
   "color_variants": [
+    {
+      "id": "6A01S0022",
+      "name": "スライムハーツ",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/スライムハーツ.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/10/27/slime-hearts/"
+    },
+    {
+      "id": "7S1S0022",
+      "name": "ルージュスライム",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ルージュスライム.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/10/27/slime-hearts/"
+    },
     {
       "id": "8SS01S0007",
       "name": "ダイヤモンドスライム",
