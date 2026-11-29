@@ -1,0 +1,48 @@
+{
+  "id": "7S13Z0005",
+  "name": "月夜の将",
+  "furigana": "つきよのしょう",
+  "english_name": "-",
+  "page_url": "https://dqfan527.xsrv.jp/2023/03/11/tukiyonosyou/",
+  "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/月夜の将.webp",
+  "monster_family": "妖剣士オーレン族",
+  "search_keywords": [
+    "ボス",
+    "公式イラストあり"
+  ],
+  "first_appearance": "DQ10",
+  "appearances": [
+    "DQ10",
+    "DQMJ3",
+    "DQMJ3_P",
+    "DQMSL",
+    "WALK"
+  ],
+  "main_family": "ゾンビ系",
+  "sub_family": "-",
+  "other_families": [],
+  "release_date": "2014年7月24日",
+  "related_items": [],
+  "related_characters": [],
+  "zukan_no": "No.00884",
+  "prev_id": "7S13Z0004",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2025/01/12/messenger-of-darkness/",
+  "next_id": "7S14Q1N030001",
+  "next_page_url": "https://dqfan527.xsrv.jp/2023/06/09/kandata/",
+  "color_variants": [
+    {
+      "id": "6A13Z0015",
+      "name": "妖剣士オーレン",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/妖剣士オーレン.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2024/08/25/oren-wraithblade/"
+    },
+    {
+      "id": "8SS13Z0002",
+      "name": "屍騎軍王ゾルデ",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/10/屍騎軍王ゾルデ.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2024/06/10/tyriant/"
+    }
+  ],
+  "related_items_details": [],
+  "related_characters_details": []
+}
