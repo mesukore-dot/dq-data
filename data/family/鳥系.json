@@ -184,6 +184,72 @@
     "zukan_no": "No.00060"
   },
   {
+    "id": "1F05B0005",
+    "name": "ピッキー",
+    "furigana": "ぴっきー",
+    "page_url": "https://dqfan527.xsrv.jp/2023/09/20/picky/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/ピッキー.webp",
+    "search_keywords": [
+      "Bludgerigar",
+      "公式イラスト待機中"
+    ],
+    "first_appearance": "DQ5",
+    "appearances": [
+      "DQ5",
+      "DQ5_PS2",
+      "DQ5_DS",
+      "DQ10",
+      "DQ10_OFF",
+      "DQM1",
+      "DQM1_3DS",
+      "DQM1_SP",
+      "DQM2",
+      "DQM2_3DS",
+      "DQM2_SP",
+      "DQM3",
+      "DQM4",
+      "DQMJ3",
+      "DQMJ3_P",
+      "STAR",
+      "RIV"
+    ],
+    "main_family": "鳥系",
+    "sub_family": "-",
+    "release_date": "1992年9月27日",
+    "zukan_no": "No.00061"
+  },
+  {
+    "id": "1F05B0006",
+    "name": "おおにわとり",
+    "furigana": "おおにわとり",
+    "page_url": "https://dqfan527.xsrv.jp/2023/07/14/ooniwatori/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2023/07/おおにわとり.webp",
+    "search_keywords": [
+      "Bantamweight",
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQ4",
+    "appearances": [
+      "DQ4",
+      "DQ4_PS",
+      "DQM1",
+      "DQM1_3DS",
+      "DQM1_SP",
+      "DQM2",
+      "DQM2_3DS",
+      "DQM2_SP",
+      "DQM3",
+      "DQM4",
+      "DQMJ2_P",
+      "DQMSL",
+      "RIV"
+    ],
+    "main_family": "鳥系",
+    "sub_family": "-",
+    "release_date": "1990年2月11日",
+    "zukan_no": "No.00062"
+  },
+  {
     "id": "2E05B0001",
     "name": "メイジドラキー",
     "furigana": "めいじどらきー",
@@ -222,7 +288,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "1986年5月27日",
-    "zukan_no": "No.00187"
+    "zukan_no": "No.00189"
   },
   {
     "id": "2E05B0002",
@@ -297,7 +363,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "1986年5月27日",
-    "zukan_no": "No.00188"
+    "zukan_no": "No.00190"
   },
   {
     "id": "2E05B0003",
@@ -317,7 +383,7 @@
     "main_family": "鳥系",
     "sub_family": "ハロウィン",
     "release_date": "2014年10月15日",
-    "zukan_no": "No.00189"
+    "zukan_no": "No.00191"
   },
   {
     "id": "2E05B0004",
@@ -364,7 +430,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00190"
+    "zukan_no": "No.00192"
   },
   {
     "id": "2E05B0005",
@@ -392,7 +458,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00191"
+    "zukan_no": "No.00193"
   },
   {
     "id": "2E05B0006",
@@ -436,7 +502,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00192"
+    "zukan_no": "No.00194"
   },
   {
     "id": "3D05B0001",
@@ -489,7 +555,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "1986年5月27日",
-    "zukan_no": "No.00347"
+    "zukan_no": "No.00349"
   },
   {
     "id": "3D05B0002",
@@ -545,7 +611,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "1986年5月27日",
-    "zukan_no": "No.00348"
+    "zukan_no": "No.00350"
   },
   {
     "id": "3D05B0003",
@@ -583,7 +649,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00349"
+    "zukan_no": "No.00351"
   },
   {
     "id": "3D05B0004",
@@ -627,7 +693,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00350"
+    "zukan_no": "No.00352"
   },
   {
     "id": "3D05B0005",
@@ -664,7 +730,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00351"
+    "zukan_no": "No.00353"
   },
   {
     "id": "3D05B0006",
@@ -711,7 +777,42 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00352"
+    "zukan_no": "No.00354"
+  },
+  {
+    "id": "3D05B0007",
+    "name": "プテラノドン",
+    "furigana": "ぷてらのどん",
+    "page_url": "https://dqfan527.xsrv.jp/2023/07/14/pteranodon/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/プテラノドン.webp",
+    "search_keywords": [
+      "Pteranodon",
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQ4",
+    "appearances": [
+      "DQ4",
+      "DQ4_PS",
+      "DQ10",
+      "DQ10_OFF",
+      "DQ11",
+      "DQM1",
+      "DQM1_3DS",
+      "DQM1_SP",
+      "DQM2",
+      "DQM2_3DS",
+      "DQM2_SP",
+      "DQM3",
+      "DQM4",
+      "DQMB",
+      "DQMSL",
+      "STAR",
+      "RIV"
+    ],
+    "main_family": "鳥系",
+    "sub_family": "-",
+    "release_date": "1990年2月11日",
+    "zukan_no": "No.00355"
   },
   {
     "id": "4C05B0001",
@@ -767,7 +868,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00515"
+    "zukan_no": "No.00518"
   },
   {
     "id": "4C05B0002",
@@ -797,7 +898,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00516"
+    "zukan_no": "No.00519"
   },
   {
     "id": "4C05B0003",
@@ -833,7 +934,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00517"
+    "zukan_no": "No.00520"
   },
   {
     "id": "5B05B0001",
@@ -882,7 +983,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "1986年5月27日",
-    "zukan_no": "No.00677"
+    "zukan_no": "No.00680"
   },
   {
     "id": "5B05B0001-1",
@@ -915,7 +1016,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "2013年3月5日",
-    "zukan_no": "No.00678"
+    "zukan_no": "No.00681"
   },
   {
     "id": "5B05B0002",
@@ -938,7 +1039,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "2017年7月29日",
-    "zukan_no": "No.00679"
+    "zukan_no": "No.00682"
   },
   {
     "id": "5B05B0003",
@@ -958,7 +1059,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "2025年10月30日",
-    "zukan_no": "No.00680"
+    "zukan_no": "No.00683"
   },
   {
     "id": "5B05B0004",
@@ -980,7 +1081,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "2025年10月30日",
-    "zukan_no": "No.00681"
+    "zukan_no": "No.00684"
   },
   {
     "id": "6A05B0001",
@@ -1000,7 +1101,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "2025年10月30日",
-    "zukan_no": "No.00799"
+    "zukan_no": "No.00802"
   },
   {
     "id": "6A05B0002",
@@ -1022,7 +1123,7 @@
     "main_family": "鳥系",
     "sub_family": "炎・マグマ",
     "release_date": "2023年12月1日",
-    "zukan_no": "No.00800"
+    "zukan_no": "No.00803"
   },
   {
     "id": "7S05B0001",
@@ -1055,7 +1156,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "1996年12月6日",
-    "zukan_no": "No.00882"
+    "zukan_no": "No.00885"
   },
   {
     "id": "9X05B0001",
@@ -1091,7 +1192,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00970"
+    "zukan_no": "No.00973"
   },
   {
     "id": "9X05B0002",
@@ -1130,7 +1231,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "2004年11月27日",
-    "zukan_no": "No.00971"
+    "zukan_no": "No.00974"
   },
   {
     "id": "CPM-MAG_VJ05B0001",
@@ -1150,6 +1251,6 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "2026年12月3日",
-    "zukan_no": "No.01031"
+    "zukan_no": "No.01034"
   }
 ]
