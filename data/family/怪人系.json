@@ -235,6 +235,61 @@
     "zukan_no": "No.00083"
   },
   {
+    "id": "1F09M0006",
+    "name": "おにこぞう",
+    "furigana": "おにこぞう",
+    "page_url": "https://dqfan527.xsrv.jp/2023/04/03/onikozou/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/おにこぞう.webp",
+    "search_keywords": [
+      "Pickayune",
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQ4",
+    "appearances": [
+      "DQ4",
+      "DQ4_PS",
+      "DQ10",
+      "DQ10_OFF",
+      "DQM1_3DS",
+      "DQM1_SP",
+      "DQM2_3DS",
+      "DQM2_SP",
+      "DQM3",
+      "DQMJ2_P",
+      "MSP",
+      "STAR",
+      "RIV",
+      "WALK",
+      "TACT"
+    ],
+    "main_family": "怪人系",
+    "sub_family": "-",
+    "release_date": "1990年2月11日",
+    "zukan_no": "No.00084"
+  },
+  {
+    "id": "1F09M0007",
+    "name": "まほうつかい",
+    "furigana": "まほうつかい",
+    "page_url": "https://dqfan527.xsrv.jp/2024/07/09/prestidigitator/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/まほうつかい.webp",
+    "search_keywords": [
+      "Prestidigitator",
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQ5",
+    "appearances": [
+      "DQ5",
+      "DQ5_PS2",
+      "DQ5_DS",
+      "DQM4"
+    ],
+    "main_family": "怪人系",
+    "sub_family": "-",
+    "release_date": "1992年9月27日",
+    "zukan_no": "No.00085"
+  },
+  {
     "id": "2E09M0001",
     "name": "オコボルト",
     "furigana": "おこぼると",
@@ -255,7 +310,7 @@
     "main_family": "怪人系",
     "sub_family": "-",
     "release_date": "2017年7月29日",
-    "zukan_no": "No.00199"
+    "zukan_no": "No.00201"
   },
   {
     "id": "2E09M0002",
@@ -286,7 +341,7 @@
     "main_family": "怪人系",
     "sub_family": "-",
     "release_date": "1986年5月27日",
-    "zukan_no": "No.00200"
+    "zukan_no": "No.00202"
   },
   {
     "id": "2E09M0003",
@@ -325,7 +380,7 @@
     "main_family": "怪人系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00201"
+    "zukan_no": "No.00203"
   },
   {
     "id": "2E09M0004",
@@ -363,7 +418,7 @@
     "main_family": "怪人系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00202"
+    "zukan_no": "No.00204"
   },
   {
     "id": "2E09M0005",
@@ -417,7 +472,7 @@
     "main_family": "怪人系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00203"
+    "zukan_no": "No.00205"
   },
   {
     "id": "2E09M0005-1",
@@ -445,7 +500,7 @@
     "main_family": "怪人系",
     "sub_family": "-",
     "release_date": "2012年10月9日",
-    "zukan_no": "No.00204"
+    "zukan_no": "No.00206"
   },
   {
     "id": "2E09M0006",
@@ -476,7 +531,45 @@
     "main_family": "怪人系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00205"
+    "zukan_no": "No.00207"
+  },
+  {
+    "id": "2E09M0007",
+    "name": "ピクシー",
+    "furigana": "ぴくしー",
+    "page_url": "https://dqfan527.xsrv.jp/2023/07/19/pikisi/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ピクシー.webp",
+    "search_keywords": [
+      "Picksy",
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQ4",
+    "appearances": [
+      "DQ4",
+      "DQ4_PS",
+      "DQ10",
+      "DQ10_OFF",
+      "DQM1",
+      "DQM1_3DS",
+      "DQM1_SP",
+      "DQM2",
+      "DQM2_3DS",
+      "DQM2_SP",
+      "DQM3",
+      "MRMR1",
+      "MRMR2",
+      "MRMR3",
+      "DQMB",
+      "MSP",
+      "STAR",
+      "RIV",
+      "WALK",
+      "TACT"
+    ],
+    "main_family": "怪人系",
+    "sub_family": "-",
+    "release_date": "1990年2月11日",
+    "zukan_no": "No.00208"
   },
   {
     "id": "3D09M0001",
@@ -497,7 +590,7 @@
     "main_family": "怪人系",
     "sub_family": "-",
     "release_date": "2012年8月2日",
-    "zukan_no": "No.00368"
+    "zukan_no": "No.00371"
   },
   {
     "id": "3D09M0002",
@@ -529,7 +622,7 @@
     "main_family": "怪人系",
     "sub_family": "-",
     "release_date": "1986年5月27日",
-    "zukan_no": "No.00369"
+    "zukan_no": "No.00372"
   },
   {
     "id": "3D09M0003",
@@ -574,7 +667,7 @@
     "main_family": "怪人系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00370"
+    "zukan_no": "No.00373"
   },
   {
     "id": "3D09M0004",
@@ -616,7 +709,7 @@
     "main_family": "怪人系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00371"
+    "zukan_no": "No.00374"
   },
   {
     "id": "3D09M0005",
@@ -644,7 +737,7 @@
     "main_family": "怪人系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00372"
+    "zukan_no": "No.00375"
   },
   {
     "id": "3D09M0006",
@@ -684,7 +777,7 @@
     "main_family": "怪人系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00373"
+    "zukan_no": "No.00376"
   },
   {
     "id": "4C09M0001",
@@ -715,7 +808,7 @@
     "main_family": "怪人系",
     "sub_family": "-",
     "release_date": "1986年5月27日",
-    "zukan_no": "No.00531"
+    "zukan_no": "No.00534"
   },
   {
     "id": "4C09M0002",
@@ -757,7 +850,7 @@
     "main_family": "怪人系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00532"
+    "zukan_no": "No.00535"
   },
   {
     "id": "4C09M0003",
@@ -775,7 +868,7 @@
     "main_family": "怪人系",
     "sub_family": "-",
     "release_date": "2026年12月3日",
-    "zukan_no": "No.00533"
+    "zukan_no": "No.00536"
   },
   {
     "id": "4C09M0004",
@@ -819,7 +912,32 @@
     "main_family": "怪人系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00534"
+    "zukan_no": "No.00537"
+  },
+  {
+    "id": "4C09M0005",
+    "name": "うらぎりこぞう",
+    "furigana": "うらぎりこぞう",
+    "page_url": "https://dqfan527.xsrv.jp/2023/07/19/uragiri-kozou/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/うらぎりこぞう.webp",
+    "search_keywords": [
+      "Tricksy",
+      "ボス",
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQ4",
+    "appearances": [
+      "DQ4",
+      "DQ4_PS",
+      "MSP",
+      "STAR",
+      "RIV",
+      "TACT"
+    ],
+    "main_family": "怪人系",
+    "sub_family": "-",
+    "release_date": "1990年2月11日",
+    "zukan_no": "No.00538"
   },
   {
     "id": "5B09M0001",
@@ -855,6 +973,6 @@
     "main_family": "怪人系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00683"
+    "zukan_no": "No.00687"
   }
 ]

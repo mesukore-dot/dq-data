@@ -1,0 +1,41 @@
+{
+  "id": "1F09M0007",
+  "name": "まほうつかい",
+  "furigana": "まほうつかい",
+  "english_name": "Prestidigitator",
+  "page_url": "https://dqfan527.xsrv.jp/2024/07/09/prestidigitator/",
+  "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/まほうつかい.webp",
+  "monster_family": "グレゴール族",
+  "search_keywords": [
+    "Prestidigitator",
+    "公式イラストあり"
+  ],
+  "first_appearance": "DQ5",
+  "appearances": [
+    "DQ5",
+    "DQ5_PS2",
+    "DQ5_DS",
+    "DQM4"
+  ],
+  "main_family": "怪人系",
+  "sub_family": "-",
+  "other_families": [],
+  "release_date": "1992年9月27日",
+  "related_items": [],
+  "related_characters": [],
+  "zukan_no": "No.00085",
+  "prev_id": "1F09M0006",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2023/04/03/onikozou/",
+  "next_id": "1F10M0001",
+  "next_page_url": "https://dqfan527.xsrv.jp/2023/08/31/togebouzu/",
+  "color_variants": [
+    {
+      "id": "5B13Z0014",
+      "name": "おやぶんゴースト",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/おやぶんゴースト.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2024/06/06/haunted-housekeeper/"
+    }
+  ],
+  "related_items_details": [],
+  "related_characters_details": []
+}
