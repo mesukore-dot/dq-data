@@ -1,0 +1,50 @@
+{
+  "id": "4C09M0005",
+  "name": "うらぎりこぞう",
+  "furigana": "うらぎりこぞう",
+  "english_name": "Tricksy",
+  "page_url": "https://dqfan527.xsrv.jp/2023/07/19/uragiri-kozou/",
+  "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/うらぎりこぞう.webp",
+  "monster_family": "おにこぞう族",
+  "search_keywords": [
+    "Tricksy",
+    "ボス",
+    "公式イラストあり"
+  ],
+  "first_appearance": "DQ4",
+  "appearances": [
+    "DQ4",
+    "DQ4_PS",
+    "MSP",
+    "STAR",
+    "RIV",
+    "TACT"
+  ],
+  "main_family": "怪人系",
+  "sub_family": "-",
+  "other_families": [],
+  "release_date": "1990年2月11日",
+  "related_items": [],
+  "related_characters": [],
+  "zukan_no": "No.00538",
+  "prev_id": "4C09M0004",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2023/01/26/%e3%82%b9%e3%83%a2%e3%83%bc%e3%83%ab%e3%82%b0%e3%83%bc%e3%83%ab/",
+  "next_id": "4C10M0001",
+  "next_page_url": "https://dqfan527.xsrv.jp/2023/05/18/stone-man/",
+  "color_variants": [
+    {
+      "id": "1F09M0006",
+      "name": "おにこぞう",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/おにこぞう.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/04/03/onikozou/"
+    },
+    {
+      "id": "2E09M0007",
+      "name": "ピクシー",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ピクシー.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/07/19/pikisi/"
+    }
+  ],
+  "related_items_details": [],
+  "related_characters_details": []
+}

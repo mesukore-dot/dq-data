@@ -1,0 +1,63 @@
+{
+  "id": "2E09M0007",
+  "name": "ピクシー",
+  "furigana": "ぴくしー",
+  "english_name": "Picksy",
+  "page_url": "https://dqfan527.xsrv.jp/2023/07/19/pikisi/",
+  "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ピクシー.webp",
+  "monster_family": "おにこぞう族",
+  "search_keywords": [
+    "Picksy",
+    "公式イラストあり"
+  ],
+  "first_appearance": "DQ4",
+  "appearances": [
+    "DQ4",
+    "DQ4_PS",
+    "DQ10",
+    "DQ10_OFF",
+    "DQM1",
+    "DQM1_3DS",
+    "DQM1_SP",
+    "DQM2",
+    "DQM2_3DS",
+    "DQM2_SP",
+    "DQM3",
+    "MRMR1",
+    "MRMR2",
+    "MRMR3",
+    "DQMB",
+    "MSP",
+    "STAR",
+    "RIV",
+    "WALK",
+    "TACT"
+  ],
+  "main_family": "怪人系",
+  "sub_family": "-",
+  "other_families": [],
+  "release_date": "1990年2月11日",
+  "related_items": [],
+  "related_characters": [],
+  "zukan_no": "No.00208",
+  "prev_id": "2E09M0006",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2023/05/22/majutushi/",
+  "next_id": "2E10M0001",
+  "next_page_url": "https://dqfan527.xsrv.jp/2023/11/30/honey-eater/",
+  "color_variants": [
+    {
+      "id": "1F09M0006",
+      "name": "おにこぞう",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/おにこぞう.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/04/03/onikozou/"
+    },
+    {
+      "id": "4C09M0005",
+      "name": "うらぎりこぞう",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/うらぎりこぞう.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/07/19/uragiri-kozou/"
+    }
+  ],
+  "related_items_details": [],
+  "related_characters_details": []
+}

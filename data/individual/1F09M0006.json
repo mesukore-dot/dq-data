@@ -1,0 +1,58 @@
+{
+  "id": "1F09M0006",
+  "name": "おにこぞう",
+  "furigana": "おにこぞう",
+  "english_name": "Pickayune",
+  "page_url": "https://dqfan527.xsrv.jp/2023/04/03/onikozou/",
+  "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/おにこぞう.webp",
+  "monster_family": "おにこぞう族",
+  "search_keywords": [
+    "Pickayune",
+    "公式イラストあり"
+  ],
+  "first_appearance": "DQ4",
+  "appearances": [
+    "DQ4",
+    "DQ4_PS",
+    "DQ10",
+    "DQ10_OFF",
+    "DQM1_3DS",
+    "DQM1_SP",
+    "DQM2_3DS",
+    "DQM2_SP",
+    "DQM3",
+    "DQMJ2_P",
+    "MSP",
+    "STAR",
+    "RIV",
+    "WALK",
+    "TACT"
+  ],
+  "main_family": "怪人系",
+  "sub_family": "-",
+  "other_families": [],
+  "release_date": "1990年2月11日",
+  "related_items": [],
+  "related_characters": [],
+  "zukan_no": "No.00084",
+  "prev_id": "1F09M0005",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2023/09/23/sealed-kozou/",
+  "next_id": "1F09M0007",
+  "next_page_url": "https://dqfan527.xsrv.jp/2024/07/09/prestidigitator/",
+  "color_variants": [
+    {
+      "id": "2E09M0007",
+      "name": "ピクシー",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ピクシー.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/07/19/pikisi/"
+    },
+    {
+      "id": "4C09M0005",
+      "name": "うらぎりこぞう",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/うらぎりこぞう.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/07/19/uragiri-kozou/"
+    }
+  ],
+  "related_items_details": [],
+  "related_characters_details": []
+}
