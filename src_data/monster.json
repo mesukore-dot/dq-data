@@ -38,6 +38,53 @@
     "related_characters": []
   },
   {
+    "id": "5B09M0001",
+    "name": "バーサーカー",
+    "furigana": "ばーさーかー",
+    "english_name": "Berserker",
+    "page_url": "https://dqfan527.xsrv.jp/2023/05/24/bersarker/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/バーサーカー.webp",
+    "monster_family": "バーサーカー族",
+    "search_keywords": ["Berserker","公式イラストあり"],
+    "first_appearance": "DQ2",
+    "appearances": [
+      "DQ2","DQ2_HD2D","DQ7","DQ7_3D","DQ8","DQ8_3D","DQ10",
+      "DQMCH",
+      "FTR2","FTR3","FY1","DQB2",
+      "DQMB",
+      "DQMSL","MSP","STAR","RIV","KSKS"
+    ],
+    "main_family": "怪人系",
+    "sub_family": "-",
+    "other_families": [],
+    "release_date": "1987年1月26日",
+    "related_items": [],
+    "related_characters": []
+  },
+  {
+    "id": "3D09M0006",
+    "name": "くびかりぞく",
+    "furigana": "くびかりぞく",
+    "english_name": "Headhunter",
+    "page_url": "https://dqfan527.xsrv.jp/2023/05/30/kubikarizoku/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/くびかりぞく.webp",
+    "monster_family": "バーサーカー族",
+    "search_keywords": ["Headhunter","公式イラストあり"],
+    "first_appearance": "DQ2",
+    "appearances": [
+      "DQ2","DQ2_HD2D","DQ7","DQ7_3D","DQ8","DQ8_3D","DQ10",
+      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQMCH","DQMJ","DQMJ2","DQMJ2_P",
+      "FY1","DQB2",
+      "DQMSL","MSP","STAR","RIV","TACT"
+    ],
+    "main_family": "怪人系",
+    "sub_family": "-",
+    "other_families": [],
+    "release_date": "1987年1月26日",
+    "related_items": [],
+    "related_characters": []
+  },
+  {
     "id": "7S01S0022",
     "name": "ルージュスライム",
     "furigana": "るーじゅすらいむ",
