@@ -647,6 +647,46 @@
     "zukan_no": "No.00372"
   },
   {
+    "id": "3D09M0006",
+    "name": "くびかりぞく",
+    "furigana": "くびかりぞく",
+    "page_url": "https://dqfan527.xsrv.jp/2023/05/30/kubikarizoku/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/くびかりぞく.webp",
+    "search_keywords": [
+      "Headhunter",
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQ2",
+    "appearances": [
+      "DQ2",
+      "DQ2_HD2D",
+      "DQ7",
+      "DQ7_3D",
+      "DQ8",
+      "DQ8_3D",
+      "DQ10",
+      "DQM1_3DS",
+      "DQM1_SP",
+      "DQM2_3DS",
+      "DQM2_SP",
+      "DQMCH",
+      "DQMJ",
+      "DQMJ2",
+      "DQMJ2_P",
+      "FY1",
+      "DQB2",
+      "DQMSL",
+      "MSP",
+      "STAR",
+      "RIV",
+      "TACT"
+    ],
+    "main_family": "怪人系",
+    "sub_family": "-",
+    "release_date": "1987年1月26日",
+    "zukan_no": "No.00373"
+  },
+  {
     "id": "4C09M0001",
     "name": "だいまどう",
     "furigana": "だいまどう",
@@ -675,7 +715,7 @@
     "main_family": "怪人系",
     "sub_family": "-",
     "release_date": "1986年5月27日",
-    "zukan_no": "No.00530"
+    "zukan_no": "No.00531"
   },
   {
     "id": "4C09M0002",
@@ -717,7 +757,7 @@
     "main_family": "怪人系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00531"
+    "zukan_no": "No.00532"
   },
   {
     "id": "4C09M0003",
@@ -735,7 +775,7 @@
     "main_family": "怪人系",
     "sub_family": "-",
     "release_date": "2026年12月3日",
-    "zukan_no": "No.00532"
+    "zukan_no": "No.00533"
   },
   {
     "id": "4C09M0004",
@@ -779,6 +819,42 @@
     "main_family": "怪人系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00533"
+    "zukan_no": "No.00534"
+  },
+  {
+    "id": "5B09M0001",
+    "name": "バーサーカー",
+    "furigana": "ばーさーかー",
+    "page_url": "https://dqfan527.xsrv.jp/2023/05/24/bersarker/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/バーサーカー.webp",
+    "search_keywords": [
+      "Berserker",
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQ2",
+    "appearances": [
+      "DQ2",
+      "DQ2_HD2D",
+      "DQ7",
+      "DQ7_3D",
+      "DQ8",
+      "DQ8_3D",
+      "DQ10",
+      "DQMCH",
+      "FTR2",
+      "FTR3",
+      "FY1",
+      "DQB2",
+      "DQMB",
+      "DQMSL",
+      "MSP",
+      "STAR",
+      "RIV",
+      "KSKS"
+    ],
+    "main_family": "怪人系",
+    "sub_family": "-",
+    "release_date": "1987年1月26日",
+    "zukan_no": "No.00683"
   }
 ]

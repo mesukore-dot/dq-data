@@ -1,0 +1,55 @@
+{
+  "id": "5B09M0001",
+  "name": "バーサーカー",
+  "furigana": "ばーさーかー",
+  "english_name": "Berserker",
+  "page_url": "https://dqfan527.xsrv.jp/2023/05/24/bersarker/",
+  "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/バーサーカー.webp",
+  "monster_family": "バーサーカー族",
+  "search_keywords": [
+    "Berserker",
+    "公式イラストあり"
+  ],
+  "first_appearance": "DQ2",
+  "appearances": [
+    "DQ2",
+    "DQ2_HD2D",
+    "DQ7",
+    "DQ7_3D",
+    "DQ8",
+    "DQ8_3D",
+    "DQ10",
+    "DQMCH",
+    "FTR2",
+    "FTR3",
+    "FY1",
+    "DQB2",
+    "DQMB",
+    "DQMSL",
+    "MSP",
+    "STAR",
+    "RIV",
+    "KSKS"
+  ],
+  "main_family": "怪人系",
+  "sub_family": "-",
+  "other_families": [],
+  "release_date": "1987年1月26日",
+  "related_items": [],
+  "related_characters": [],
+  "zukan_no": "No.00683",
+  "prev_id": "5B08D0004",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2023/05/30/dark-eye/",
+  "next_id": "5B10M0001",
+  "next_page_url": "https://dqfan527.xsrv.jp/2023/05/18/gold-man/",
+  "color_variants": [
+    {
+      "id": "3D09M0006",
+      "name": "くびかりぞく",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/くびかりぞく.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/05/30/kubikarizoku/"
+    }
+  ],
+  "related_items_details": [],
+  "related_characters_details": []
+}
