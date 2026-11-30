@@ -38,6 +38,49 @@
     "related_characters": []
   },
   {
+    "id": "4C09M0006",
+    "name": "ネーレウス",
+    "furigana": "ねーれうす",
+    "english_name": "Old man of the sea",
+    "page_url": "https://dqfan527.xsrv.jp/2024/07/14/old-man-of-the-sea/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ネーレウス.webp",
+    "monster_family": "ネーレウス族",
+    "search_keywords": ["Old man of the sea","公式イラストあり"],
+    "first_appearance": "DQ5",
+    "appearances": [
+      "DQ5","DQ5_PS2","DQ5_DS","DQ11",
+      "DQM4",
+      "RIV"
+    ],
+    "main_family": "怪人系",
+    "sub_family": "-",
+    "other_families": [],
+    "release_date": "1992年9月27日",
+    "related_items": [],
+    "related_characters": []
+  },
+  {
+    "id": "3D09M0007",
+    "name": "まほうじじい",
+    "furigana": "まほうじじい",
+    "english_name": "Wizened wizard",
+    "page_url": "https://dqfan527.xsrv.jp/2024/07/12/wizened-wizard/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/まほうじじい.webp",
+    "monster_family": "ネーレウス族",
+    "search_keywords": ["Wizened wizard","公式イラストあり"],
+    "first_appearance": "DQ5",
+    "appearances": [
+      "DQ5","DQ5_PS2","DQ5_DS","DQ11",
+      "RIV"
+    ],
+    "main_family": "怪人系",
+    "sub_family": "-",
+    "other_families": [],
+    "release_date": "1992年9月27日",
+    "related_items": [],
+    "related_characters": []
+  },
+  {
     "id": "1F09M0007",
     "name": "まほうつかい",
     "furigana": "まほうつかい",
