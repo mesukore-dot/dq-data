@@ -1,0 +1,42 @@
+{
+  "id": "3D09M0007",
+  "name": "まほうじじい",
+  "furigana": "まほうじじい",
+  "english_name": "Wizened wizard",
+  "page_url": "https://dqfan527.xsrv.jp/2024/07/12/wizened-wizard/",
+  "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/まほうじじい.webp",
+  "monster_family": "ネーレウス族",
+  "search_keywords": [
+    "Wizened wizard",
+    "公式イラストあり"
+  ],
+  "first_appearance": "DQ5",
+  "appearances": [
+    "DQ5",
+    "DQ5_PS2",
+    "DQ5_DS",
+    "DQ11",
+    "RIV"
+  ],
+  "main_family": "怪人系",
+  "sub_family": "-",
+  "other_families": [],
+  "release_date": "1992年9月27日",
+  "related_items": [],
+  "related_characters": [],
+  "zukan_no": "No.00377",
+  "prev_id": "3D09M0006",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2023/05/30/kubikarizoku/",
+  "next_id": "3D10M0001",
+  "next_page_url": "https://dqfan527.xsrv.jp/2024/03/06/magical-hat/",
+  "color_variants": [
+    {
+      "id": "4C09M0006",
+      "name": "ネーレウス",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ネーレウス.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2024/07/14/old-man-of-the-sea/"
+    }
+  ],
+  "related_items_details": [],
+  "related_characters_details": []
+}
