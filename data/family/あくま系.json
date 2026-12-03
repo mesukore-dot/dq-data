@@ -625,6 +625,63 @@
     "zukan_no": "No.00538"
   },
   {
+    "id": "4C08D0008",
+    "name": "シルバーデビル",
+    "furigana": "しるばーでびる",
+    "page_url": "https://dqfan527.xsrv.jp/2023/05/26/silver-devil/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/シルバーデビル.webp",
+    "search_keywords": [
+      "Slivapithecus",
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQ2",
+    "appearances": [
+      "DQ2",
+      "DQ2_HD2D",
+      "DQ5",
+      "DQ5_PS2",
+      "DQ5_DS",
+      "DQ10",
+      "DQ10_OFF",
+      "DQ11",
+      "DQM1",
+      "DQM1_3DS",
+      "DQM1_SP",
+      "DQM2",
+      "DQM2_3DS",
+      "DQM2_SP",
+      "DQM3",
+      "DQM4",
+      "DQMCH",
+      "DQMJ",
+      "DQMJ2",
+      "DQMJ2_P",
+      "DQMJ3",
+      "DQMJ3_P",
+      "FTR1",
+      "FTR2",
+      "FTR3",
+      "FY1",
+      "KS",
+      "DQH1",
+      "DQH2",
+      "DQB2",
+      "DQMB",
+      "DQBS",
+      "DQMSL",
+      "MSP",
+      "STAR",
+      "RIV",
+      "WALK",
+      "TACT",
+      "KSKS"
+    ],
+    "main_family": "あくま系",
+    "sub_family": "-",
+    "release_date": "1987年1月26日",
+    "zukan_no": "No.00539"
+  },
+  {
     "id": "5B08D0001",
     "name": "ひょうけつのきし",
     "furigana": "ひょうけつのきし",
@@ -641,7 +698,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "2022年1月27日",
-    "zukan_no": "No.00689"
+    "zukan_no": "No.00690"
   },
   {
     "id": "5B08D0002",
@@ -667,7 +724,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00690"
+    "zukan_no": "No.00691"
   },
   {
     "id": "5B08D0003",
@@ -693,7 +750,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00691"
+    "zukan_no": "No.00692"
   },
   {
     "id": "5B08D0004",
@@ -721,7 +778,167 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00692"
+    "zukan_no": "No.00693"
+  },
+  {
+    "id": "5B08D0005",
+    "name": "デビルロード",
+    "furigana": "でびるろーど",
+    "page_url": "https://dqfan527.xsrv.jp/2023/05/30/devil-lord/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/デビルロード.webp",
+    "search_keywords": [
+      "Batmandrill",
+      "転生モンスター",
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQ2",
+    "appearances": [
+      "DQ2",
+      "DQ2_HD2D",
+      "DQ10",
+      "DQ10_OFF",
+      "DQ11",
+      "DQMJ3",
+      "DQMJ3_P",
+      "FTR2",
+      "FTR3",
+      "FY1",
+      "DQH2",
+      "DQB2",
+      "DQBS",
+      "DQMSL",
+      "MSP",
+      "STAR",
+      "RIV",
+      "TACT",
+      "KSKS"
+    ],
+    "main_family": "あくま系",
+    "sub_family": "-",
+    "release_date": "1987年1月26日",
+    "zukan_no": "No.00694"
+  },
+  {
+    "id": "5B08D0006",
+    "name": "サイクロプス",
+    "furigana": "さいくろぷす",
+    "page_url": "https://dqfan527.xsrv.jp/2023/05/25/saikuropusu/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/サイクロプス.webp",
+    "search_keywords": [
+      "Cyclops",
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQ2",
+    "appearances": [
+      "DQ2",
+      "DQ2_HD2D",
+      "DQ7_3D",
+      "DQ7_RM",
+      "DQ8",
+      "DQ8_3D",
+      "DQ9",
+      "DQ10",
+      "DQ10_OFF",
+      "DQ11",
+      "DQM3",
+      "DQMJ3",
+      "DQMJ3_P",
+      "FY1",
+      "DQSW",
+      "DQB2",
+      "DQBS",
+      "DQMSL",
+      "MSP",
+      "STAR",
+      "RIV",
+      "WALK",
+      "TACT",
+      "champ"
+    ],
+    "main_family": "あくま系",
+    "sub_family": "-",
+    "release_date": "1987年1月26日",
+    "zukan_no": "No.00695"
+  },
+  {
+    "id": "5B08D0007",
+    "name": "アークデーモン",
+    "furigana": "あーくでーもん",
+    "page_url": "https://dqfan527.xsrv.jp/2023/05/29/arc-demon/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/アークデーモン.webp",
+    "search_keywords": [
+      "Archdemon",
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQ2",
+    "appearances": [
+      "DQ2",
+      "DQ2_HD2D",
+      "DQ5_DS",
+      "DQ7_3D",
+      "DQ8",
+      "DQ8_3D",
+      "DQ10",
+      "DQ10_OFF",
+      "DQM1",
+      "DQM1_3DS",
+      "DQM1_SP",
+      "DQM2",
+      "DQM2_3DS",
+      "DQM2_SP",
+      "DQM3",
+      "DQM4",
+      "DQMCH",
+      "DQMJ",
+      "DQMJ2",
+      "DQMJ2_P",
+      "DQMJ3",
+      "DQMJ3_P",
+      "FTR1",
+      "FTR2",
+      "FTR3",
+      "FY1",
+      "DQSW",
+      "DQH1",
+      "DQH2",
+      "DQB2",
+      "DQMB",
+      "DQBS",
+      "XB",
+      "DQMSL",
+      "MSP",
+      "STAR",
+      "RIV",
+      "WALK",
+      "TACT",
+      "KSKS",
+      "champ"
+    ],
+    "main_family": "あくま系",
+    "sub_family": "-",
+    "release_date": "1987年1月26日",
+    "zukan_no": "No.00696"
+  },
+  {
+    "id": "5B08D0008",
+    "name": "カースビエル",
+    "furigana": "かーすびえる",
+    "page_url": "https://dqfan527.xsrv.jp/2025/11/24/ka-subiel/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/カースビエル.webp",
+    "search_keywords": [
+      "Hypermalediction",
+      "ボス",
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQ2_HD2D",
+    "appearances": [
+      "DQ2_HD2D",
+      "WALK"
+    ],
+    "main_family": "あくま系",
+    "sub_family": "-",
+    "release_date": "2025年10月30日",
+    "zukan_no": "No.00697"
   },
   {
     "id": "6A08D0001",
@@ -762,7 +979,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1986年5月27日",
-    "zukan_no": "No.00807"
+    "zukan_no": "No.00812"
   },
   {
     "id": "6A08D0001-1",
@@ -786,7 +1003,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "2013年3月5日",
-    "zukan_no": "No.00808"
+    "zukan_no": "No.00813"
   },
   {
     "id": "6A08D0002",
@@ -806,7 +1023,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "2023年10月15日",
-    "zukan_no": "No.00809"
+    "zukan_no": "No.00814"
   },
   {
     "id": "6A08D0003",
@@ -871,7 +1088,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00810"
+    "zukan_no": "No.00815"
   },
   {
     "id": "6A08D0004",
@@ -890,7 +1107,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "2014年12月25日",
-    "zukan_no": "No.00811"
+    "zukan_no": "No.00816"
   },
   {
     "id": "7S08D0001",
@@ -936,7 +1153,167 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1986年5月27日",
-    "zukan_no": "No.00887"
+    "zukan_no": "No.00892"
+  },
+  {
+    "id": "7S08D0002",
+    "name": "アトラス",
+    "furigana": "あとらす",
+    "page_url": "https://dqfan527.xsrv.jp/2023/05/24/atlas/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/アトラス.webp",
+    "search_keywords": [
+      "Atlas",
+      "ボス",
+      "悪霊の神々",
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQ2",
+    "appearances": [
+      "DQ2",
+      "DQ2_HD2D",
+      "DQ9",
+      "DQ10",
+      "DQ10_OFF",
+      "DQM1_3DS",
+      "DQM1_SP",
+      "DQM2_3DS",
+      "DQM2_SP",
+      "DQM3",
+      "DQM4",
+      "DQMJ",
+      "DQMJ2",
+      "DQMJ2_P",
+      "DQMJ3",
+      "DQMJ3_P",
+      "FTR2",
+      "FTR3",
+      "FY1",
+      "DQSW",
+      "DQH1",
+      "DQH2",
+      "DQB2",
+      "DQMB",
+      "DQBS",
+      "XB",
+      "DQMSL",
+      "MSP",
+      "STAR",
+      "RIV",
+      "WALK",
+      "TACT",
+      "KSKS"
+    ],
+    "main_family": "あくま系",
+    "sub_family": "-",
+    "release_date": "1987年1月26日",
+    "zukan_no": "No.00893"
+  },
+  {
+    "id": "7S08D0003",
+    "name": "バズズ",
+    "furigana": "ばずず",
+    "page_url": "https://dqfan527.xsrv.jp/2023/05/24/bazuzu/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/バズズ.webp",
+    "search_keywords": [
+      "Pazuzu",
+      "ボス",
+      "悪霊の神々",
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQ2",
+    "appearances": [
+      "DQ2",
+      "DQ2_HD2D",
+      "DQ5",
+      "DQ5_PS2",
+      "DQ5_DS",
+      "DQ10",
+      "DQ10_OFF",
+      "DQM1_3DS",
+      "DQM1_SP",
+      "DQM2_3DS",
+      "DQM2_SP",
+      "DQM3",
+      "DQM4",
+      "DQMJ",
+      "DQMJ2",
+      "DQMJ2_P",
+      "DQMJ3",
+      "DQMJ3_P",
+      "FTR2",
+      "FTR3",
+      "FY1",
+      "DQH1",
+      "DQH2",
+      "DQB2",
+      "DQMB",
+      "DQBS",
+      "XB",
+      "DQMSL",
+      "MSP",
+      "STAR",
+      "RIV",
+      "WALK",
+      "TACT",
+      "KSKS"
+    ],
+    "main_family": "あくま系",
+    "sub_family": "-",
+    "release_date": "1987年1月26日",
+    "zukan_no": "No.00894"
+  },
+  {
+    "id": "7S08D0004",
+    "name": "ベリアル",
+    "furigana": "べりある",
+    "page_url": "https://dqfan527.xsrv.jp/2023/05/29/berial/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/ベリアル.webp",
+    "search_keywords": [
+      "Belial",
+      "ボス",
+      "悪霊の神々",
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQ2",
+    "appearances": [
+      "DQ2",
+      "DQ2_HD2D",
+      "DQ8",
+      "DQ8_3D",
+      "DQ10",
+      "DQ10_OFF",
+      "DQM1_3DS",
+      "DQM1_SP",
+      "DQM2_3DS",
+      "DQM2_SP",
+      "DQM3",
+      "DQM4",
+      "DQMJ",
+      "DQMJ2",
+      "DQMJ2_P",
+      "DQMJ3",
+      "DQMJ3_P",
+      "FTR2",
+      "FTR3",
+      "FY1",
+      "DQH1",
+      "DQH2",
+      "DQB2",
+      "DQMB",
+      "DQBS",
+      "XB",
+      "DQMSL",
+      "MSP",
+      "STAR",
+      "RIV",
+      "WALK",
+      "TACT",
+      "KSKS"
+    ],
+    "main_family": "あくま系",
+    "sub_family": "-",
+    "release_date": "1987年1月26日",
+    "zukan_no": "No.00895"
   },
   {
     "id": "CPM-CVS_LW09D0001",
@@ -959,7 +1336,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "2014年7月22日",
-    "zukan_no": "No.01013"
+    "zukan_no": "No.01021"
   },
   {
     "id": "CPM-DL_SU08D0001",
@@ -981,7 +1358,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "2026年12月3日",
-    "zukan_no": "No.01026"
+    "zukan_no": "No.01034"
   },
   {
     "id": "CPM-QSR_YS08D0001",
@@ -1002,6 +1379,6 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "2026年7月1日",
-    "zukan_no": "No.01042"
+    "zukan_no": "No.01050"
   }
 ]

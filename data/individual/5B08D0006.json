@@ -1,0 +1,67 @@
+{
+  "id": "5B08D0006",
+  "name": "サイクロプス",
+  "furigana": "さいくろぷす",
+  "english_name": "Cyclops",
+  "page_url": "https://dqfan527.xsrv.jp/2023/05/25/saikuropusu/",
+  "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/サイクロプス.webp",
+  "monster_family": "ギガンテス族",
+  "search_keywords": [
+    "Cyclops",
+    "公式イラストあり"
+  ],
+  "first_appearance": "DQ2",
+  "appearances": [
+    "DQ2",
+    "DQ2_HD2D",
+    "DQ7_3D",
+    "DQ7_RM",
+    "DQ8",
+    "DQ8_3D",
+    "DQ9",
+    "DQ10",
+    "DQ10_OFF",
+    "DQ11",
+    "DQM3",
+    "DQMJ3",
+    "DQMJ3_P",
+    "FY1",
+    "DQSW",
+    "DQB2",
+    "DQBS",
+    "DQMSL",
+    "MSP",
+    "STAR",
+    "RIV",
+    "WALK",
+    "TACT",
+    "champ"
+  ],
+  "main_family": "あくま系",
+  "sub_family": "-",
+  "other_families": [],
+  "release_date": "1987年1月26日",
+  "related_items": [],
+  "related_characters": [],
+  "zukan_no": "No.00695",
+  "prev_id": "5B08D0005",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2023/05/30/devil-lord/",
+  "next_id": "5B08D0007",
+  "next_page_url": "https://dqfan527.xsrv.jp/2023/05/29/arc-demon/",
+  "color_variants": [
+    {
+      "id": "6A08D0003",
+      "name": "ギガンテス",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/10/ギガンテス.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/05/25/gigantesu/"
+    },
+    {
+      "id": "7S08D0002",
+      "name": "アトラス",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/アトラス.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/05/24/atlas/"
+    }
+  ],
+  "related_items_details": [],
+  "related_characters_details": []
+}

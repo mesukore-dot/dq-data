@@ -1,0 +1,63 @@
+{
+  "id": "5B08D0005",
+  "name": "デビルロード",
+  "furigana": "でびるろーど",
+  "english_name": "Batmandrill",
+  "page_url": "https://dqfan527.xsrv.jp/2023/05/30/devil-lord/",
+  "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/デビルロード.webp",
+  "monster_family": "シルバーデビル族",
+  "search_keywords": [
+    "Batmandrill",
+    "転生モンスター",
+    "公式イラストあり"
+  ],
+  "first_appearance": "DQ2",
+  "appearances": [
+    "DQ2",
+    "DQ2_HD2D",
+    "DQ10",
+    "DQ10_OFF",
+    "DQ11",
+    "DQMJ3",
+    "DQMJ3_P",
+    "FTR2",
+    "FTR3",
+    "FY1",
+    "DQH2",
+    "DQB2",
+    "DQBS",
+    "DQMSL",
+    "MSP",
+    "STAR",
+    "RIV",
+    "TACT",
+    "KSKS"
+  ],
+  "main_family": "あくま系",
+  "sub_family": "-",
+  "other_families": [],
+  "release_date": "1987年1月26日",
+  "related_items": [],
+  "related_characters": [],
+  "zukan_no": "No.00694",
+  "prev_id": "5B08D0004",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2023/05/30/dark-eye/",
+  "next_id": "5B08D0006",
+  "next_page_url": "https://dqfan527.xsrv.jp/2023/05/25/saikuropusu/",
+  "color_variants": [
+    {
+      "id": "4C08D0008",
+      "name": "シルバーデビル",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/シルバーデビル.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/05/26/silver-devil/"
+    },
+    {
+      "id": "7S08D0003",
+      "name": "バズズ",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/バズズ.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/05/24/bazuzu/"
+    }
+  ],
+  "related_items_details": [],
+  "related_characters_details": []
+}
