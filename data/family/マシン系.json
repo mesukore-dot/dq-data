@@ -574,7 +574,7 @@
     "main_family": "マシン系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00823"
+    "zukan_no": "No.00824"
   },
   {
     "id": "6A11M0002",
@@ -621,7 +621,7 @@
     "main_family": "マシン系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00824"
+    "zukan_no": "No.00825"
   },
   {
     "id": "6A11M0003",
@@ -646,7 +646,7 @@
     "main_family": "マシン系",
     "sub_family": "-",
     "release_date": "2015年4月30日",
-    "zukan_no": "No.00825"
+    "zukan_no": "No.00826"
   },
   {
     "id": "6A11M0004",
@@ -666,7 +666,7 @@
     "main_family": "マシン系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00826"
+    "zukan_no": "No.00827"
   },
   {
     "id": "7S11M0001",
@@ -692,7 +692,7 @@
     "main_family": "マシン系",
     "sub_family": "-",
     "release_date": "2008年3月14日",
-    "zukan_no": "No.00902"
+    "zukan_no": "No.00904"
   },
   {
     "id": "7S11M0002",
@@ -737,7 +737,7 @@
     "main_family": "マシン系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00903"
+    "zukan_no": "No.00905"
   },
   {
     "id": "8SS11M0001",
@@ -770,7 +770,7 @@
     "main_family": "マシン系",
     "sub_family": "-",
     "release_date": "2010年4月28日",
-    "zukan_no": "No.00944"
+    "zukan_no": "No.00946"
   },
   {
     "id": "8SS11M0002",
@@ -794,7 +794,7 @@
     "main_family": "マシン系",
     "sub_family": "-",
     "release_date": "2003年3月29日",
-    "zukan_no": "No.00945"
+    "zukan_no": "No.00947"
   },
   {
     "id": "8SS11M0003",
@@ -816,7 +816,7 @@
     "main_family": "マシン系",
     "sub_family": "-",
     "release_date": "2014年2月6日",
-    "zukan_no": "No.00946"
+    "zukan_no": "No.00948"
   },
   {
     "id": "8SS11M0004",
@@ -855,7 +855,7 @@
     "main_family": "マシン系",
     "sub_family": "-",
     "release_date": "2008年1月11日",
-    "zukan_no": "No.00947"
+    "zukan_no": "No.00949"
   },
   {
     "id": "CPM-CVS_LW11M0001",
@@ -878,7 +878,7 @@
     "main_family": "マシン系",
     "sub_family": "-",
     "release_date": "2023年1月24日",
-    "zukan_no": "No.01022"
+    "zukan_no": "No.01024"
   },
   {
     "id": "CPM-DL_CO11M0001",
@@ -898,7 +898,7 @@
     "main_family": "マシン系",
     "sub_family": "-",
     "release_date": "2023年1月13日",
-    "zukan_no": "No.01031"
+    "zukan_no": "No.01033"
   },
   {
     "id": "CPM-MAG_TV11M0001",
@@ -918,6 +918,6 @@
     "main_family": "マシン系",
     "sub_family": "-",
     "release_date": "2026年12月3日",
-    "zukan_no": "No.01039"
+    "zukan_no": "No.01041"
   }
 ]
