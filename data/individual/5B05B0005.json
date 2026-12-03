@@ -1,0 +1,37 @@
+{
+  "id": "5B05B0005",
+  "name": "エンバービート",
+  "furigana": "えんばーびーと",
+  "english_name": "-",
+  "page_url": "https://dqfan527.xsrv.jp/2026/07/25/enber-beat/",
+  "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/07/エンバービート.webp",
+  "monster_family": "ファンキーバード族",
+  "search_keywords": [
+    "公式イラストあり"
+  ],
+  "first_appearance": "DQM4",
+  "appearances": [
+    "DQM4"
+  ],
+  "main_family": "鳥系",
+  "sub_family": "-",
+  "other_families": [],
+  "release_date": "2026年12月3日",
+  "related_items": [],
+  "related_characters": [],
+  "zukan_no": "No.00687",
+  "prev_id": "5B05B0004",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2025/11/19/kuresensu/",
+  "next_id": "5B06B0001",
+  "next_page_url": "https://dqfan527.xsrv.jp/2023/01/28/%e3%81%97%e3%81%ae%e3%81%95%e3%81%9d%e3%82%8a/",
+  "color_variants": [
+    {
+      "id": "4C05B0004",
+      "name": "ファンキーバード",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/ファンキーバード.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2024/09/30/funkybird/"
+    }
+  ],
+  "related_items_details": [],
+  "related_characters_details": []
+}
