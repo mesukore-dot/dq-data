@@ -317,8 +317,8 @@
     }
   ],
   "dqm4_drops": {
-    "normal": "IT-05H1N0001",
-    "rare": ""
+    "normal": "null",
+    "rare": "null"
   },
   "dqm4_default_skill": "",
   "dqm4_wild_skills": [
