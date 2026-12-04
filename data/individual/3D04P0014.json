@@ -1,0 +1,52 @@
+{
+  "id": "3D04P0014",
+  "name": "枯れころがし",
+  "furigana": "かれころがし",
+  "english_name": "-",
+  "page_url": "https://dqfan527.xsrv.jp/2026/12/04/karekorogashi/",
+  "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/枯れころがし.webp",
+  "monster_family": "サボテンボール族",
+  "search_keywords": [
+    "コガラッサ",
+    "こがらっさ",
+    "ボス",
+    "公式イラストあり"
+  ],
+  "first_appearance": "DQM4",
+  "appearances": [
+    "DQM4"
+  ],
+  "main_family": "植物系",
+  "sub_family": "-",
+  "other_families": [],
+  "release_date": "2026年12月3日",
+  "related_items": [],
+  "related_characters": [],
+  "zukan_no": "No.00349",
+  "prev_id": "3D04P0013",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2024/06/20/rotten-apple/",
+  "next_id": "3D05B0001",
+  "next_page_url": "https://dqfan527.xsrv.jp/2023/01/25/%e3%83%89%e3%83%a9%e3%82%ad%e3%83%bc%e3%83%9e/",
+  "color_variants": [
+    {
+      "id": "2E04P0005",
+      "name": "サボテンボール",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/10/サボテンボール.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/09/26/saboten-ball/"
+    },
+    {
+      "id": "2E04P0005-1",
+      "name": "サボテンゴールド",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/10/サボテンゴールド.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2024/03/14/saboten-gold/"
+    },
+    {
+      "id": "3D04P0008",
+      "name": "ダンスニードル",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/10/ダンスニードル.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/11/30/dance-needle/"
+    }
+  ],
+  "related_items_details": [],
+  "related_characters_details": []
+}
