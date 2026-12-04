@@ -937,6 +937,33 @@
     "zukan_no": "No.00520"
   },
   {
+    "id": "4C05B0004",
+    "name": "ファンキーバード",
+    "furigana": "ふぁんきーばーど",
+    "page_url": "https://dqfan527.xsrv.jp/2024/09/30/funkybird/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/ファンキーバード.webp",
+    "search_keywords": [
+      "FunkyBird",
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQM1",
+    "appearances": [
+      "DQM1",
+      "DQM1_3DS",
+      "DQM1_SP",
+      "DQM2",
+      "DQM2_3DS",
+      "DQM2_SP",
+      "DQM4",
+      "DQMSL",
+      "RIV"
+    ],
+    "main_family": "鳥系",
+    "sub_family": "-",
+    "release_date": "1998年9月25日",
+    "zukan_no": "No.00521"
+  },
+  {
     "id": "5B05B0001",
     "name": "スターキメラ",
     "furigana": "すたーきめら",
@@ -983,7 +1010,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "1986年5月27日",
-    "zukan_no": "No.00681"
+    "zukan_no": "No.00682"
   },
   {
     "id": "5B05B0001-1",
@@ -1016,7 +1043,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "2013年3月5日",
-    "zukan_no": "No.00682"
+    "zukan_no": "No.00683"
   },
   {
     "id": "5B05B0002",
@@ -1039,7 +1066,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "2017年7月29日",
-    "zukan_no": "No.00683"
+    "zukan_no": "No.00684"
   },
   {
     "id": "5B05B0003",
@@ -1059,7 +1086,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "2025年10月30日",
-    "zukan_no": "No.00684"
+    "zukan_no": "No.00685"
   },
   {
     "id": "5B05B0004",
@@ -1081,7 +1108,25 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "2025年10月30日",
-    "zukan_no": "No.00685"
+    "zukan_no": "No.00686"
+  },
+  {
+    "id": "5B05B0005",
+    "name": "エンバービート",
+    "furigana": "えんばーびーと",
+    "page_url": "https://dqfan527.xsrv.jp/2026/07/25/enber-beat/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/07/エンバービート.webp",
+    "search_keywords": [
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQM4",
+    "appearances": [
+      "DQM4"
+    ],
+    "main_family": "鳥系",
+    "sub_family": "-",
+    "release_date": "2026年12月3日",
+    "zukan_no": "No.00687"
   },
   {
     "id": "6A05B0001",
@@ -1101,7 +1146,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "2025年10月30日",
-    "zukan_no": "No.00808"
+    "zukan_no": "No.00810"
   },
   {
     "id": "6A05B0002",
@@ -1123,7 +1168,7 @@
     "main_family": "鳥系",
     "sub_family": "炎・マグマ",
     "release_date": "2023年12月1日",
-    "zukan_no": "No.00809"
+    "zukan_no": "No.00811"
   },
   {
     "id": "7S05B0001",
@@ -1156,7 +1201,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "1996年12月6日",
-    "zukan_no": "No.00892"
+    "zukan_no": "No.00894"
   },
   {
     "id": "9X05B0001",
@@ -1192,7 +1237,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00983"
+    "zukan_no": "No.00985"
   },
   {
     "id": "9X05B0002",
@@ -1231,7 +1276,7 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "2004年11月27日",
-    "zukan_no": "No.00984"
+    "zukan_no": "No.00986"
   },
   {
     "id": "CPM-MAG_VJ05B0001",
@@ -1251,6 +1296,6 @@
     "main_family": "鳥系",
     "sub_family": "-",
     "release_date": "2026年12月3日",
-    "zukan_no": "No.01044"
+    "zukan_no": "No.01046"
   }
 ]
