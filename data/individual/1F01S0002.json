@@ -235,7 +235,7 @@
   "dqm4_rank": "G",
   "dqm4_family": "スライム系",
   "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-バブルスライム.webp",
-  "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-バブルスライム.webp",
+  "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-バブルスライム-2.webp",
   "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/05/29/bubble-slime/#DQM4",
   "dqm4_mamechishiki": "もとは普通のスライムだったが　毒沼のエキスが　しみこんで　身体がドロドロに　くずれてしまったのだという。",
   "dqm4_max_stats": {
@@ -306,10 +306,10 @@
   ],
   "dqm4_children": [
     {
-      "result_id": "null",
+      "result_id": "023",
       "type": "special",
       "partners": [
-        "null"
+        "469"
       ]
     }
   ],
