@@ -235,6 +235,120 @@
     }
   },
   {
+    "id": "1F06B0009",
+    "dqm4_no": "388",
+    "dqm4_name": "リップス",
+    "dqm4_ruby": "りっぷす",
+    "dqm4_rank": "G",
+    "dqm4_family": "悪魔系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-リップス.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-リップス.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/09/23/ripps/#DQM4",
+    "dqm4_mamechishiki": "ぷっくりとした　くちびるが　チャームポイントの魔物。リップグロスを持ち歩き　こまめに　お手入れをしている。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "野生","配合"
+        ],
+
+        "dqm4_habitats": [
+          {
+            "region": "カレキ地方",
+            "area": "沈黙のほこら・地下1階",
+            "time": "昼夜",
+            "weather": ""
+          }
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "null",
+      "rare": "null"
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "null",
+        "materials": ["null", "null"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "null",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "0",
+      "water": "50",
+      "wind": "50",
+      "earth": "50",
+      "explosion": "-25",
+      "ice": "25",
+      "thunder": "0",
+      "light": "0",
+      "dark": "0",
+      "weaken": "-25",
+      "dazzle": "0",
+      "seal": "50",
+      "mp_drain": "25",
+
+      "confusion": "25",
+      "sleep": "50",
+      "paralyze": "50",
+      "skip_turn": "-25",
+      "poison": "0",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
     "id": "1F07W0001",
     "dqm4_no": "156",
     "dqm4_name": "フロッガー",
