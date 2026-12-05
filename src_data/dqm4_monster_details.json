@@ -21,7 +21,7 @@
     },
 
     "dqm4_obtain_methods": [
-      "野生","特殊配合"
+      "野生","系統配合","特殊配合"
         ],
 
         "dqm4_habitats": [
@@ -55,6 +55,11 @@
     ],
 
     "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["ゾンビ系", "物質系"],
+        "note": "どちらかがFランクである必要があります。"
+      },
       {
         "type": "special",
         "materials": ["308", "ゾンビ系"]
@@ -172,7 +177,7 @@
       {
         "type": "family",
         "materials": ["ゾンビ系", "自然系"],
-        "note": "どちらかがGランク以上"
+        "note": "どちらかがGランクである必要があります。"
       }
     ],
 
@@ -204,6 +209,117 @@
       "paralyze": "25",
       "skip_turn": "25",
       "poison": "50",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
+    "dqm4_no": "395",
+    "dqm4_name": "はりつきあくま",
+    "dqm4_ruby": "はりつきあくま",
+    "dqm4_rank": "F",
+    "dqm4_family": "悪魔系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-はりつきあくま.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-はりつきあくま.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2025/03/08/sticky-demon/#DQM4",
+    "dqm4_mamechishiki": "天井にはりつき　獲物を襲う悪魔。はりつくチカラは魔法によるものと　思われていたが　最近の研究で　純粋な筋力によるものとわかった。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "系統配合","特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["悪魔系", "ゾンビ系"],
+        "note": "どちらかがFランクである必要があります。"
+      },
+      {
+        "type": "special",
+        "materials": ["ゾンビ系", "386"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "null",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "0",
+      "water": "50",
+      "wind": "50",
+      "earth": "25",
+      "explosion": "0",
+      "ice": "0",
+      "thunder": "0",
+      "light": "0",
+      "dark": "25",
+      "weaken": "0",
+      "dazzle": "0",
+      "seal": "0",
+      "mp_drain": "50",
+
+      "confusion": "50",
+      "sleep": "50",
+      "paralyze": "0",
+      "skip_turn": "0",
+      "poison": "0",
       "death": "0"
     },
     "dqm4_resistances_l": {
@@ -598,7 +714,7 @@
     },
 
     "dqm4_obtain_methods": [
-      "野生","系統配合"
+      "野生","特殊配合"
         ],
 
         "dqm4_habitats": [
@@ -639,9 +755,8 @@
 
     "dqm4_parents": [
       {
-        "type": "family",
-        "materials": ["自然系", "魔獣系"],
-        "note": "どちらかがGランク以上"
+        "type": "special",
+        "materials": ["155", "225"]
       }
     ],
 
@@ -756,7 +871,7 @@
       {
         "type": "family",
         "materials": ["スライム系", "ドラゴン系"],
-        "note": "どちらかがFランク以上"
+        "note": "どちらかがFランクである必要があります。"
       },
       {
         "type": "special",
@@ -837,7 +952,7 @@
     },
 
     "dqm4_obtain_methods": [
-      "野生","特殊配合"
+      "野生","系統配合","特殊配合"
         ],
 
         "dqm4_habitats": [
@@ -871,6 +986,11 @@
     ],
 
     "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["スライム系", "魔獣系"],
+        "note": "どちらかがFランクである必要があります。"
+      },
       {
         "type": "special",
         "materials": ["001", "魔獣系"]
@@ -988,7 +1108,7 @@
       {
         "type": "family",
         "materials": ["スライム系", "ゾンビ系"],
-        "note": "どちらかがGランク以上"
+        "note": "どちらかがGランクである必要があります。"
       }
     ],
 
