@@ -1714,6 +1714,111 @@
     }
   },
   {
+    "id": "",
+    "dqm4_no": "024",
+    "dqm4_name": "エンゼルスライム",
+    "dqm4_ruby": "えんぜるすらいむ",
+    "dqm4_rank": "E",
+    "dqm4_family": "スライム系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-エンゼルスライム.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-エンゼルスライム.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/10/25/angel-slime/#DQM4",
+    "dqm4_mamechishiki": "天界から来たというスライム。竜の神の　しもべとして　この荒れ果てた世界に　愛を振りまくのが役目。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["010", "167"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "null",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "25",
+      "water": "0",
+      "wind": "0",
+      "earth": "-25",
+      "explosion": "25",
+      "ice": "0",
+      "thunder": "75",
+      "light": "75",
+      "dark": "-25",
+      "weaken": "0",
+      "dazzle": "50",
+      "seal": "25",
+      "mp_drain": "-25",
+      "confusion": "0",
+      "sleep": "25",
+      "paralyze": "75",
+      "skip_turn": "0",
+      "poison": "0",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
     "id": "1F01S0005",
     "dqm4_no": "021",
     "dqm4_name": "ぶちスライム",
