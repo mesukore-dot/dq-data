@@ -91,6 +91,7 @@
   },
   "dqm4_obtain_methods": [
     "野生",
+    "系統配合",
     "特殊配合"
   ],
   "dqm4_habitats": [
@@ -139,6 +140,14 @@
     }
   ],
   "dqm4_parents": [
+    {
+      "type": "family",
+      "materials": [
+        "ゾンビ系",
+        "物質系"
+      ],
+      "note": "どちらかがFランクである必要があります。"
+    },
     {
       "type": "special",
       "materials": [
