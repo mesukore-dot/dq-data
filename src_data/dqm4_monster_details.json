@@ -1040,6 +1040,115 @@
   },
   {
     "id": "",
+    "dqm4_no": "099",
+    "dqm4_name": "かればなドラゴ",
+    "dqm4_ruby": "かればなどらご",
+    "dqm4_rank": "D",
+    "dqm4_family": "ドラゴン系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-かればなドラゴ.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-かればなドラゴ.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2026/11/11/karebana-drago/#DQM4",
+    "dqm4_mamechishiki": "冬支度をした　はなまきドラゴが　元の姿に戻れなくなった。枯れ葉で　ふかふかの巣を作るが　北風に吹き飛ばされてしまう。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "野生","系統配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["ドラゴン系", "ゾンビ系"],
+        "note": "どちらかがDランクである必要があります。"
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "182",
+        "type": "special",
+        "partners": ["165"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "0",
+      "water": "50",
+      "wind": "0",
+      "earth": "0",
+      "explosion": "0",
+      "ice": "50",
+      "thunder": "50",
+      "light": "25",
+      "dark": "-25",
+      "weaken": "50",
+      "dazzle": "0",
+      "seal": "0",
+      "mp_drain": "0",
+
+      "confusion": "50",
+      "sleep": "0",
+      "paralyze": "50",
+      "skip_turn": "0",
+      "poison": "0",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "076",
     "dqm4_name": "フェアリードラゴン",
     "dqm4_ruby": "ふぇありーどらごん",
