@@ -262,8 +262,10 @@
         ],
         
 
-    "dqm4_drops": {
-    },
+        "dqm4_drops": {
+          "normal": "",
+          "rare": ""
+        },
 
     "dqm4_default_skill": "",
     "dqm4_wild_skills": ["", ""],
