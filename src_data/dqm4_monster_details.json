@@ -952,18 +952,10 @@
         ],
 
         "dqm4_habitats": [
-          {
-            "region": "カレキ地方",
-            "area": "沈黙のほこら・地下1階",
-            "time": "昼夜",
-            "weather": ""
-          }
         ],
         
 
     "dqm4_drops": {
-      "normal": "null",
-      "rare": "null"
     },
 
     "dqm4_default_skill": "",
