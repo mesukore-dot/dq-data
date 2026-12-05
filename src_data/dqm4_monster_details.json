@@ -1,5 +1,114 @@
 [
   {
+    "id": "",
+    "dqm4_no": "492",
+    "dqm4_name": "メイデンドール",
+    "dqm4_ruby": "めいでんどーる",
+    "dqm4_rank": "E",
+    "dqm4_family": "ゾンビ系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-メイデンドール.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-メイデンドール.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/11/30/iron-maiden/#DQM4",
+    "dqm4_mamechishiki": "幼くして死んだ　少女の魂が　乗り移ったという呪いの人形。さみしがり屋で　いつも　友達を求め　さまよっている。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "野生","系統配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["ゾンビ系", "悪魔系"],
+        "note": "どちらかがEランクである必要があります。"
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "null",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "-25",
+      "water": "25",
+      "wind": "0",
+      "earth": "50",
+      "explosion": "0",
+      "ice": "50",
+      "thunder": "0",
+      "light": "25",
+      "dark": "25",
+      "weaken": "0",
+      "dazzle": "-25",
+      "seal": "75",
+      "mp_drain": "50",
+
+      "confusion": "0",
+      "sleep": "0",
+      "paralyze": "0",
+      "skip_turn": "0",
+      "poison": "50",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
     "id": "1F13Z0004",
     "dqm4_no": "476",
     "dqm4_name": "マドハンド",
