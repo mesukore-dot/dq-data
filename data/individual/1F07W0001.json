@@ -60,7 +60,7 @@
   },
   "dqm4_obtain_methods": [
     "野生",
-    "系統配合"
+    "特殊配合"
   ],
   "dqm4_habitats": [
     {
@@ -115,12 +115,11 @@
   ],
   "dqm4_parents": [
     {
-      "type": "family",
+      "type": "special",
       "materials": [
-        "自然系",
-        "魔獣系"
-      ],
-      "note": "どちらかがGランク以上"
+        "155",
+        "225"
+      ]
     }
   ],
   "dqm4_children": [
