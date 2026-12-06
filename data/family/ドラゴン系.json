@@ -63,6 +63,7 @@
       "DQM2",
       "DQM2_3DS",
       "DQM2_SP",
+      "DQM4",
       "DQMSL",
       "RIV",
       "WALK"
@@ -123,6 +124,7 @@
     ],
     "first_appearance": "DQTR",
     "appearances": [
+      "DQM4",
       "DQTR",
       "STAR",
       "TACT"
@@ -257,6 +259,7 @@
       "DQM2_3DS",
       "DQM2_SP",
       "DQM3",
+      "DQM4",
       "DQMJ3",
       "DQMJ3_P",
       "DQMSL",
@@ -353,6 +356,7 @@
       "DQ7_3D",
       "DQ10",
       "DQ10_OFF",
+      "DQM4",
       "DQMJ3",
       "DQMJ3_P",
       "FTR3",
@@ -622,6 +626,7 @@
       "DQM1_SP",
       "DQM2_3DS",
       "DQM2_SP",
+      "DQM4",
       "DQMJ",
       "DQMJ2",
       "DQMJ2_P",
@@ -756,6 +761,7 @@
       "DQM2_3DS",
       "DQM2_SP",
       "DQM3",
+      "DQM4",
       "DQMJ3",
       "DQMJ3_P",
       "MRMR1",
@@ -1772,6 +1778,7 @@
       "DQM2_3DS",
       "DQM2_SP",
       "DQM3",
+      "DQM4",
       "DQMCH",
       "DQMSL"
     ],
