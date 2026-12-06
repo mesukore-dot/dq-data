@@ -926,7 +926,7 @@
     "first_appearance": "DQ4",
     "appearances": [
       "DQ4","DQ4_PS","DQ5","DQ5_PS2","DQ5_DS","DQ10","DQ11",
-      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQMJ2_P",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ2_P",
       "DQMB",
       "DQMSL","MSP","STAR","WALK","TACT"
     ],
@@ -949,7 +949,7 @@
     "first_appearance": "DQ4",
     "appearances": [
       "DQ4","DQ4_PS","DQ5","DQ5_PS2","DQ5_DS","DQ10","DQ11",
-      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQMJ2_P",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ2_P",
       "DQMB",
       "DQMSL","MSP","STAR","RIV","WALK","TACT","KSKS","DQSG"
     ],
@@ -1016,7 +1016,7 @@
     "first_appearance": "DQ4",
     "appearances": [
       "DQ4","DQ4_PS","DQ9","DQ10","DQ11",
-      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQMCH","DQMJ3_P",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMCH","DQMJ3_P",
       "DQMSL","MSP","STAR","RIV"
     ],
     "main_family": "エレメント系",
@@ -2499,7 +2499,7 @@
     "first_appearance": "DQ3",
     "appearances": [
       "DQ1_HD2D","DQ2_HD2D","DQ3","DQ3_SFC","DQ3_GBC","DQ3_HD2D","DQ6","DQ7_3D","DQ9","DQ10","DQ10_OFF",
-      "DQM3","DQMJ3","DQMJ3_P",
+      "DQM3","DQM4","DQMJ3","DQMJ3_P",
       "FY1","DQH2","DQB2",
       "DQMSL","MSP","STAR","RIV","WALK","TACT","KSKS","champ"
     ],
@@ -2522,7 +2522,7 @@
     "first_appearance": "DQ3",
     "appearances": [
       "DQ1_HD2D","DQ2_HD2D","DQ3","DQ3_SFC","DQ3_GBC","DQ3_HD2D","DQ6","DQ7_3D","DQ9","DQ10","DQ10_OFF",
-      "DQM3","DQMJ3","DQMJ3_P",
+      "DQM3","DQM4","DQMJ3","DQMJ3_P",
       "FY1","DQH2","DQB2",
       "DQMSL","MSP","STAR","RIV","WALK","TACT","KSKS"
     ],
@@ -2700,7 +2700,7 @@
     "first_appearance": "DQ5",
     "appearances": [
       "DQ5","DQ5_PS2","DQ5_DS","DQ7","DQ7_3D","DQ7_RM","DQ10","DQ9","DQ10","DQ10_OFF",
-      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQMCH","DQMJ3","DQMJ3_P",
+      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMCH","DQMJ3","DQMJ3_P",
       "DQMB",
       "MSP","STAR","RIV","WALK"
     ],
@@ -2925,7 +2925,7 @@
     "first_appearance": "DQ10",
     "appearances": [
       "DQ10","DQ10_OFF","DQ11",
-      "DQM3","DQMJ3","DQMJ3_P",
+      "DQM3","DQM4","DQMJ3","DQMJ3_P",
       "DQMSL","RIV","WALK","KSKS"
     ],
     "main_family": "けもの系",
@@ -3055,7 +3055,7 @@
     "first_appearance": "DQ10",
     "appearances": [
       "DQ10","DQ10_OFF",
-      "DQM3",
+      "DQM3","DQM4",
       "DQBS"
     ],
     "main_family": "水系",
@@ -3100,7 +3100,7 @@
     "first_appearance": "DQ10",
     "appearances": [
       "DQ10","DQ10_OFF",
-      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQMJ3","DQMJ3_P",
+      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ3","DQMJ3_P",
       "DQMSL","STAR"
     ],
     "main_family": "ドラゴン系",
@@ -3243,7 +3243,8 @@
     "search_keywords": ["Flatulent ferret","公式イラスト待機中"],
     "first_appearance": "DQ5",
     "appearances": [
-      "DQ5","DQ5_PS2","DQ5_DS"
+      "DQ5","DQ5_PS2","DQ5_DS",
+      "DQM4"
     ],
     "main_family": "けもの系",
     "sub_family": "-",
@@ -4820,7 +4821,7 @@
     "first_appearance": "DQ6",
     "appearances": [
       "DQ6","DQ8","DQ8_3D","DQ11",
-      "DQM2_3DS","DQM2_SP","DQM3",
+      "DQM2_3DS","DQM2_SP","DQM3","DQM4",
       "DQMB",
       "DQMSL","STAR","RIV","TACT"
     ],
@@ -5085,7 +5086,7 @@
     "first_appearance": "DQ5",
     "appearances": [
       "DQ5","DQ5_PS2","DQ5_DS",
-      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQMJ2","DQMJ2_P",
+      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM4","DQMJ2","DQMJ2_P",
       "DQMSL"
     ],
     "main_family": "ゾンビ系",
@@ -5814,7 +5815,7 @@
     "first_appearance": "DQ3",
     "appearances": [
       "DQ1_HD2D","DQ3","DQ3_SFC","DQ3_GBC","DQ3_HD2D",
-      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQMCH","DQMJ3","DQMJ3_P",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMCH","DQMJ3","DQMJ3_P",
       "DQMSL","STAR"
     ],
     "main_family": "ゾンビ系",
@@ -6222,7 +6223,7 @@
     "first_appearance": "DQ1",
     "appearances": [
       "DQ1","DQ1_HD2D","DQ2_HD2D","DQ11",
-      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQMJ2","DQMJ2_P",
+      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM4","DQMJ2","DQMJ2_P",
       "DQB1","DQB2",
       "STAR","WALK","TACT"
     ],
@@ -6709,7 +6710,7 @@
     "first_appearance": "DQ7",
     "appearances": [
       "DQ7","DQ7_3D","DQ10","DQ10_OFF",
-      "DQM2","DQM2_3DS","DQM2_SP","DQM3",
+      "DQM2","DQM2_3DS","DQM2_SP","DQM3","DQM4",
       "FTR3",
       "DQMSL","RIV"
     ],
@@ -8036,7 +8037,7 @@
     "first_appearance": "DQ3",
     "appearances": [
       "DQ2_HD2D","DQ3","DQ3_SFC","DQ3_GBC","DQ3_HD2D","DQ8","DQ8_3D","DQ11",
-      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQMJ","DQMJ2","DQMJ2_P","DQMJ3","DQMJ3_P",
+      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ","DQMJ2","DQMJ2_P","DQMJ3","DQMJ3_P",
       "DQMSL","MSP","STAR","RIV","WALK","TACT","KSKS","DQSG"
     ],
     "main_family": "鳥系",
@@ -8261,7 +8262,7 @@
     "first_appearance": "DQ6",
     "appearances": [
       "DQ6","DQ7","DQ7_3D","DQ7_RM","DQ8","DQ8_3D","DQ11",
-      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQMCH","DQMJ","DQMJ2","DQMJ2_P",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMCH","DQMJ","DQMJ2","DQMJ2_P",
       "FY1",
       "DQMSL","MSP","STAR","RIV","WALK","TACT","KSKS"
     ],
@@ -8327,7 +8328,7 @@
     "first_appearance": "DQ1",
     "appearances": [
       "DQ1","DQ1_HD2D","DQ2_HD2D","DQ9","DQ10","DQ10_OFF",
-      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQM4",
       "DQB1","DQB2",
       "DQMB",
       "DQMSL","MSP","STAR","RIV","WALK","TACT","DQSG"
@@ -8461,7 +8462,7 @@
     "first_appearance": "DQ3",
     "appearances": [
       "DQ2_HD2D","DQ3","DQ3_SFC","DQ3_GBC","DQ3_HD2D","DQ7_3D","DQ10","DQ10_OFF",
-      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQMJ2","DQMJ2_P",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ2","DQMJ2_P",
       "FY1","DQB1","DQB2",
       "DQMB","DQBS",
       "DQMSL","MSP","STAR","RIV","WALK","TACT"
@@ -8794,7 +8795,7 @@
     "first_appearance": "DQ11",
     "appearances": [
       "DQ10","DQ11",
-      "DQM1_SP","DQM2_SP","DQM3",
+      "DQM1_SP","DQM2_SP","DQM3","DQM4",
       "STAR","RIV","WALK","TACT"
     ],
     "main_family": "物質系",
@@ -10092,7 +10093,7 @@
     "first_appearance": "DQ2",
     "appearances": [
       "DQ2","DQ2_HD2D","DQ6","DQ7","DQ7_3D","DQ7_RM","DQ8","DQ8_3D","DQ10","DQ10_OFF","DQ11",
-      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQMJ","DQMJ2","DQMJ2_P",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ","DQMJ2","DQMJ2_P",
       "FTR1","FTR2","FTR3","FY1","DQH2",
       "DQMB",
       "DQMSL","MSP","STAR","RIV","WALK","TACT","KSKS"
@@ -10929,7 +10930,7 @@
     "first_appearance": "DQ6",
     "appearances": [
       "DQ6","DQ10","DQ10_OFF",
-      "DQM3",
+      "DQM3","DQM4",
       "FY1",
       "DQBS",
       "MSP","STAR","RIV","WALK","TACT"
@@ -11319,7 +11320,7 @@
     "first_appearance": "DQ11",
     "appearances": [
       "DQ11",
-      "DQM1_SP","DQM2_SP","DQM3",
+      "DQM1_SP","DQM2_SP","DQM3","DQM4",
       "DQMSL","RIV"
     ],
     "main_family": "マシン系",
@@ -11810,7 +11811,7 @@
     "first_appearance": "DQ10",
     "appearances": [
       "DQ10","DQ10_OFF",
-      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQMJ3","DQMJ3_P",
+      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ3","DQMJ3_P",
       "DQBS",
       "RIV","TACT"
     ],
@@ -12157,7 +12158,7 @@
     "first_appearance": "DQ4",
     "appearances": [
       "DQ4","DQ4_PS",
-      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQMCH","DQMJ3","DQMJ3_P",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMCH","DQMJ3","DQMJ3_P",
       "STAR","TACT"
     ],
     "main_family": "植物系",
@@ -12382,7 +12383,7 @@
     "first_appearance": "DQ6",
     "appearances": [
       "DQ6","DQ8","DQ8_3D","DQ11",
-      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQMJ","DQMJ2","DQMJ2_P",
+      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ","DQMJ2","DQMJ2_P",
       "DQMB",
       "STAR","RIV","TACT"
     ],
@@ -12456,7 +12457,7 @@
     "first_appearance": "DQ5",
     "appearances": [
       "DQ5","DQ5_PS2","DQ5_DS","DQ7_3D","DQ7_RM","DQ11",
-      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQMCH","DQMJ","DQMJ2","DQMJ2_P","DQMJ3","DQMJ3_P",
+      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMCH","DQMJ","DQMJ2","DQMJ2_P","DQMJ3","DQMJ3_P",
       "DQB1","DQB2",
       "DQMSL","MSP","STAR","RIV","WALK","TACT","KSKS","champ"
     ],
@@ -12480,7 +12481,7 @@
     "first_appearance": "DQ5",
     "appearances": [
       "DQ5","DQ5_PS2","DQ5_DS",
-      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQMCH","DQMJ2","DQMJ2_P",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMCH","DQMJ2","DQMJ2_P",
       "DQMB",
       "DQMSL","STAR","RIV","WALK"
     ],
@@ -12891,7 +12892,7 @@
     "first_appearance": "DQ4",
     "appearances": [
       "DQ4","DQ4_PS","DQ10","DQ10_OFF","DQ11",
-      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQMJ2_P",
+      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ2_P",
       "DQMSL","STAR","RIV","WALK","TACT"
     ],
     "main_family": "けもの系",
@@ -12960,7 +12961,7 @@
     "first_appearance": "DQ4",
     "appearances": [
       "DQ4","DQ4_PS","DQ10","DQ11",
-      "DQM3","DQMJ3","DQMJ3_P",
+      "DQM3","DQM4","DQMJ3","DQMJ3_P",
       "FY1","DQH2",
       "DQMSL","MSP","STAR","RIV","WALK","TACT","champ"
     ],
@@ -13340,7 +13341,7 @@
     "first_appearance": "DQ4",
     "appearances": [
       "DQ4","DQ4_PS","DQ7","DQ7_3D","DQ7_RM",
-      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQMCH",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMCH",
       "DQMB",
       "DQMSL","STAR","RIV","WALK","TACT","DQSG"
     ],
@@ -13944,7 +13945,7 @@
     "first_appearance": "DQ2",
     "appearances": [
      "DQ1_HD2D","DQ2","DQ2_HD2D","DQ5","DQ5_PS2","DQ5_DS","DQ7_3D",
-     "DQM2_3DS","DQM2_SP","DQM3",
+     "DQM2_3DS","DQM2_SP","DQM3","DQM4",
      "DQB2",
      "STAR","RIV","KSKS"
     ],
@@ -14364,7 +14365,7 @@
     "search_keywords": ["Stabosaur","公式イラストあり"],
     "first_appearance": "DQM1",
     "appearances": [
-      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQMCH",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMCH",
       "DQMSL"
     ],
     "main_family": "ドラゴン系",
@@ -14386,7 +14387,7 @@
     "search_keywords": ["Nardragon","公式イラストあり"],
     "first_appearance": "DQMJ",
     "appearances": [
-      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQMJ","DQMJ2","DQMJ2_P",
+      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM4","DQMJ","DQMJ2","DQMJ2_P",
       "DQMSL","RIV"
     ],
     "main_family": "ドラゴン系",
@@ -14765,7 +14766,7 @@
     "first_appearance": "DQ8",
     "appearances": [
       "DQ5_DS","DQ7_3D","DQ8","DQ8_3D","DQ10","DQ10_OFF",
-      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQMJ","DQMJ2","DQMJ2_P","DQMJ3","DQMJ3_P",
+      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ","DQMJ2","DQMJ2_P","DQMJ3","DQMJ3_P",
       "FY1","MRMR2","MRMR3","DQH2","DQMB","DQBS",
       "DQMSL","MSP","STAR","RIV","WALK","TACT","KSKS","champ"
     ],
@@ -14835,7 +14836,7 @@
     "first_appearance": "DQ3",
     "appearances": [
       "DQ2_HD2D","DQ3","DQ3_SFC","DQ3_GBC","DQ3_HD2D","DQ10","DQ10_OFF",
-      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQMJ2_P",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ2_P",
       "DQMB","DQBS",
       "DQMSL","MSP","STAR","WALK","TACT"
     ],
@@ -15442,7 +15443,7 @@
     "first_appearance": "DQ4",
     "appearances": [
       "DQ4","DQ4_PS","DQ7_RM","DQ8","DQ8_3D","DQ9","DQ10","DQ10_OFF","DQ11",
-      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQMJ","DQMJ2","DQMJ2_P",
+      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ","DQMJ2","DQMJ2_P",
       "FTR1","FTR2","FTR3","FY1","KS","DQSW","DQH2","DQB1","DQB2",
       "DQMB","DQBS",
       "DQMSL","MSP","STAR","RIV","WALK","TACT","KSKS","champ","DQSG"
@@ -15600,7 +15601,7 @@
     "search_keywords": ["Toady","公式イラストあり"],
     "first_appearance": "DQ3",
     "appearances": ["DQ3","DQ3_SFC","DQ3_GBC","DQ3_HD2D","DQ7_RM","DQ11",
-    "DQM2_SP","DQM3",
+    "DQM2_SP","DQM3","DQM4",
     "FTR2","FTR3","FY1","DQSW","DQH1","DQH2","DQB2",
     "DQBS",
     "STAR","RIV","champ"
@@ -15627,7 +15628,7 @@
     "first_appearance": "DQ2",
     "appearances": ["DQ1_HD2D","DQ2","DQ2_HD2D","DQ3","DQ3_SFC","DQ3_GBC","DQ3_HD2D","DQ4","DQ4_PS","DQ5","DQ5_PS2","DQ5_DS","DQ6",
     "DQ8","DQ8_3D","DQ9","DQ10","DQ10_OFF","DQ11",
-    "DQMJ3","DQMJ3_P",
+    "DQM4","DQMJ3","DQMJ3_P",
     "FTR2","FTR3","FY1","DQSW","DQH1","DQH2","DQB2",
     "DQBS",
     "DQMSL","MSP","STAR","WALK","TACT","KSKS","champ","DQSG"
@@ -16896,7 +16897,7 @@
     "search_keywords": ["Sizzard","公式イラストあり"],
     "first_appearance": "DQ5",
     "appearances": ["DQ5","DQ5_PS2","DQ5_DS","DQ7","DQ7_3D","DQ10","DQ10_OFF",
-      "DQMJ3","DQMJ3_P",
+      "DQM4","DQMJ3","DQMJ3_P",
       "FTR3","FY1",
       "DQMB","DQBS",
       "DQMSL","MSP","STAR","RIV","WALK"
@@ -17160,7 +17161,7 @@
     "search_keywords": ["Wyrtle","公式イラストあり"],
     "first_appearance": "DQ3",
     "appearances": ["DQ2_HD2D","DQ3","DQ3_SFC","DQ3_GBC","DQ3_HD2D","DQ5","DQ5_PS2","DQ5_DS","DQ9","DQ10",
-      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQMJ3","DQMJ3_P",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ3","DQMJ3_P",
       "MRMR1","MRMR2","MRMR3",
       "DQBS",
       "DQMSL","STAR","RIV","WALK","TACT","KSKS"
@@ -17417,7 +17418,7 @@
     "first_appearance": "DQ3",
     "appearances": ["DQ1_HD2D","DQ2_HD2D","DQ3","DQ3_SFC","DQ3_GBC","DQ3_HD2D",
       "DQ8","DQ8_3D","DQ9","DQ10","DQ11",
-      "DQM1","DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2","DQM2_SP","DQM3","DQMJ3_P",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2","DQM2_SP","DQM3","DQM4","DQMJ3_P",
       "FTR2","FTR3","FY1","DQB2",
       "DQMSL","MSP","STAR","RIV","WALK","TACT","KSKS"
       ],
@@ -17571,7 +17572,7 @@
     "search_keywords": ["Treeface","公式イラストあり"],
     "first_appearance": "DQ2",
     "appearances": ["DQ1_HD2D","DQ2","DQ2_HD2D","DQ8","DQ8_3D","DQ9","DQ10","DQ10_OFF",
-      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQMJ","DQMJ2","DQMJ2_P",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ","DQMJ2","DQMJ2_P",
       "MRMR2","DQH2","DQB1","DQB2",
       "DQMB","DQBS","XB",
       "DQMSL","MSP","STAR","RIV","WALK","TACT","KSKS","DQSG"
@@ -17770,7 +17771,7 @@
     "search_keywords": ["Crested viper","干支","公式イラストあり"],
     "first_appearance": "DQ4",
     "appearances": ["DQ4","DQ4_PS","DQ7","DQ7_3D","DQ7_RM",
-      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM4",
       "DQMSL","RIV","WALK"
       ],
     "main_family": "ドラゴン系",
@@ -19078,7 +19079,7 @@
     "search_keywords": ["炎・マグマ","公式イラストあり"],
     "first_appearance": "DQMJ3",
     "appearances": [
-      "DQM3","DQMJ3","DQMJ3_P",
+      "DQM3","DQM4","DQMJ3","DQMJ3_P",
       "RIV","TACT"],
     "main_family": "スライム系",
     "sub_family":[],
@@ -19432,7 +19433,7 @@
     "search_keywords": ["公式イラストあり"],
     "first_appearance": "DQMJ",
     "appearances": [
-      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQMJ","DQMJ2","DQMJ2_P",
+      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ","DQMJ2","DQMJ2_P",
       "DQMSL","STAR"],
     "main_family": "スライム系",
     "sub_family":"-",
@@ -19474,7 +19475,7 @@
     "search_keywords": ["公式イラストあり"],
     "first_appearance": "DQMJ",
     "appearances": [
-      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQMJ","DQMJ2","DQMJ2_P",
+      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ","DQMJ2","DQMJ2_P",
       "RIV"],
     "main_family": "スライム系",
     "sub_family":"-",
@@ -19621,7 +19622,7 @@
     "search_keywords": ["Dark slime","公式イラストあり"],
     "first_appearance": "DQMCH",
     "appearances": [
-      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQMCH","DQMJ","DQMJ2","DQMJ2_P",
+      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMCH","DQMJ","DQMJ2","DQMJ2_P",
       "DQMSL","STAR","RIV","WALK"],
     "main_family": "スライム系",
     "sub_family":[],
@@ -19726,7 +19727,7 @@
     "search_keywords": ["炎・マグマ","公式イラストあり"],
     "first_appearance": "DQMCH",
     "appearances": [
-      "DQM2_3DS","DQM2_SP","DQMCH"
+      "DQM2_3DS","DQM2_SP","DQM4","DQMCH"
       ],
     "main_family": "スライム系",
     "sub_family":"-",
@@ -19868,7 +19869,8 @@
     "search_keywords": ["公式イラスト待機中"],
     "first_appearance": "DQM3",
     "appearances": [
-      "DQM3"],
+      "DQM3","DQM4"
+    ],
     "main_family": "スライム系",
     "sub_family":"-",
     "other_families": [],
@@ -20200,7 +20202,7 @@
     "search_keywords": ["PearlGel","珍珠史莱姆","公式イラスト待機中"],
     "first_appearance": "DQM2",
     "appearances": [
-      "DQM2","DQM2_3DS","DQM2_SP","DQM3","DQMJ3","DQMJ3_P",
+      "DQM2","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ3","DQMJ3_P",
     "RIV"],
     "main_family": "スライム系",
     "sub_family": "-",
@@ -20241,8 +20243,8 @@
     "search_keywords": ["公式イラストあり"],
     "first_appearance": "DQM2",
     "appearances": [
-      "DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQMCH","DQMJ","DQMJ2","DQMJ2_P","DQMJ3","DQMJ3_P",
-    "DQMSL","STAR","RIV","WALK","TACT","KSKS"],
+      "DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMCH","DQMJ","DQMJ2","DQMJ2_P","DQMJ3","DQMJ3_P",
+      "DQMSL","STAR","RIV","WALK","TACT","KSKS"],
     "main_family": "スライム系",
     "sub_family":[],
     "other_families": [],
@@ -20573,7 +20575,7 @@
     "search_keywords": ["Wild slime","公式イラストあり"],
     "first_appearance": "DQM1",
     "appearances": [
-      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQMJ","DQMJ2","DQMJ2_P",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ","DQMJ2","DQMJ2_P",
     "DQMSL","RIV","KSKS"],
     "main_family": "スライム系",
     "sub_family":"-",
@@ -20594,7 +20596,7 @@
     "search_keywords": ["Box slime","公式イラストあり"],
     "first_appearance": "DQM1",
     "appearances": [
-      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQM4",
     "DQMSL","RIV"],
     "main_family": "スライム系",
     "sub_family":"-",
@@ -20615,7 +20617,7 @@
     "search_keywords": ["Rubble slime","公式イラスト待機中"],
     "first_appearance": "DQM1",
     "appearances": [
-      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQMJ","DQMJ2","DQMJ2_P",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ","DQMJ2","DQMJ2_P",
     "RIV"],
     "main_family": "スライム系",
     "sub_family":"-",
@@ -21632,7 +21634,7 @@
     "search_keywords": ["Coal slime","氷・雪","公式イラストあり"],
     "first_appearance": "DQ10",
     "appearances": ["DQ10","DQ10_OFF", "DQ11",
-    "DQM2_3DS","DQM2_SP","DQM3","DQMJ3","DQMJ3_P",
+    "DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ3","DQMJ3_P",
     "DQBS",
     "MSP","STAR","RIV","WALK","TACT","champ"],
     "main_family": "スライム系",
@@ -21760,7 +21762,7 @@
     "search_keywords": ["Slime stack","公式イラストあり"],
     "first_appearance": "DQ9",
     "appearances": ["DQ7_RM","DQ9","DQ10","DQ10_OFF",
-    "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQMJ2","DQMJ2_P","DQMJ3","DQMJ3_P",
+    "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ2","DQMJ2_P","DQMJ3","DQMJ3_P",
     "DQMB","DQBS",
     "DQMSL","MSP","STAR","RIV","WALK","TACT","champ"],
     "main_family": "スライム系",
@@ -21952,7 +21954,7 @@
     "search_keywords": ["Dragon slime","公式イラストあり"],
     "first_appearance": "DQ7",
     "appearances": ["DQ7","DQ7_3D","DQ7_RM","DQ10","DQ11",
-      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQMJ","DQMJ2","DQMJ2_P","DQMJ3","DQMJ3_P",
+      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ","DQMJ2","DQMJ2_P","DQMJ3","DQMJ3_P",
       "FTR3",
        "DQMSL","MSP","STAR","RIV","WALK","TACT","champ"],
     "main_family": "スライム系",
@@ -22247,8 +22249,10 @@
     "search_keywords": ["Candy cat","魔獣系","公式イラストあり"],
     "first_appearance": "DQ8",
     "appearances": ["DQ8","DQ8_3D","DQ10","DQ10_OFF",
-     "FY1","DQM3","DQMJ3","DQMJ3_P","DQH2",
-    "DQBS","DQMSL","MSP","STAR","RIV","WALK","TACT","champ"],
+     "DQM3","DQM4","DQMJ3","DQMJ3_P",
+     "FY1","DQH2",
+     "DQBS",
+     "DQMSL","MSP","STAR","RIV","WALK","TACT","champ"],
     "main_family": "けもの系",
     "sub_family":"-",
     "other_families": [],
@@ -22352,7 +22356,7 @@
     "search_keywords": ["Sacksquatch","公式イラストあり"],
     "first_appearance": "DQ9",
     "appearances": ["DQ9",
-      "DQM2_3DS","DQM2_SP","DQM3",
+      "DQM2_3DS","DQM2_SP","DQM3","DQM4",
       "MRMR3",
       "RIV"
       ],
@@ -22417,7 +22421,7 @@
     "search_keywords": ["Burr baby","公式イラストあり"],
     "first_appearance": "DQ5",
     "appearances": ["DQ5","DQ5_PS2","DQ5_DS",
-      "DQM1","DQM2","DQM2_3DS","DQM2_SP","DQMCH",
+      "DQM1","DQM2","DQM2_3DS","DQM2_SP","DQM4","DQMCH",
       "RIV","KSKS"],
     "main_family": "物質系",
     "sub_family":"-",
@@ -22522,7 +22526,8 @@
     "search_keywords": ["Scorpion","公式イラストあり"],
     "first_appearance": "DQ1",
     "appearances": ["DQ1","DQ1_HD2D","DQ2_HD2D","DQ8","DQ8_3D","DQ10",
-      "DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQMCH","DQMJ","DQMJ2","DQMJ2_P","DQB1","DQB2",
+      "DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM4","DQMCH","DQMJ","DQMJ2","DQMJ2_P",
+      "DQB1","DQB2",
       "MSP","STAR","RIV","WALK","TACT","KSKS","champ","DQSG"],
     "main_family": "虫系",
     "sub_family": "-",
@@ -22715,7 +22720,7 @@
     "search_keywords": ["Cruelcumber","自然系","野菜系","たべもの","公式イラストあり"],
     "first_appearance": "DQ9",
     "appearances": ["DQ9","DQ10","DQ11",
-      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP", "DQM3","DQMJ2_P","DQMJ3_P",
+      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP", "DQM3","DQM4","DQMJ2_P","DQMJ3_P",
       "MRMR3",
       "DQMSL","MSP","STAR","RIV","WALK"],
     "main_family": "植物系",
@@ -22972,6 +22977,7 @@
     "search_keywords": ["Icy dragling","公式イラストあり"],
     "first_appearance": "DQTR",
     "appearances": [
+      "DQM4",
       "DQTR",
       "STAR","TACT"
       ],
@@ -23032,7 +23038,7 @@
     "search_keywords": ["Cyber slime","公式イラストあり"],
     "first_appearance": "DQM1",
     "appearances": ["DQ10",
-      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQMJ","DQMJ2","DQMJ2_P",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ","DQMJ2","DQMJ2_P",
       "DQBS",
     "DQMSL","RIV","WALK","TACT","DQSG"],
     "main_family": "スライム系",
@@ -23194,7 +23200,7 @@
     "search_keywords": ["Fright bulb","公式イラストあり"],
     "first_appearance": "DQ11",
     "appearances": ["DQ11",
-    "DQM1_SP","DQM2_SP","DQM3",
+    "DQM1_SP","DQM2_SP","DQM3","DQM4",
     "DQMSL","RIV","TACT"],
     "main_family": "スライム系",
     "sub_family": "-",
@@ -23215,7 +23221,7 @@
     "search_keywords": ["Bad egg","公式イラストあり"],
     "first_appearance": "DQ7",
     "appearances": ["DQ7","DQ7_3D",
-      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQMJ2","DQMJ2_P","DQMJ3","DQMJ3_P",
+      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM4","DQMJ2","DQMJ2_P","DQMJ3","DQMJ3_P",
       "FTR3",
        "DQMSL","MSP","STAR","RIV"],
     "main_family": "スライム系",
