@@ -1,6 +1,121 @@
 [
   {
     "id": "",
+    "dqm4_no": "079",
+    "dqm4_name": "アイアンタートル",
+    "dqm4_ruby": "あいあんたーとる",
+    "dqm4_rank": "F",
+    "dqm4_family": "ドラゴン系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-アイアンタートル.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-アイアンタートル.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/09/25/armoured-wartoise/#DQM4",
+    "dqm4_mamechishiki": "鋼鉄のトゲトゲ甲羅を持つ　カメの魔物。甲羅のかたさは　剣で斬っても折れてしまうほど　歩くのは　ものすごく遅い。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "野生","系統配合"
+        ],
+
+        "dqm4_habitats": [
+          {
+            "region": "マルタ地方",
+            "area": "うずしお海底",
+            "time": "昼",
+            "weather": ""
+          }
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "null",
+      "rare": "null"
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["ドラゴン系", "物質系"],
+        "note": "どちらかがFランクである必要があります。"
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "null",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "50",
+      "water": "0",
+      "wind": "25",
+      "earth": "0",
+      "explosion": "50",
+      "ice": "0",
+      "thunder": "0",
+      "light": "0",
+      "dark": "25",
+      "weaken": "-25",
+      "dazzle": "50",
+      "seal": "0",
+      "mp_drain": "50",
+
+      "confusion": "0",
+      "sleep": "0",
+      "paralyze": "25",
+      "skip_turn": "50",
+      "poison": "-25",
+      "death": "25"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "478",
     "dqm4_name": "むくろカサゴ",
     "dqm4_ruby": "むくろかさご",
@@ -58,7 +173,7 @@
       {
         "type": "family",
         "materials": ["ゾンビ系", "自然系"],
-        "note": "どちらかがGランクである必要があります。"
+        "note": "どちらかがFランクである必要があります。"
       }
     ],
 
