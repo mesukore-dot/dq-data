@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "095",
+    "dqm4_name": "ドラゴンマッド",
+    "dqm4_ruby": "どらごんまっど",
+    "dqm4_rank": "E",
+    "dqm4_family": "ドラゴン系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ドラゴンマッド.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ドラゴンマッド.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/08/09/dragon-mad/#DQM4",
+    "dqm4_mamechishiki": "凶暴な本能のみで行動する　アブないドラゴンの魔物。その視野は　350度あるらしく　出会ったら最後　逃げられない。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "系統配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["ドラゴン系", "ゾンビ系"],
+        "note": "どちらかがEランクである必要があります。"
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "null",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "0",
+      "water": "0",
+      "wind": "0",
+      "earth": "-25",
+      "explosion": "0",
+      "ice": "50",
+      "thunder": "0",
+      "light": "50",
+      "dark": "75",
+      "weaken": "0",
+      "dazzle": "50",
+      "seal": "50",
+      "mp_drain": "0",
+
+      "confusion": "-25",
+      "sleep": "50",
+      "paralyze": "0",
+      "skip_turn": "50",
+      "poison": "-25",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "151",
     "dqm4_name": "テールイーター",
     "dqm4_ruby": "てーるいーたー",
