@@ -1,6 +1,121 @@
 [
   {
     "id": "",
+    "dqm4_no": "151",
+    "dqm4_name": "テールイーター",
+    "dqm4_ruby": "てーるいーたー",
+    "dqm4_rank": "G",
+    "dqm4_family": "自然系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-テールイーター.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-テールイーター.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/09/20/tail-eater/#DQM4",
+    "dqm4_mamechishiki": "顔と　しっぽの両方に　クチがついている魔物。顔にあるクチは　草食系で　しっぽにあるクチは　肉食系。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "野生","系統配合"
+        ],
+
+        "dqm4_habitats": [
+          {
+            "region": "マルタ地方",
+            "area": "うずしお海底",
+            "time": "昼",
+            "weather": ""
+          }
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["自然系", "ゾンビ系"],
+        "note": "どちらかがGランクである必要があります。"
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "null",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "25",
+      "water": "50",
+      "wind": "25",
+      "earth": "50",
+      "explosion": "-25",
+      "ice": "0",
+      "thunder": "0",
+      "light": "0",
+      "dark": "25",
+      "weaken": "-25",
+      "dazzle": "0",
+      "seal": "0",
+      "mp_drain": "50",
+
+      "confusion": "25",
+      "sleep": "50",
+      "paralyze": "50",
+      "skip_turn": "-25",
+      "poison": "25",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "171",
     "dqm4_name": "ウパソルジャー",
     "dqm4_ruby": "うぱそるじゃー",
@@ -596,9 +711,15 @@
 
         "dqm4_habitats": [
           {
-            "region": "null",
-            "area": "null",
-            "time": "null",
+            "region": "マルタ地方",
+            "area": "沈没船・上層",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "マルタ地方",
+            "area": "沈没船・下層",
+            "time": "昼夜",
             "weather": ""
           }
         ],
