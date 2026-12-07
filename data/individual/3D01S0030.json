@@ -44,7 +44,6 @@
     "int": null
   },
   "dqm4_obtain_methods": [
-    "系統配合",
     "特殊配合"
   ],
   "dqm4_habitats": [],
@@ -84,18 +83,17 @@
   ],
   "dqm4_parents": [
     {
-      "type": "family",
+      "type": "special",
       "materials": [
-        "スライム系",
-        "ドラゴン系"
-      ],
-      "note": "どちらかがFランクである必要があります。"
+        "009",
+        "469"
+      ]
     },
     {
       "type": "special",
       "materials": [
         "009",
-        "469"
+        "ドラゴン系"
       ]
     }
   ],
