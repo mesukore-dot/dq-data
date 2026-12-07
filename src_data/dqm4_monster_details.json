@@ -1,6 +1,131 @@
 [
   {
     "id": "",
+    "dqm4_no": "084",
+    "dqm4_name": "スマイルリザード",
+    "dqm4_ruby": "すまいるりざーど",
+    "dqm4_rank": "F",
+    "dqm4_family": "ドラゴン系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-スマイルリザード.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-スマイルリザード.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/09/25/smile-lizard/#DQM4",
+    "dqm4_mamechishiki": "笑顔がステキな　トカゲ魔物。いつもニコニコしているので　縁起がいいとされ　その姿を　模した置き物が大人気。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "野生","系統配合","特殊配合"
+        ],
+
+        "dqm4_habitats": [
+          {
+            "region": "マルタ地方",
+            "area": "トコナッツ海岸",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "マルタ地方",
+            "area": "うずしお海底",
+            "time": "昼夜",
+            "weather": ""
+          }
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "null",
+      "rare": "null"
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["ドラゴン系", "スライム系"],
+        "note": "どちらかがFランクである必要があります。"
+      },
+      {
+        "type": "special",
+        "materials": ["null", "null"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "null",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "50",
+      "water": "-25",
+      "wind": "25",
+      "earth": "0",
+      "explosion": "50",
+      "ice": "0",
+      "thunder": "25",
+      "light": "25",
+      "dark": "0",
+      "weaken": "-25",
+      "dazzle": "50",
+      "seal": "0",
+      "mp_drain": "0",
+
+      "confusion": "0",
+      "sleep": "25",
+      "paralyze": "50",
+      "skip_turn": "50",
+      "poison": "-25",
+      "death": "25"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "245",
     "dqm4_name": "ぬすっとウサギ",
     "dqm4_ruby": "ぬすっとうさぎ",
