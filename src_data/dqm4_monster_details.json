@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "359",
+    "dqm4_name": "イビルオニキス",
+    "dqm4_ruby": "いびるおにきす",
+    "dqm4_rank": "B",
+    "dqm4_family": "物質系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-イビルオニキス.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-イビルオニキス.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2026/12/07/evil-onikis/#DQM4",
+    "dqm4_mamechishiki": "漆黒にかがやく　鉱山の暗殺者。周囲の鉱石にまぎれこみ　冒険者に襲いかかるが　負けて　身体を換金されることも。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["355", "353"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "null",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+      
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "25",
+      "water": "25",
+      "wind": "0",
+      "earth": "0",
+      "explosion": "-25",
+      "ice": "50",
+      "thunder": "50",
+      "light": "25",
+      "dark": "0",
+      "weaken": "0",
+      "dazzle": "50",
+      "seal": "-25",
+      "mp_drain": "50",
+
+      "confusion": "25",
+      "sleep": "25",
+      "paralyze": "100",
+      "skip_turn": "25",
+      "poison": "100",
+      "death": "100"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "169",
     "dqm4_name": "アサシンクロー",
     "dqm4_ruby": "あさしんくろー",
