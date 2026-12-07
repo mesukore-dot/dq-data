@@ -1,6 +1,127 @@
 [
   {
     "id": "",
+    "dqm4_no": "262",
+    "dqm4_name": "ガーゴイル",
+    "dqm4_ruby": "がーごいる",
+    "dqm4_rank": "D",
+    "dqm4_family": "魔獣系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ガーゴイル.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ガーゴイル.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/05/23/gargoyle/#DQM4",
+    "dqm4_mamechishiki": "石像に化け　侵入者を見張る　魔界の門番。ときには　魔王軍の尖兵として　人間界の様子を探る。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "野生","系統配合"
+        ],
+
+        "dqm4_habitats": [
+          {
+            "region": "ジュヒョウ地方",
+            "area": "ガチゴチ氷河",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "ジュヒョウ地方",
+            "area": "null",
+            "time": "null",
+            "weather": ""
+          }
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "null",
+      "rare": "null"
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["魔獣系", "悪魔系"],
+        "note": "どちらかがDランクである必要があります。"
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "353",
+        "type": "special",
+        "partners": ["345"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "50",
+      "water": "0",
+      "wind": "50",
+      "earth": "25",
+      "explosion": "25",
+      "ice": "-25",
+      "thunder": "0",
+      "light": "0",
+      "dark": "25",
+      "weaken": "0",
+      "dazzle": "25",
+      "seal": "0",
+      "mp_drain": "25",
+
+      "confusion": "-25",
+      "sleep": "50",
+      "paralyze": "0",
+      "skip_turn": "50",
+      "poison": "25",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "353",
     "dqm4_name": "ブリザードマン",
     "dqm4_ruby": "ぶりざーどまん",
