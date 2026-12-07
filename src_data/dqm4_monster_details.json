@@ -1,6 +1,121 @@
 [
   {
     "id": "",
+    "dqm4_no": "010",
+    "dqm4_name": "ホイミスライム",
+    "dqm4_ruby": "ほいみすらいむ",
+    "dqm4_rank": "G",
+    "dqm4_family": "スライム系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ホイミスライム.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ホイミスライム.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/05/25/hoimi-slime/#DQM4",
+    "dqm4_mamechishiki": "傷ついた者を放っておけない　心優しいスライム。その昔　人間になることを夢見て　旅をした者もいたという。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "野生","系統配合"
+        ],
+
+        "dqm4_habitats": [
+          {
+            "region": "マルタ地方",
+            "area": "うずしお海底",
+            "time": "昼夜",
+            "weather": ""
+          }
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "null",
+      "rare": "null"
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["スライム系", "悪魔系"],
+        "note": "どちらかがGランクである必要があります。"
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "null",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "0",
+      "water": "25",
+      "wind": "0",
+      "earth": "0",
+      "explosion": "25",
+      "ice": "0",
+      "thunder": "50",
+      "light": "50",
+      "dark": "0",
+      "weaken": "0",
+      "dazzle": "25",
+      "seal": "25",
+      "mp_drain": "0",
+
+      "confusion": "25",
+      "sleep": "0",
+      "paralyze": "50",
+      "skip_turn": "0",
+      "poison": "0",
+      "death": "25"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "079",
     "dqm4_name": "アイアンタートル",
     "dqm4_ruby": "あいあんたーとる",
