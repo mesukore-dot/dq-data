@@ -1,6 +1,119 @@
 [
   {
     "id": "",
+    "dqm4_no": "366",
+    "dqm4_name": "ジェリーマン",
+    "dqm4_ruby": "じぇりーまん",
+    "dqm4_rank": "B",
+    "dqm4_family": "物質系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ジェリーマン.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ジェリーマン.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/11/30/jelly-man/#DQM4",
+    "dqm4_mamechishiki": "ゼリー状の身体を持つ　ネトネトしたモンスター。スライム一族とは　互いに　ぷるぷる度合いを競う　因縁の仲。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "系統配合","特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["物質系", "ゾンビ系"],
+        "note": "どちらかがBランクである必要があります。"
+      },
+      {
+        "type": "family",
+        "materials": ["320", "516"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "null",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "0",
+      "water": "50",
+      "wind": "-25",
+      "earth": "0",
+      "explosion": "0",
+      "ice": "50",
+      "thunder": "50",
+      "light": "25",
+      "dark": "0",
+      "weaken": "0",
+      "dazzle": "50",
+      "seal": "0",
+      "mp_drain": "0",
+
+      "confusion": "50",
+      "sleep": "-25",
+      "paralyze": "0",
+      "skip_turn": "25",
+      "poison": "50",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "516",
     "dqm4_name": "黄泉のほのお",
     "dqm4_ruby": "よみのほのお",
@@ -58,9 +171,9 @@
 
     "dqm4_children": [
       {
-        "result_id": "null",
+        "result_id": "366",
         "type": "special",
-        "partners": ["null"]
+        "partners": ["320"]
       }
     ],
 
