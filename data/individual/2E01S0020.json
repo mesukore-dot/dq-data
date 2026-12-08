@@ -42,7 +42,14 @@
       }
     }
   ],
-  "color_variants": [],
+  "color_variants": [
+    {
+      "id": "4C01S0039",
+      "name": "ハイカラむすび",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/ハイカラむすび.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2026/12/08/haikara-musubi/"
+    }
+  ],
   "related_items_details": [
     {
       "id": "-"
