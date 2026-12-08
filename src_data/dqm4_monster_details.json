@@ -1,6 +1,121 @@
 [
   {
     "id": "",
+    "dqm4_no": "246",
+    "dqm4_name": "ポンポコだぬき",
+    "dqm4_ruby": "ぽんぽこだぬき",
+    "dqm4_rank": "F",
+    "dqm4_family": "魔獣系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ポンポコだぬき.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ポンポコだぬき.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/09/27/ponpoko-danuki/#DQM4",
+    "dqm4_mamechishiki": "大きな葉と　丸いおなかが　チャームポイント。いろいろな物に変身し　旅人たちを惑わす。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "野生","系統配合"
+        ],
+
+        "dqm4_habitats": [
+          {
+            "region": "タイボク地方",
+            "area": "シデン棚田",
+            "time": "昼夜",
+            "weather": ""
+          }
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "null",
+      "rare": "null"
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["魔獣系", "スライム系"],
+        "note": "どちらかがFランクである必要があります。"
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "null",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "50",
+      "water": "0",
+      "wind": "50",
+      "earth": "25",
+      "explosion": "25",
+      "ice": "-25",
+      "thunder": "0",
+      "light": "25",
+      "dark": "0",
+      "weaken": "-25",
+      "dazzle": "25",
+      "seal": "0",
+      "mp_drain": "0",
+
+      "confusion": "-25",
+      "sleep": "50",
+      "paralyze": "50",
+      "skip_turn": "50",
+      "poison": "25",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "262",
     "dqm4_name": "ガーゴイル",
     "dqm4_ruby": "がーごいる",
