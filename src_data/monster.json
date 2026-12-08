@@ -38,6 +38,27 @@
     "related_characters": []
   },
   {
+    "id": "4C13Z0027",
+    "name": "黄泉のほのお",
+    "furigana": "よみのほのお",
+    "english_name": "-",
+    "page_url": "https://dqfan527.xsrv.jp/2026/12/08/yomi-honoo/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/黄泉のほのお.webp",
+    "monster_family": "きつねび族",
+    "search_keywords": ["公式イラスト待機中"],
+    "first_appearance": "DQM3",
+    "appearances": [
+      "DQM3","DQM4"
+    ],
+    "main_family": "ゾンビ系",
+    "sub_family": "-",
+    "other_families": "-",
+    "release_date": "2023年12月1日",
+    "voice_actor": "-",
+    "related_items": ["-"],
+    "related_characters": []
+  }, 
+  {
     "id": "2E02D0013",
     "name": "フェアリードラゴン",
     "furigana": "ふぇありーどらごん",
