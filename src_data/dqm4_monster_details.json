@@ -1,6 +1,114 @@
 [
   {
     "id": "",
+    "dqm4_no": "268",
+    "dqm4_name": "放浪パンダ",
+    "dqm4_ruby": "ほうろうぱんだ",
+    "dqm4_rank": "D",
+    "dqm4_family": "魔獣系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-放浪パンダ.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-放浪パンダ.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2026/11/11/hourou-panda/#DQM4",
+    "dqm4_mamechishiki": "かつて　世間をにぎわせた　スーパースターの引退後の姿。かわいらしい姿に油断していると　杖で目を狙ってくるので　要注意。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["251", "175"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "null",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "0",
+      "water": "-25",
+      "wind": "50",
+      "earth": "25",
+      "explosion": "25",
+      "ice": "50",
+      "thunder": "-25",
+      "light": "25",
+      "dark": "25",
+      "weaken": "25",
+      "dazzle": "25",
+      "seal": "25",
+      "mp_drain": "0",
+
+      "confusion": "25",
+      "sleep": "25",
+      "paralyze": "0",
+      "skip_turn": "25",
+      "poison": "0",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "002",
     "dqm4_name": "スライムコロネ",
     "dqm4_ruby": "すらいむころね",
