@@ -1,6 +1,120 @@
 [
   {
     "id": "",
+    "dqm4_no": "244",
+    "dqm4_name": "とらおとこ",
+    "dqm4_ruby": "とらおとこ",
+    "dqm4_rank": "F",
+    "dqm4_family": "魔獣系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-とらおとこ.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-とらおとこ.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/07/19/toraotoko/#DQM4",
+    "dqm4_mamechishiki": "トラの毛皮に身を包み　ニタニタと笑う　ナゾの怪人。死闘を悟ると姿を消す。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "野生","特殊配合"
+        ],
+
+        "dqm4_habitats": [
+          {
+            "region": "タイボク地方",
+            "area": "ヒガンノ竹林",
+            "time": "昼",
+            "weather": ""
+          }
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["232", "null"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "null",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "50",
+      "water": "0",
+      "wind": "50",
+      "earth": "25",
+      "explosion": "25",
+      "ice": "-25",
+      "thunder": "0",
+      "light": "25",
+      "dark": "0",
+      "weaken": "0",
+      "dazzle": "25",
+      "seal": "25",
+      "mp_drain": "25",
+
+      "confusion": "-25",
+      "sleep": "50",
+      "paralyze": "0",
+      "skip_turn": "50",
+      "poison": "0",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "148",
     "dqm4_name": "キャタピラー",
     "dqm4_ruby": "きゃたぴらー",
