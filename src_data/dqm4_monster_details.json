@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "055",
+    "dqm4_name": "キングジョーカー",
+    "dqm4_ruby": "きんぐじょーかー",
+    "dqm4_rank": "B",
+    "dqm4_family": "スライム系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-キングジョーカー.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-キングジョーカー.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/12/07/king-joker/#DQM4",
+    "dqm4_mamechishiki": "スライムジョーカーたちの王様。ギャグを言うことに命をかける　捨て身のエンターテイナー。通称　魔物界のギャグキング。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "系統配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["スライム系", "ゾンビ系"],
+        "note": "どちらかがBランクである必要があります。"
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "null",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "0",
+      "water": "25",
+      "wind": "0",
+      "earth": "-25",
+      "explosion": "50",
+      "ice": "25",
+      "thunder": "50",
+      "light": "0",
+      "dark": "25",
+      "weaken": "0",
+      "dazzle": "50",
+      "seal": "25",
+      "mp_drain": "-25",
+
+      "confusion": "25",
+      "sleep": "25",
+      "paralyze": "50",
+      "skip_turn": "0",
+      "poison": "0",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "394",
     "dqm4_name": "デザートデーモン",
     "dqm4_ruby": "でざーとでーもん",
