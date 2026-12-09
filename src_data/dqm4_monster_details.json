@@ -1,6 +1,125 @@
 [
   {
     "id": "",
+    "dqm4_no": "176",
+    "dqm4_name": "タコメット",
+    "dqm4_ruby": "たこめっと",
+    "dqm4_rank": "E",
+    "dqm4_family": "自然系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-タコメット.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-タコメット.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/09/27/takomet/#DQM4",
+    "dqm4_mamechishiki": "タコツボを　メットに換えて　いさましく戦う　タコ兵士。仲間のためなら犠牲もいとわない　厚い人情の持ち主。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "野生","系統配合","特殊配合"
+        ],
+
+        "dqm4_habitats": [
+          {
+            "region": "マルタ地方",
+            "area": "沈没船・上層",
+            "time": "昼夜",
+            "weather": ""
+          }
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "null",
+      "rare": "null"
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["自然系", "物質系"],
+        "note": "どちらかがEランクである必要があります。"
+      },
+      {
+        "type": "special",
+        "materials": ["155", "015"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "null",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "-25",
+      "water": "75",
+      "wind": "25",
+      "earth": "25",
+      "explosion": "-25",
+      "ice": "25",
+      "thunder": "0",
+      "light": "25",
+      "dark": "25",
+      "weaken": "0",
+      "dazzle": "0",
+      "seal": "0",
+      "mp_drain": "50",
+
+      "confusion": "25",
+      "sleep": "50",
+      "paralyze": "50",
+      "skip_turn": "-25",
+      "poison": "0",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "178",
     "dqm4_name": "とつげきうお",
     "dqm4_ruby": "とつげきうお",
@@ -7705,6 +7824,11 @@
         "result_id": "156",
         "type": "special",
         "partners": ["225"]
+      },
+      {
+        "result_id": "176",
+        "type": "special",
+        "partners": ["015"]
       }
     ],
 
