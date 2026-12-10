@@ -1,6 +1,245 @@
 [
   {
     "id": "",
+    "dqm4_no": "070",
+    "dqm4_name": "いばらドラゴン",
+    "dqm4_ruby": "いばらどらごん",
+    "dqm4_rank": "G",
+    "dqm4_family": "ドラゴン系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-いばらドラゴン.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-いばらドラゴン.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/09/19/ibara-dragon/#DQM4",
+    "dqm4_mamechishiki": "呪いのイバラが　からみあい　ドラゴンの姿となった。イバラに　からめとられると　生命力を吸いつくされる。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["077", "307"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "null",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "50",
+      "water": "-25",
+      "wind": "0",
+      "earth": "25",
+      "explosion": "50",
+      "ice": "0",
+      "thunder": "0",
+      "light": "50",
+      "dark": "0",
+      "weaken": "-25",
+      "dazzle": "50",
+      "seal": "25",
+      "mp_drain": "50",
+
+      "confusion": "0",
+      "sleep": "25",
+      "paralyze": "0",
+      "skip_turn": "50",
+      "poison": "-25",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
+    "dqm4_no": "039",
+    "dqm4_name": "スラッピー",
+    "dqm4_ruby": "すらっぴー",
+    "dqm4_rank": "D",
+    "dqm4_family": "スライム系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-スラッピー.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-スラッピー.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2024/05/19/slabbit/#DQM4",
+    "dqm4_mamechishiki": "自分より強い魔物や　冒険者から　逃げ回るうちに　二本足が生えた。子供には泣かれ　大人には　鶏肉に間違われたりしている。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "野生","系統配合","特殊配合"
+        ],
+
+        "dqm4_habitats": [
+          {
+            "region": "タイボク地方",
+            "area": "ヒガンノ竹林",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "タイボク地方",
+            "area": "シデン棚田",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "タイボク地方",
+            "area": "からくり庭園",
+            "time": "昼夜",
+            "weather": ""
+          }
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "null",
+      "rare": "null"
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["スライム系", "魔獣系"],
+        "note": "どちらかがDランクである必要があります。"
+      },
+      {
+        "type": "special",
+        "materials": ["005", "248"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "null",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "0",
+      "water": "0",
+      "wind": "50",
+      "earth": "0",
+      "explosion": "0",
+      "ice": "0",
+      "thunder": "50",
+      "light": "75",
+      "dark": "-25",
+      "weaken": "0",
+      "dazzle": "75",
+      "seal": "25",
+      "mp_drain": "-25",
+
+      "confusion": "0",
+      "sleep": "0",
+      "paralyze": "75",
+      "skip_turn": "0",
+      "poison": "0",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "006",
     "dqm4_name": "タマゴロン",
     "dqm4_ruby": "たまごろん",
