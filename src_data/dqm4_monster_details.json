@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "281",
+    "dqm4_name": "ビッグももんじゃ",
+    "dqm4_ruby": "びっぐももんじゃ",
+    "dqm4_rank": "C",
+    "dqm4_family": "魔獣系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ビッグももんじゃ.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ビッグももんじゃ.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/11/30/big-momonja/#DQM4",
+    "dqm4_mamechishiki": "ふくふくした見た目の　ももんじゃの王様。とっても長生きで　のんびり屋。子供と　どんぐりが大好き。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "野生","特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "null",
+      "rare": "null"
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["226", "035"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "274",
+        "type": "special",
+        "partners": ["226"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "50",
+      "water": "0",
+      "wind": "50",
+      "earth": "0",
+      "explosion": "25",
+      "ice": "-25",
+      "thunder": "0",
+      "light": "25",
+      "dark": "25",
+      "weaken": "0",
+      "dazzle": "0",
+      "seal": "0",
+      "mp_drain": "0",
+
+      "confusion": "25",
+      "sleep": "100",
+      "paralyze": "50",
+      "skip_turn": "100",
+      "poison": "100",
+      "death": "75"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "070",
     "dqm4_name": "いばらドラゴン",
     "dqm4_ruby": "いばらどらごん",
