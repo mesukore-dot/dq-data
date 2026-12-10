@@ -5408,9 +5408,14 @@
 
     "dqm4_children": [
       {
-        "result_id": "null",
+        "result_id": "256",
         "type": "special",
-        "partners": ["null"]
+        "partners": ["237"]
+      },
+      {
+        "result_id": "404",
+        "type": "special",
+        "partners": ["324"]
       }
     ],
 
@@ -8056,9 +8061,9 @@
 
     "dqm4_children": [
       {
-        "result_id": "null",
+        "result_id": "256",
         "type": "special",
-        "partners": ["null"]
+        "partners": ["380"]
       }
     ],
 
