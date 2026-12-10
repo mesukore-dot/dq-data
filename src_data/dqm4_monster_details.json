@@ -1,6 +1,121 @@
 [
   {
     "id": "",
+    "dqm4_no": "274",
+    "dqm4_name": "オヤカタきづち",
+    "dqm4_ruby": "おやかたきづち",
+    "dqm4_rank": "C",
+    "dqm4_family": "魔獣系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-オヤカタきづち.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-オヤカタきづち.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2026/11/15/oyakata-kiduchi/#DQM4",
+    "dqm4_mamechishiki": "座右の銘は　安全第一で　厳しく　子分たちをチェックする。ヘルメットには特にうるさいが　自分は石頭なので　必要ない。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "野生","特殊配合"
+        ],
+
+        "dqm4_habitats": [
+          {
+            "region": "タイボク地方",
+            "area": "からくり庭園",
+            "time": "昼夜",
+            "weather": ""
+          }
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["226", "281"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "null",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "50",
+      "water": "0",
+      "wind": "0",
+      "earth": "-25",
+      "explosion": "50",
+      "ice": "0",
+      "thunder": "0",
+      "light": "50",
+      "dark": "25",
+      "weaken": "50",
+      "dazzle": "50",
+      "seal": "-25",
+      "mp_drain": "-25"
+      ,
+      "confusion": "50",
+      "sleep": "100",
+      "paralyze": "50",
+      "skip_turn": "100",
+      "poison": "50",
+      "death": "50"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "514",
     "dqm4_name": "ナイトリッチ",
     "dqm4_ruby": "ないとりっち",
