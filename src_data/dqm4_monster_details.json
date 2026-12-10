@@ -1,6 +1,119 @@
 [
   {
     "id": "",
+    "dqm4_no": "093",
+    "dqm4_name": "デンタザウルス",
+    "dqm4_ruby": "でんたざうるす",
+    "dqm4_rank": "E",
+    "dqm4_family": "ドラゴン系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-デンタザウルス.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-デンタザウルス.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/08/10/dentazauls/#DQM4",
+    "dqm4_mamechishiki": "するどいトゲだらけの身体で　守りを固めつつ　激しく攻撃してくる　攻防一体の　いかつい怪獣。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "系統配合","特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["ドラゴン系", "魔獣系"],
+        "note": "どちらかがEランクである必要があります。"
+      },
+      {
+        "type": "special",
+        "materials": ["090", "魔獣系"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "266",
+        "type": "special",
+        "partners": ["250"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "50",
+      "water": "-25",
+      "wind": "25",
+      "earth": "0",
+      "explosion": "50",
+      "ice": "0",
+      "thunder": "0",
+      "light": "25",
+      "dark": "25",
+      "weaken": "25",
+      "dazzle": "50",
+      "seal": "0",
+      "mp_drain": "25",
+
+      "confusion": "0",
+      "sleep": "0",
+      "paralyze": "25",
+      "skip_turn": "50",
+      "poison": "-25",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "240",
     "dqm4_name": "さんぞくウルフ",
     "dqm4_ruby": "さんぞくうるふ",
@@ -5960,9 +6073,9 @@
 
     "dqm4_children": [
       {
-        "result_id": "null",
+        "result_id": "093",
         "type": "special",
-        "partners": ["null"]
+        "partners": ["魔獣系"]
       }
     ],
 
