@@ -760,6 +760,7 @@
       "DQM2_3DS",
       "DQM2_SP",
       "DQM3",
+      "DQM4",
       "DQMJ",
       "DQMJ2",
       "DQMJ2_P",
@@ -986,6 +987,7 @@
       "DQ10_OFF",
       "DQ11",
       "DQM3",
+      "DQM4",
       "DQMJ3",
       "DQMJ3_P",
       "FTR2",
@@ -1059,6 +1061,7 @@
     "first_appearance": "DQ11",
     "appearances": [
       "DQ11",
+      "DQM4",
       "DQMSL",
       "RIV",
       "WALK",

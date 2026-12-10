@@ -1,28 +1,5 @@
 {
   "id": "7S10M0001",
-  "dqsg_id": "E0059",
-  "dqsg_name": "バルザック",
-  "dqsg_furigana": "ばるざっく",
-  "dqsg_rarity": "強敵",
-  "dqsg_color": "緑",
-  "dqsg_system": "あくま系",
-  "dqsg_cost": 50,
-  "dqsg_available": true,
-  "dqsg_memory_image": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/バルザック-メモリ.webp",
-  "dqsg_url": "https://dqfan527.xsrv.jp/2023/07/24/balzack/",
-  "dqsg_panels": [],
-  "dqsg_status": {
-    "dqsg_hp": 79,
-    "dqsg_attack": 66,
-    "dqsg_magic_attack": 29,
-    "dqsg_magic_heal": 61,
-    "dqsg_defense": 41,
-    "dqsg_magic_defense": 45,
-    "dqsg_dexterity": 34
-  },
-  "dqsg_effects": [
-    "ヤリ装備時：炎属性の物理ダメージ +10%"
-  ],
   "name": "バルザック＋",
   "furigana": "ばるざっくぷらす",
   "english_name": "Balzack",
@@ -91,6 +68,29 @@
     "周囲以外の広範囲に　氷のじゅもんをはなつ。"
   ],
   "dqsg_official_mamechishiki": "究極の錬金術師を目指し　身体を魔物に作り変えた。\nそのチカラは　すでに　人間のものではない。",
+  "dqsg_id": "E0059",
+  "dqsg_name": "バルザック",
+  "dqsg_furigana": "ばるざっく",
+  "dqsg_rarity": "強敵",
+  "dqsg_color": "緑",
+  "dqsg_system": "あくま系",
+  "dqsg_cost": 50,
+  "dqsg_available": true,
+  "dqsg_memory_image": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/バルザック-メモリ.webp",
+  "dqsg_url": "https://dqfan527.xsrv.jp/2023/07/24/balzack/",
+  "dqsg_panels": [],
+  "dqsg_status": {
+    "dqsg_hp": 79,
+    "dqsg_attack": 66,
+    "dqsg_magic_attack": 29,
+    "dqsg_magic_heal": 61,
+    "dqsg_defense": 41,
+    "dqsg_magic_defense": 45,
+    "dqsg_dexterity": 34
+  },
+  "dqsg_effects": [
+    "ヤリ装備時：炎属性の物理ダメージ +10%"
+  ],
   "zukan_no": "No.00905",
   "prev_id": "7S08D0004",
   "prev_page_url": "https://dqfan527.xsrv.jp/2023/05/29/berial/",
