@@ -9762,7 +9762,7 @@
       },
       {
         "type": "special",
-        "materials": ["ゾンビ系", "386"]
+        "materials": ["悪魔系", "313"]
       }
     ],
 
@@ -10356,7 +10356,7 @@
       {
         "result_id": "395",
         "type": "special",
-        "partners": ["388"]
+        "partners": ["悪魔系"]
       }
     ],
 
