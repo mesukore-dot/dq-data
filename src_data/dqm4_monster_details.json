@@ -1,6 +1,131 @@
 [
   {
     "id": "",
+    "dqm4_no": "029",
+    "dqm4_name": "スピンスライム",
+    "dqm4_ruby": "すぴんすらいむ",
+    "dqm4_rank": "E",
+    "dqm4_family": "スライム系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-スピンスライム.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-スピンスライム.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/11/30/spin-slime/#DQM4",
+    "dqm4_mamechishiki": "ヘンなものを食べたら　トゲが生えてきたスライム。コマのような身体を活かし　クルクル回って攻撃する。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "野生","系統配合","特殊配合"
+        ],
+
+        "dqm4_habitats": [
+          {
+            "region": "ジュヒョウ地方",
+            "area": "ガチゴチ氷河",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "ジュヒョウ地方",
+            "area": "ゴウセツ岳",
+            "time": "昼夜",
+            "weather": ""
+          }
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "null",
+      "rare": "null"
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["スライム系", "物質系"],
+        "note": "どちらかがEランクである必要があります。"
+      },
+      {
+        "type": "special",
+        "materials": ["022", "165"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "null",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "25",
+      "water": "0",
+      "wind": "0",
+      "earth": "-25",
+      "explosion": "50",
+      "ice": "25",
+      "thunder": "50",
+      "light": "50",
+      "dark": "-25",
+      "weaken": "25",
+      "dazzle": "50",
+      "seal": "25",
+      "mp_drain": "-25",
+
+      "confusion": "25",
+      "sleep": "0",
+      "paralyze": "50",
+      "skip_turn": "0",
+      "poison": "0",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "281",
     "dqm4_name": "ビッグももんじゃ",
     "dqm4_ruby": "びっぐももんじゃ",
