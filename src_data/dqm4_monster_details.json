@@ -1,6 +1,116 @@
 [
   {
     "id": "",
+    "dqm4_no": "526",
+    "dqm4_name": "メルトア",
+    "dqm4_ruby": "めるとあ",
+    "dqm4_rank": "B",
+    "dqm4_family": "ゾンビ系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-メルトア.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-メルトア.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/11/30/dora-in-grey/#DQM4",
+    "dqm4_mamechishiki": "美と芸術の化身を自称する　邪悪な呪いの人形。巨大な触手で人間を飲み込み　自らの身体を彩る糧とする。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["492", "214"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "533",
+        "type": "special",
+        "partners": ["359"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+      
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "0",
+      "water": "0",
+      "wind": "25",
+      "earth": "0",
+      "explosion": "25",
+      "ice": "25",
+      "thunder": "25",
+      "light": "25",
+      "dark": "25",
+      "weaken": "0",
+      "dazzle": "0",
+      "seal": "25",
+      "mp_drain": "25",
+
+      "confusion": "75",
+      "sleep": "75",
+      "paralyze": "75",
+      "skip_turn": "50",
+      "poison": "50",
+      "death": "75"
+
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "533",
     "dqm4_name": "ミリエラ",
     "dqm4_ruby": "みりえら",
