@@ -1,6 +1,127 @@
 [
   {
     "id": "",
+    "dqm4_no": "228",
+    "dqm4_name": "くびながイタチ",
+    "dqm4_ruby": "くびながいたち",
+    "dqm4_rank": "G",
+    "dqm4_family": "魔獣系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-くびながイタチ.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-くびながイタチ.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/08/10/kubinagaitachi/#DQM4",
+    "dqm4_mamechishiki": "あまい息で　エモノを呼びよせ　うとうとしたところをパクリ。そのあざやかな　狩りの姿を　有名な吟遊詩人が歌に残している。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "野生","系統配合"
+        ],
+
+        "dqm4_habitats": [
+          {
+            "region": "カレキ地方",
+            "area": "カラット荒野",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "カレキ地方",
+            "area": "ジメジメ湿原",
+            "time": "昼夜",
+            "weather": ""
+          }
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "null",
+      "rare": "null"
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["魔獣系", "ドラゴン系"],
+        "note": "どちらかがGランクである必要があります。"
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "263",
+        "type": "special",
+        "partners": ["329"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "25",
+      "water": "0",
+      "wind": "50",
+      "earth": "25",
+      "explosion": "0",
+      "ice": "25",
+      "thunder": "0",
+      "light": "0",
+      "dark": "25",
+      "weaken": "25",
+      "dazzle": "25",
+      "seal": "0",
+      "mp_drain": "25",
+
+      "confusion": "0",
+      "sleep": "25",
+      "paralyze": "25",
+      "skip_turn": "0",
+      "poison": "25",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "493",
     "dqm4_name": "悪鬼丸",
     "dqm4_ruby": "あっきまる",
