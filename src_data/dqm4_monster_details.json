@@ -294,6 +294,11 @@
         "result_id": "343",
         "type": "special",
         "partners": ["ゾンビ系"]
+      },
+      {
+        "result_id": "358",
+        "type": "special",
+        "partners": ["104"]
       }
     ],
 
