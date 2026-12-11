@@ -1,6 +1,132 @@
 [
   {
     "id": "",
+    "dqm4_no": "333",
+    "dqm4_name": "ばくだんいわ",
+    "dqm4_ruby": "ばくだんいわ",
+    "dqm4_rank": "E",
+    "dqm4_family": "物質系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ばくだんいわ.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ばくだんいわ.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/06/11/bakudaniwa/#DQM4",
+    "dqm4_mamechishiki": "ニタニタと笑う　岩石の魔物。怒るとメガンテで爆発する。この生き方こそロックだと　多くの芸術家に影響を与えた。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "野生","系統配合"
+        ],
+
+        "dqm4_habitats": [
+          {
+            "region": "ジュヒョウ地方",
+            "area": "ガチゴチ氷河",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "ジュヒョウ地方",
+            "area": "ゴウセツ岳",
+            "time": "昼夜",
+            "weather": ""
+          }
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "null",
+      "rare": "null"
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["物質系", "ドラゴン系"],
+        "note": "どちらかがEランクである必要があります。"
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "347",
+        "type": "special",
+        "partners": ["ドラゴン系"]
+      },
+      {
+        "result_id": "343",
+        "type": "special",
+        "partners": ["ゾンビ系"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "0",
+      "water": "0",
+      "wind": "-25",
+      "earth": "50",
+      "explosion": "25",
+      "ice": "50",
+      "thunder": "50",
+      "light": "0",
+      "dark": "0",
+      "weaken": "0",
+      "dazzle": "0",
+      "seal": "0",
+      "mp_drain": "25",
+
+      "confusion": "0",
+      "sleep": "0",
+      "paralyze": "0",
+      "skip_turn": "0",
+      "poison": "75",
+      "death": "50"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "091",
     "dqm4_name": "ギガントヒルズ",
     "dqm4_ruby": "ぎがんとひるず",
@@ -93,7 +219,7 @@
       "dazzle": "?",
       "seal": "?",
       "mp_drain": "?",
-      
+
       "confusion": "?",
       "sleep": "?",
       "paralyze": "?",
