@@ -1,6 +1,119 @@
 [
   {
     "id": "",
+    "dqm4_no": "430",
+    "dqm4_name": "ブルーイーター",
+    "dqm4_ruby": "ぶるーいーたー",
+    "dqm4_rank": "C",
+    "dqm4_family": "悪魔系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ブルーイーター.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ブルーイーター.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/11/30/blue-eater/#DQM4",
+    "dqm4_mamechishiki": "数匹で群れをなして　いっせいにエモノを襲い　骨まで食らいつくす。通称　青いイナズマ。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "系統配合","特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["悪魔系", "自然系"],
+        "note": "どちらかがCランクである必要があります。"
+      },
+      {
+        "type": "special",
+        "materials": ["404", "041"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "214",
+        "type": "special",
+        "partners": ["188"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "0",
+      "water": "50",
+      "wind": "50",
+      "earth": "0",
+      "explosion": "0",
+      "ice": "25",
+      "thunder": "-25",
+      "light": "0",
+      "dark": "50",
+      "weaken": "0",
+      "dazzle": "0",
+      "seal": "25",
+      "mp_drain": "50",
+
+      "confusion": "50",
+      "sleep": "50",
+      "paralyze": "-25",
+      "skip_turn": "0",
+      "poison": "0",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "214",
     "dqm4_name": "マンイーター",
     "dqm4_ruby": "まんいーたー",
@@ -4607,9 +4720,9 @@
 
         "dqm4_habitats": [
           {
-            "region": "null",
-            "area": "null",
-            "time": "null",
+            "region": "ジュヒョウ地方",
+            "area": "ガチゴチ氷河",
+            "time": "昼夜",
             "weather": ""
           }
         ],
@@ -4647,6 +4760,11 @@
         "result_id": "353",
         "type": "special",
         "partners": ["411"]
+      },
+      {
+        "result_id": "430",
+        "type": "special",
+        "partners": ["404"]
       }
     ],
 
