@@ -1,6 +1,128 @@
 [
   {
     "id": "",
+    "dqm4_no": "144",
+    "dqm4_name": "おおがらす",
+    "dqm4_ruby": "おおがらす",
+    "dqm4_rank": "G",
+    "dqm4_family": "自然系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-おおがらす.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-おおがらす.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/04/07/oogarasu-2/#DQM4",
+    "dqm4_mamechishiki": "古戦場におもむき　ドクロを拾う習性がある。ヒナたちは　その目の穴に入って　天敵から身を隠す。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "野生","特殊配合"
+        ],
+
+        "dqm4_habitats": [
+          {
+            "region": "カレキ地方",
+            "area": "カラット荒野",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "カレキ地方",
+            "area": "カレキ平原",
+            "time": "昼夜",
+            "weather": ""
+          }
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "null",
+      "rare": "null"
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["null", "null"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "202",
+        "type": "special",
+        "partners": ["501"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "0",
+      "water": "50",
+      "wind": "50",
+      "earth": "50",
+      "explosion": "-25",
+      "ice": "0",
+      "thunder": "0",
+      "light": "-25",
+      "dark": "50",
+      "weaken": "0",
+      "dazzle": "0",
+      "seal": "25",
+      "mp_drain": "25",
+
+      "confusion": "25",
+      "sleep": "50",
+      "paralyze": "50",
+      "skip_turn": "-25",
+      "poison": "0",
+      "death": "0"
+
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "077",
     "dqm4_name": "プテラノドン",
     "dqm4_ruby": "ぷてらのどん",
