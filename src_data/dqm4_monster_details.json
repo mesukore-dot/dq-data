@@ -1,6 +1,123 @@
 [
   {
     "id": "",
+    "dqm4_no": "227",
+    "dqm4_name": "おおねずみ",
+    "dqm4_ruby": "おおねずみ",
+    "dqm4_rank": "G",
+    "dqm4_family": "魔獣系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-おおねずみ.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-おおねずみ.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/05/30/oonezumi/#DQM4",
+    "dqm4_mamechishiki": "普通のネズミより　はるかに大きな　ネズミの魔物。地下水路や洞くつなど　じめじめとした場所を好む。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "野生","系統配合"
+        ],
+
+        "dqm4_habitats": [
+          {
+            "region": "カレキ地方",
+            "area": "荒れ地の洞くつ",
+            "time": "昼夜",
+            "weather": ""
+          }
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "null",
+      "rare": "null"
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["魔獣系", "ゾンビ系"],
+        "note": "どちらかがGランクである必要があります。"
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "225",
+        "type": "special",
+        "partners": ["069"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "50",
+      "water": "25",
+      "wind": "50",
+      "earth": "0",
+      "explosion": "25",
+      "ice": "-25",
+      "thunder": "0",
+      "light": "0",
+      "dark": "25",
+      "weaken": "0",
+      "dazzle": "0",
+      "seal": "25",
+      "mp_drain": "25",
+
+      "confusion": "-25",
+      "sleep": "50",
+      "paralyze": "0",
+      "skip_turn": "50",
+      "poison": "25",
+      "death": "0"
+
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "225",
     "dqm4_name": "いっかくうさぎ",
     "dqm4_ruby": "いっかくうさぎ",
@@ -56,7 +173,7 @@
 
     "dqm4_parents": [
       {
-        "type": "family",
+        "type": "special",
         "materials": ["227", "069"]
       }
     ],
