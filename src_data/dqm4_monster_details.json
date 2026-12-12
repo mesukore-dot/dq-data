@@ -13336,9 +13336,9 @@
 
         "dqm4_habitats": [
           {
-            "region": "null",
-            "area": "null",
-            "time": "null",
+            "region": "タイボク地方",
+            "area": "シデン棚田",
+            "time": "昼夜",
             "weather": ""
           }
         ],
@@ -13373,9 +13373,9 @@
 
     "dqm4_children": [
       {
-        "result_id": "null",
+        "result_id": "199",
         "type": "special",
-        "partners": ["null"]
+        "partners": ["352"]
       }
     ],
 
