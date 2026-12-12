@@ -1,6 +1,121 @@
 [
   {
     "id": "",
+    "dqm4_no": "210",
+    "dqm4_name": "ひくいどり",
+    "dqm4_ruby": "ひくいどり",
+    "dqm4_rank": "B",
+    "dqm4_family": "自然系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ひくいどり.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ひくいどり.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/11/30/hikuidori/#DQM4",
+    "dqm4_mamechishiki": "炎を食べて生きていると　いわれている　伝説の鳥。溶岩の中で水浴びする姿が　学者によって発見された。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "系統配合","特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["自然系", "ドラゴン系"],
+        "note": "どちらかがBランクである必要があります。"
+      },
+      {
+        "type": "special",
+        "materials": ["201", "355"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "221",
+        "type": "four_body",
+        "partners": ["212","215","218"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "100",
+      "water": "-25",
+      "wind": "50",
+      "earth": "25",
+      "explosion": "25",
+      "ice": "-25",
+      "thunder": "0",
+      "light": "0",
+      "dark": "0",
+      "weaken": "0",
+      "dazzle": "0",
+      "seal": "25",
+      "mp_drain": "25",
+
+      "confusion": "25",
+      "sleep": "50",
+      "paralyze": "50",
+      "skip_turn": "-25",
+      "poison": "0",
+      "death": "0"
+
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "053",
     "dqm4_name": "ぶちスライムベス",
     "dqm4_ruby": "ぶちすらいむべす",
