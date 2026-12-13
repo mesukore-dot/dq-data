@@ -1,13 +1,122 @@
 [
   {
     "id": "",
+    "dqm4_no": "415",
+    "dqm4_name": "ヘルビースト",
+    "dqm4_ruby": "へるびーすと",
+    "dqm4_rank": "D",
+    "dqm4_family": "悪魔系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ヘルビースト.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ヘルビースト.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/11/29/hell-beast/#DQM4",
+    "dqm4_mamechishiki": "暗黒の魂が宿り　魔物となって　人々を襲うようになった　おそろしい悪魔の像。もとは　魔よけの石像だった。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["413", "315"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "456",
+        "type": "special",
+        "partners": ["532"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "0",
+      "water": "50",
+      "wind": "50",
+      "earth": "0",
+      "explosion": "0",
+      "ice": "25",
+      "thunder": "-25",
+      "light": "0",
+      "dark": "50",
+      "weaken": "0",
+      "dazzle": "0",
+      "seal": "25",
+      "mp_drain": "50",
+
+      "confusion": "50",
+      "sleep": "0",
+      "paralyze": "-25",
+      "skip_turn": "25",
+      "poison": "25",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "456",
     "dqm4_name": "レヴナント",
     "dqm4_ruby": "れゔなんと",
     "dqm4_rank": "A",
     "dqm4_family": "悪魔系",
-    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/DQM4-レヴナント.webp",
-    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/DQM4アイコン-レヴナント.webp",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-レヴナント.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-レヴナント.webp",
     "dqm4_page_url": "https://dqfan527.xsrv.jp/2025/04/10/revenant/#DQM4",
     "dqm4_mamechishiki": "死してなお　争いを求めて　地獄から　よみがえった悪魔。レヴナントが現れた土地は　またたく間に焼け野原となる。",
 
