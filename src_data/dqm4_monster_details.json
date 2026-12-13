@@ -1,6 +1,120 @@
 [
   {
     "id": "",
+    "dqm4_no": "524",
+    "dqm4_name": "フェイスボール",
+    "dqm4_ruby": "ふぇいすぼーる",
+    "dqm4_rank": "B",
+    "dqm4_family": "ゾンビ系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-フェイスボール.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-フェイスボール.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/11/30/face-ball/#DQM4",
+    "dqm4_mamechishiki": "悪意と憎悪の集合体。5つの頭には個別の意思があり　いつも互いに罵り合っている。性格は　それぞれ違うようだ。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "系統配合","特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["ゾンビ系", "スライム系"],
+        "note": "どちらかがBランクである必要があります。"
+      },
+      {
+        "type": "special",
+        "materials": ["495", "516"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "127",
+        "type": "special",
+        "partners": ["120"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "-25",
+      "water": "0",
+      "wind": "25",
+      "earth": "50",
+      "explosion": "0",
+      "ice": "50",
+      "thunder": "0",
+      "light": "0",
+      "dark": "50",
+      "weaken": "0",
+      "dazzle": "-25",
+      "seal": "25",
+      "mp_drain": "50",
+
+      "confusion": "50",
+      "sleep": "0",
+      "paralyze": "0",
+      "skip_turn": "0",
+      "poison": "50",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "531",
     "dqm4_name": "ヘルクラッシャー",
     "dqm4_ruby": "へるくらっしゃー",
