@@ -38,6 +38,28 @@
     "related_characters": []
   },
   {
+    "id": "5B12E0007",
+    "name": "フーラズーラ",
+    "furigana": "ふーらずーら",
+    "english_name": "-",
+    "page_url": "https://dqfan527.xsrv.jp/2026/12/08/yomi-honoo/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/フーラズーラ.webp",
+    "monster_family": "病魔パンデルム族",
+    "search_keywords": ["公式イラスト待機中"],
+    "first_appearance": "DQ10",
+    "appearances": [
+      "DQ10",
+      "DQM4"
+    ],
+    "main_family": "エレメント系",
+    "sub_family": "-",
+    "other_families": "-",
+    "release_date": "2024年3月21日",
+    "voice_actor": "-",
+    "related_items": [],
+    "related_characters": []
+  }, 
+  {
     "id": "4C13Z0027",
     "name": "黄泉のほのお",
     "furigana": "よみのほのお",
@@ -55,7 +77,7 @@
     "other_families": "-",
     "release_date": "2023年12月1日",
     "voice_actor": "-",
-    "related_items": ["-"],
+    "related_items": [],
     "related_characters": []
   }, 
   {
