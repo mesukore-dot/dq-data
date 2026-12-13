@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "141",
+    "dqm4_name": "竜王",
+    "dqm4_ruby": "りゅうおう",
+    "dqm4_rank": "S",
+    "dqm4_family": "ドラゴン系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/DQM4-竜王.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/DQM4アイコン-竜王.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/02/27/ryuou-2/#DQM4",
+    "dqm4_mamechishiki": "とある世界で　人間界を闇に染めようと　魔物を率いた　竜族の王の　誇り高き真の姿。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["136", "131"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "548",
+        "type": "special",
+        "partners": ["558"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "75",
+      "water": "-25",
+      "wind": "0",
+      "earth": "0",
+      "explosion": "25",
+      "ice": "0",
+      "thunder": "0",
+      "light": "25",
+      "dark": "50",
+      "weaken": "-25",
+      "dazzle": "25",
+      "seal": "-25",
+      "mp_drain": "0",
+
+      "confusion": "75",
+      "sleep": "75",
+      "paralyze": "75",
+      "skip_turn": "125",
+      "poison": "25",
+      "death": "100"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "521",
     "dqm4_name": "スカルドン",
     "dqm4_ruby": "すかるどん",
