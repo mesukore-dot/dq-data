@@ -70,28 +70,6 @@
     ],
 
     "dqm4_resistances_s": {
-      "fire": "-25",
-      "water": "50",
-      "wind": "0",
-      "earth": "50",
-      "explosion": "-25",
-      "ice": "25",
-      "thunder": "25",
-      "light": "25",
-      "dark": "25",
-      "weaken": "0",
-      "dazzle": "0",
-      "seal": "0",
-      "mp_drain": "50",
-
-      "confusion": "50",
-      "sleep": "100",
-      "paralyze": "100",
-      "skip_turn": "25",
-      "poison": "75",
-      "death": "50"
-    },
-    "dqm4_resistances_l": {
       "fire": "?",
       "water": "?",
       "wind": "?",
@@ -112,6 +90,28 @@
       "skip_turn": "?",
       "poison": "?",
       "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "-25",
+      "water": "50",
+      "wind": "0",
+      "earth": "50",
+      "explosion": "-25",
+      "ice": "25",
+      "thunder": "25",
+      "light": "25",
+      "dark": "25",
+      "weaken": "0",
+      "dazzle": "0",
+      "seal": "0",
+      "mp_drain": "50",
+
+      "confusion": "50",
+      "sleep": "100",
+      "paralyze": "100",
+      "skip_turn": "25",
+      "poison": "75",
+      "death": "50"
     }
   },
   {
