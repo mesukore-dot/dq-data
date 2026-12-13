@@ -1,6 +1,116 @@
 [
   {
     "id": "",
+    "dqm4_no": "521",
+    "dqm4_name": "スカルドン",
+    "dqm4_ruby": "すかるどん",
+    "dqm4_rank": "B",
+    "dqm4_family": "ゾンビ系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/DQM4-スカルドン.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/DQM4アイコン-スカルドン.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2024/05/31/drakenstein/#DQM4",
+    "dqm4_mamechishiki": "邪悪なチカラが宿った　ドラゴンの死体。痛みを感じないため　自分の身体が　壊れるほど激しく戦う。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "系統配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["ゾンビ系", "ドラゴン系"],
+        "note": "どちらかがBランクである必要があります。"
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "534",
+        "type": "special",
+        "partners": ["541"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "0",
+      "water": "0",
+      "wind": "25",
+      "earth": "50",
+      "explosion": "0",
+      "ice": "75",
+      "thunder": "0",
+      "light": "0",
+      "dark": "0",
+      "weaken": "25",
+      "dazzle": "25",
+      "seal": "0",
+      "mp_drain": "0",
+
+      "confusion": "50",
+      "sleep": "50",
+      "paralyze": "50",
+      "skip_turn": "50",
+      "poison": "100",
+      "death": "100"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "534",
     "dqm4_name": "バラモスゾンビ",
     "dqm4_ruby": "ばらもずそんび",
