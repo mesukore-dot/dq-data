@@ -1011,6 +1011,7 @@
       "DQ10_OFF",
       "DQ11",
       "DQM3",
+      "DQM4",
       "DQMJ3",
       "DQMJ3_P",
       "FTR2",
@@ -2316,6 +2317,7 @@
       "DQM1_SP",
       "DQM2_SP",
       "DQM3",
+      "DQM4",
       "DQMSL",
       "STAR",
       "TACT"

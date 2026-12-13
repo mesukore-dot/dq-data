@@ -2500,6 +2500,7 @@
       "DQM2_3DS",
       "DQM2_SP",
       "DQM3",
+      "DQM4",
       "DQMJ",
       "DQMJ2",
       "DQMJ2_P",
@@ -3170,6 +3171,7 @@
     "first_appearance": "DQM3",
     "appearances": [
       "DQM3",
+      "DQM4",
       "TACT"
     ],
     "main_family": "けもの系",
@@ -3658,6 +3660,7 @@
       "DQ10_OFF",
       "DQ11",
       "DQM3",
+      "DQM4",
       "DQMJ3",
       "DQMJ3_P",
       "DQB2",
@@ -3840,6 +3843,7 @@
       "DQ10",
       "DQ10_OFF",
       "DQM3",
+      "DQM4",
       "DQH2",
       "DQMB",
       "DQMSL",
@@ -3928,6 +3932,7 @@
     "first_appearance": "DQ11",
     "appearances": [
       "DQ11",
+      "DQM4",
       "STAR",
       "TACT"
     ],
