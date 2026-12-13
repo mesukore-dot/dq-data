@@ -457,6 +457,11 @@
         "result_id": "532",
         "type": "special",
         "partners": ["473"]
+      },
+      {
+        "result_id": "532",
+        "type": "special",
+        "partners": ["368"]
       }
     ],
 
