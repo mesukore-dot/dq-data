@@ -970,6 +970,25 @@
     "zukan_no": "No.00730"
   },
   {
+    "id": "5B12E0007",
+    "name": "フーラズーラ",
+    "furigana": "ふーらずーら",
+    "page_url": "https://dqfan527.xsrv.jp/2026/12/08/yomi-honoo/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/フーラズーラ.webp",
+    "search_keywords": [
+      "公式イラスト待機中"
+    ],
+    "first_appearance": "DQ10",
+    "appearances": [
+      "DQ10",
+      "DQM4"
+    ],
+    "main_family": "エレメント系",
+    "sub_family": "-",
+    "release_date": "2024年3月21日",
+    "zukan_no": "No.00731"
+  },
+  {
     "id": "6A12E0001",
     "name": "ダークドリーマー",
     "furigana": "だーくどりーまー",
@@ -986,7 +1005,7 @@
     "main_family": "エレメント系",
     "sub_family": "-",
     "release_date": "2025年10月30日",
-    "zukan_no": "No.00834"
+    "zukan_no": "No.00835"
   },
   {
     "id": "6A12E0002",
@@ -1011,7 +1030,7 @@
     "main_family": "エレメント系",
     "sub_family": "-",
     "release_date": "2000年12月8日",
-    "zukan_no": "No.00835"
+    "zukan_no": "No.00836"
   },
   {
     "id": "6A12E0003",
@@ -1047,7 +1066,7 @@
     "main_family": "エレメント系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00836"
+    "zukan_no": "No.00837"
   },
   {
     "id": "6A12E0004",
@@ -1083,6 +1102,6 @@
     "main_family": "エレメント系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00837"
+    "zukan_no": "No.00838"
   }
 ]
