@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "067",
+    "dqm4_name": "マスタースライム",
+    "dqm4_ruby": "ますたーすらいむ",
+    "dqm4_rank": "A",
+    "dqm4_family": "スライム系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-マスタースライム.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-マスタースライム.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/10/26/master-slime/#DQM4",
+    "dqm4_mamechishiki": "未知の能力を秘めた　スライム界のエース。頭に生えた金ピカのツノは　誇り高き　マスターの証。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["036","121"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "066",
+        "type": "special",
+        "partners": ["056"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "25",
+      "water": "25",
+      "wind": "0",
+      "earth": "-25",
+      "explosion": "50",
+      "ice": "0",
+      "thunder": "50",
+      "light": "50",
+      "dark": "-25",
+      "weaken": "50",
+      "dazzle": "50",
+      "seal": "0",
+      "mp_drain": "-25",
+
+      "confusion": "0",
+      "sleep": "0",
+      "paralyze": "50",
+      "skip_turn": "25",
+      "poison": "0",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "065",
     "dqm4_name": "ゴッドライダー",
     "dqm4_ruby": "ごっどらいだー",
