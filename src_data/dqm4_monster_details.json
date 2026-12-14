@@ -1,6 +1,138 @@
 [
   {
     "id": "",
+    "dqm4_no": "063",
+    "dqm4_name": "メタルキング",
+    "dqm4_ruby": "めたるきんぐ",
+    "dqm4_rank": "B",
+    "dqm4_family": "スライム系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-メタルキング.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-メタルキング.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/07/10/metal-king/#DQM4",
+    "dqm4_mamechishiki": "メタルスライムたちの王だが　いざ戦いとなると　家来を残し　真っ先に逃げ出すので　家来たちからの信頼は薄い。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "野生","特殊配合"
+        ],
+
+        "dqm4_habitats": [
+          {
+            "region": "タイジュ地方",
+            "area": "リョクオー平野",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "タイジュ地方",
+            "area": "もぎもぎ台地",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "タイジュ地方",
+            "area": "ネクタリア湖",
+            "time": "昼夜",
+            "weather": ""
+          }
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "null",
+      "rare": "null"
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["050","050"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "056",
+        "type": "special",
+        "partners": ["007"]
+      },
+      {
+        "result_id": "064",
+        "type": "special",
+        "partners": ["363"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "100",
+      "water": "100",
+      "wind": "100",
+      "earth": "100",
+      "explosion": "100",
+      "ice": "100",
+      "thunder": "100",
+      "light": "100",
+      "dark": "100",
+      "weaken": "0",
+      "dazzle": "0",
+      "seal": "0",
+      "mp_drain": "0",
+
+      "confusion": "100",
+      "sleep": "-25",
+      "paralyze": "100",
+      "skip_turn": "-25",
+      "poison": "100",
+      "death": "100"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "442",
     "dqm4_name": "ライオネック",
     "dqm4_ruby": "らいおねっく",
