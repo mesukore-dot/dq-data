@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "372",
+    "dqm4_name": "デスマシーン",
+    "dqm4_ruby": "ですましーん",
+    "dqm4_rank": "A",
+    "dqm4_family": "物質系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-デスマシーン.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-デスマシーン.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2024/06/09/slaughtomaton/#DQM4",
+    "dqm4_mamechishiki": "すべてを破壊するために　生み出された　究極のマシン兵。その目に映れば　味方であっても　生きて帰ることを許さない。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["349", "360"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "374",
+        "type": "special",
+        "partners": ["135"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "0",
+      "water": "0",
+      "wind": "25",
+      "earth": "25",
+      "explosion": "0",
+      "ice": "50",
+      "thunder": "0",
+      "light": "25",
+      "dark": "25",
+      "weaken": "25",
+      "dazzle": "50",
+      "seal": "0",
+      "mp_drain": "0",
+
+      "confusion": "25",
+      "sleep": "50",
+      "paralyze": "75",
+      "skip_turn": "75",
+      "poison": "75",
+      "death": "75"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "299",
     "dqm4_name": "心眼たぬき",
     "dqm4_ruby": "しんがんたぬき",
