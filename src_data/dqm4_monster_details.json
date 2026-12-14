@@ -2269,9 +2269,14 @@
 
     "dqm4_children": [
       {
-        "result_id": "null",
+        "result_id": "359",
         "type": "special",
-        "partners": ["null"]
+        "partners": ["350"]
+      },
+      {
+        "result_id": "220",
+        "type": "special",
+        "partners": ["214"]
       }
     ],
 
@@ -6619,6 +6624,11 @@
         "result_id": "526",
         "type": "special",
         "partners": ["492"]
+      },
+      {
+        "result_id": "220",
+        "type": "special",
+        "partners": ["523"]
       }
     ],
 
@@ -13909,6 +13919,10 @@
       {
         "type": "special",
         "materials": ["355", "353"]
+      },
+      {
+        "type": "special",
+        "materials": ["350", "523"]
       }
     ],
 
