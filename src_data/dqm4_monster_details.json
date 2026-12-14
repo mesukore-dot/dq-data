@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "008",
+    "dqm4_name": "はねスライム",
+    "dqm4_ruby": "はねすらいむ",
+    "dqm4_rank": "G",
+    "dqm4_family": "スライム系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-はねスライム.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-はねスライム.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/09/17/hane-slime/#DQM4",
+    "dqm4_mamechishiki": "大空を飛ぶことを夢見て　羽を生やしたスライム。眠るときは　大きな羽で　身体を包み込む。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["010","154"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "047",
+        "type": "special",
+        "partners": ["183"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "0",
+      "water": "0",
+      "wind": "75",
+      "earth": "-25",
+      "explosion": "25",
+      "ice": "0",
+      "thunder": "50",
+      "light": "50",
+      "dark": "-25",
+      "weaken": "0",
+      "dazzle": "75",
+      "seal": "0",
+      "mp_drain": "-25",
+
+      "confusion": "0",
+      "sleep": "0",
+      "paralyze": "75",
+      "skip_turn": "25",
+      "poison": "0",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "067",
     "dqm4_name": "マスタースライム",
     "dqm4_ruby": "ますたーすらいむ",
