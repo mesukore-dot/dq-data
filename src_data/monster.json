@@ -38,6 +38,27 @@
     "related_characters": []
   },
   {
+    "id": "9X14Q2M040001",
+    "name": "聖鳥エルロ",
+    "furigana": "せいちょうえるろ",
+    "english_name": "-",
+    "page_url": "https://dqfan527.xsrv.jp/2026/07/10/makaishin-madexuraja/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/聖鳥エルロ.webp",
+    "monster_family": "聖鳥エルロ族",
+    "search_keywords": ["公式イラスト待機中"],
+    "first_appearance": "DQM4",
+    "appearances": [
+      "DQM4"
+    ],
+    "main_family": "？？？系",
+    "sub_family":"-",
+    "other_families": [],
+    "release_date": "2026年12月3日",
+    "voice_actor": "-",
+    "related_items": ["-"],
+    "related_characters": []
+  },
+  {
     "id": "3D08D0008",
     "name": "ジャンガラ",
     "furigana": "じゃんがら",
@@ -22333,7 +22354,10 @@
     "monster_family": "魔界神マデュラーシャ族",
     "search_keywords": ["ボス","公式イラストあり"],
     "first_appearance": "DQMJ3P",
-    "appearances": ["DQM2_SP","DQMJ3_P","DQMSL"],
+    "appearances": [
+      "DQM2_SP","DQMJ3_P",
+      "DQMSL"
+    ],
     "main_family": "？？？系",
     "sub_family":"-",
     "other_families": [],
