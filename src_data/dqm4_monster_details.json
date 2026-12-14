@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "135",
+    "dqm4_name": "メカバーン",
+    "dqm4_ruby": "めかばーん",
+    "dqm4_rank": "A",
+    "dqm4_family": "物質系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-メカバーン.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-メカバーン.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/11/30/mekaba-n/#DQM4",
+    "dqm4_mamechishiki": "全身が金色にかがやく　機械じかけのドラゴン。失われし黄金文明の時代に　作られたといわれている。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["106", "363"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "374",
+        "type": "special",
+        "partners": ["372"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "50",
+      "water": "-25",
+      "wind": "25",
+      "earth": "0",
+      "explosion": "50",
+      "ice": "0",
+      "thunder": "0",
+      "light": "25",
+      "dark": "25",
+      "weaken": "0",
+      "dazzle": "50",
+      "seal": "0",
+      "mp_drain": "0",
+
+      "confusion": "50",
+      "sleep": "75",
+      "paralyze": "100",
+      "skip_turn": "100",
+      "poison": "25",
+      "death": "50"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "374",
     "dqm4_name": "ドラゴンマシン",
     "dqm4_ruby": "どらごんましん",
