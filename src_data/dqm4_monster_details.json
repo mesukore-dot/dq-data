@@ -6812,6 +6812,11 @@
         "result_id": "370",
         "type": "special",
         "partners": ["531"]
+      },
+      {
+        "result_id": "372",
+        "type": "special",
+        "partners": ["349"]
       }
     ],
 
