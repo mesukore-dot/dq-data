@@ -1,11 +1,120 @@
 [
   {
     "id": "",
+    "dqm4_no": "286",
+    "dqm4_name": "ゴンズ",
+    "dqm4_ruby": "ごんず",
+    "dqm4_rank": "B",
+    "dqm4_family": "魔獣系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ゴンズ.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ゴンズ.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2024/06/06/slon-the-rook/#DQM4",
+    "dqm4_mamechishiki": "ジャミと同じ　ゲマの側近で　おそろしい怪力の持ち主。トゲつきの盾と　大型のナタで　強力な攻撃をくり出す。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["265","115"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "449",
+        "type": "special",
+        "partners": ["522"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "50",
+      "water": "0",
+      "wind": "0",
+      "earth": "50",
+      "explosion": "75",
+      "ice": "-25",
+      "thunder": "0",
+      "light": "0",
+      "dark": "0",
+      "weaken": "25",
+      "dazzle": "75",
+      "seal": "25",
+      "mp_drain": "25",
+
+      "confusion": "-25",
+      "sleep": "-25",
+      "paralyze": "0",
+      "skip_turn": "50",
+      "poison": "0",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "449",
     "dqm4_name": "ゴレオン将軍",
     "dqm4_ruby": "ごれおんしょうぐん",
     "dqm4_rank": "A",
-    "dqm4_family": "魔獣系",
+    "dqm4_family": "悪魔系",
     "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ゴレオン将軍.webp",
     "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ゴレオン将軍-1.webp",
     "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/11/30/goreham-hogg/#DQM4",
