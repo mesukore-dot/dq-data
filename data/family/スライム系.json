@@ -457,6 +457,7 @@
       "DQM2_3DS",
       "DQM2_SP",
       "DQM3",
+      "DQM4",
       "RIV"
     ],
     "main_family": "スライム系",
@@ -3722,6 +3723,7 @@
       "DQ10",
       "DQ10_OFF",
       "DQM3",
+      "DQM4",
       "DQMJ3",
       "DQMJ3_P",
       "FTR3",
@@ -3773,6 +3775,7 @@
     "appearances": [
       "DQ9",
       "DQM3",
+      "DQM4",
       "DQMSL",
       "MSP",
       "STAR",
@@ -3964,6 +3967,7 @@
       "DQ11",
       "DQM2_SP",
       "DQM3",
+      "DQM4",
       "DQMSL",
       "RIV",
       "WALK",
@@ -4742,6 +4746,7 @@
       "DQM2_3DS",
       "DQM2_SP",
       "DQM3",
+      "DQM4",
       "DQMCH"
     ],
     "main_family": "スライム系",
@@ -5026,6 +5031,7 @@
       "DQM2_3DS",
       "DQM2_SP",
       "DQM3",
+      "DQM4",
       "DQMCH",
       "DQMJ",
       "DQMJ2",
@@ -5079,6 +5085,7 @@
       "DQM2_3DS",
       "DQM2_SP",
       "DQM3",
+      "DQM4",
       "DQMCH",
       "DQMSL"
     ],
