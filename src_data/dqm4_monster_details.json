@@ -1,6 +1,116 @@
 [
   {
     "id": "",
+    "dqm4_no": "209",
+    "dqm4_name": "ニードルフィン",
+    "dqm4_ruby": "にーどるふぃん",
+    "dqm4_rank": "B",
+    "dqm4_family": "自然系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ニードルフィン.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ニードルフィン.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/11/30/needle-dolphin/#DQM4",
+    "dqm4_mamechishiki": "全身　するどいトゲだらけの　イルカに似た姿の魔物。とぼけた顔で相手を油断させ　不意を突き　グサリと刺す。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "系統配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["自然系", "スライム系"],
+        "note": "どちらかがBランクである必要があります。"
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "217",
+        "type": "special",
+        "partners": ["128"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "-25",
+      "water": "75",
+      "wind": "25",
+      "earth": "25",
+      "explosion": "-25",
+      "ice": "25",
+      "thunder": "0",
+      "light": "25",
+      "dark": "25",
+      "weaken": "0",
+      "dazzle": "0",
+      "seal": "0",
+      "mp_drain": "50",
+
+      "confusion": "0",
+      "sleep": "50",
+      "paralyze": "50",
+      "skip_turn": "-25",
+      "poison": "25",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "217",
     "dqm4_name": "神獣カシャル",
     "dqm4_ruby": "しんじゅうかしゃる",
