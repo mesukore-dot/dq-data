@@ -14256,6 +14256,11 @@
         "result_id": "359",
         "type": "special",
         "partners": ["355"]
+      },
+      {
+        "result_id": "375",
+        "type": "four_body",
+        "partners": ["355","439","535"]
       }
     ],
 
@@ -14369,6 +14374,11 @@
         "result_id": "359",
         "type": "special",
         "partners": ["353"]
+      },
+      {
+        "result_id": "375",
+        "type": "four_body",
+        "partners": ["353","439","535"]
       }
     ],
 
