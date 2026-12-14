@@ -1,6 +1,120 @@
 [
   {
     "id": "",
+    "dqm4_no": "110",
+    "dqm4_name": "キングリザード",
+    "dqm4_ruby": "きんぐりざーど",
+    "dqm4_rank": "C",
+    "dqm4_family": "ドラゴン系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-キングリザード.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-キングリザード.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/11/30/king-lizard/#DQM4",
+    "dqm4_mamechishiki": "竜に匹敵するチカラを持つ　堂々たるトカゲたちの王。王の名に恥じぬ豪快な炎が　そのクチから　放たれる。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "系統配合","特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["ドラゴン系", "悪魔系"],
+        "note": "どちらかがCランクである必要があります。"
+      },
+      {
+        "type": "special",
+        "materials": ["097", "190"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "null",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "25",
+      "water": "-25",
+      "wind": "0",
+      "earth": "-25",
+      "explosion": "50",
+      "ice": "0",
+      "thunder": "50",
+      "light": "50",
+      "dark": "25",
+      "weaken": "50",
+      "dazzle": "25",
+      "seal": "0",
+      "mp_drain": "0",
+
+      "confusion": "50",
+      "sleep": "75",
+      "paralyze": "75",
+      "skip_turn": "100",
+      "poison": "25",
+      "death": "50"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "221",
     "dqm4_name": "にじくじゃく",
     "dqm4_ruby": "にじくじゃく",
