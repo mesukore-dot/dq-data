@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "125",
+    "dqm4_name": "ブラックドラゴン",
+    "dqm4_ruby": "ぶらっくどらごん",
+    "dqm4_rank": "B",
+    "dqm4_family": "ドラゴン系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ブラックドラゴン.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ブラックドラゴン.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/08/10/black-dragon/#DQM4",
+    "dqm4_mamechishiki": "常闇の竜と呼ばれる存在の　末裔たる凶悪なドラゴン。罪深き者の魂を　闇へと帰すため　地底より　つかわされたという。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["108", "520"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "298",
+        "type": "special",
+        "partners": ["294"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "25",
+      "water": "-25",
+      "wind": "0",
+      "earth": "0",
+      "explosion": "75",
+      "ice": "0",
+      "thunder": "0",
+      "light": "25",
+      "dark": "50",
+      "weaken": "25",
+      "dazzle": "25",
+      "seal": "0",
+      "mp_drain": "0",
+
+      "confusion": "50",
+      "sleep": "75",
+      "paralyze": "50",
+      "skip_turn": "125",
+      "poison": "25",
+      "death": "75"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "123",
     "dqm4_name": "ハデスナイト",
     "dqm4_ruby": "はですないと",
