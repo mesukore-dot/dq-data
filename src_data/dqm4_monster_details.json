@@ -1,6 +1,138 @@
 [
   {
     "id": "",
+    "dqm4_no": "115",
+    "dqm4_name": "ボスガルム",
+    "dqm4_ruby": "ぼすがるむ",
+    "dqm4_rank": "C",
+    "dqm4_family": "ドラゴン系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ボスガルム.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ボスガルム.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/08/09/bossgalm/#DQM4",
+    "dqm4_mamechishiki": "騒がしくてファイト満々なので　陽気なキャラとして通っている。その明るさに救われる者も多いが　本人は何も考えていないだけ。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "野生","系統配合","特殊配合"
+        ],
+
+        "dqm4_habitats": [
+          {
+            "region": "タイジュ地方",
+            "area": "リョクオー平野",
+            "time": "昼夜（ジョウロ）",
+            "weather": ""
+          },
+          {
+            "region": "タイジュ地方",
+            "area": "もぎもぎ台地",
+            "time": "昼夜（ジョウロ）",
+            "weather": ""
+          },
+          {
+            "region": "タイジュ地方",
+            "area": "ネクタリア湖",
+            "time": "昼夜（ジョウロ）",
+            "weather": ""
+          }
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "null",
+      "rare": "null"
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["ドラゴン系", "魔獣系"],
+        "note": "どちらかがCランクである必要があります。"
+      },
+      {
+        "type": "special",
+        "materials": ["095", "181"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "286",
+        "type": "special",
+        "partners": ["265"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "50",
+      "water": "-25",
+      "wind": "0",
+      "earth": "50",
+      "explosion": "50",
+      "ice": "0",
+      "thunder": "0",
+      "light": "0",
+      "dark": "25",
+      "weaken": "25",
+      "dazzle": "50",
+      "seal": "0",
+      "mp_drain": "0",
+
+      "confusion": "-25",
+      "sleep": "0",
+      "paralyze": "50",
+      "skip_turn": "50",
+      "poison": "0",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "339",
     "dqm4_name": "クラウンヘッド",
     "dqm4_ruby": "くらうんへっど",
