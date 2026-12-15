@@ -1,6 +1,120 @@
 [
   {
     "id": "",
+    "dqm4_no": "431",
+    "dqm4_name": "レッドイーター",
+    "dqm4_ruby": "れっどいーたー",
+    "dqm4_rank": "C",
+    "dqm4_family": "悪魔系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-レッドイーター.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-レッドイーター.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/11/30/red-eater/#DQM4",
+    "dqm4_mamechishiki": "猛毒攻撃や眠り攻撃をしかけ　エモノが　もがき苦しむのを　ニタニタと眺めるという。通称　赤いタツマキ。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "系統配合","特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["悪魔系", "魔獣系"],
+        "note": "どちらかがCランクである必要があります。"
+      },
+      {
+        "type": "special",
+        "materials": ["380", "040"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "null",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "25",
+      "water": "50",
+      "wind": "50",
+      "earth": "0",
+      "explosion": "0",
+      "ice": "0",
+      "thunder": "-25",
+      "light": "50",
+      "dark": "0",
+      "weaken": "0",
+      "dazzle": "0",
+      "seal": "25",
+      "mp_drain": "50",
+
+      "confusion": "50",
+      "sleep": "25",
+      "paralyze": "-25",
+      "skip_turn": "25",
+      "poison": "0",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "273",
     "dqm4_name": "オークキング",
     "dqm4_ruby": "おーくきんぐ",
