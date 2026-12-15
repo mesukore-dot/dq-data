@@ -6797,6 +6797,10 @@
     "dqm4_parents": [
       {
         "type": "special",
+        "materials": ["325", "507"]
+      },
+      {
+        "type": "special",
         "materials": ["354", "354"]
       }
     ],
