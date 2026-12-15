@@ -38,6 +38,30 @@
     "related_characters": []
   },
   {
+    "id": "5B10M0016",
+    "name": "クラウンヘッド",
+    "furigana": "くらうんへっど",
+    "english_name": "-",
+    "page_url": "https://dqfan527.xsrv.jp/2026/12/15/crown-head/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/クラウンヘッド.webp",
+    "monster_family": "ビッグモアイ族",
+    "search_keywords": ["公式イラストあり"],
+    "first_appearance": "DQ9",
+    "appearances": [
+      "DQ9","DQ10","DQ10_OFF",
+      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM4","DQMJ2_P",
+      "DQBS",
+      "DQMSL","RIV"
+    ],
+    "main_family": "物質系",
+    "sub_family":"-",
+    "other_families": [],
+    "release_date": "2009年7月11日",
+    "voice_actor": "-",
+    "related_items": [],
+    "related_characters": []
+  },
+  {
     "id": "4C09M0007",
     "name": "えんまのつかい",
     "furigana": "えんまのつかい",
@@ -57,7 +81,7 @@
     "other_families": [],
     "release_date": "2012年8月2日",
     "voice_actor": "-",
-    "related_items": ["-"],
+    "related_items": [],
     "related_characters": []
   },
   {
@@ -80,7 +104,7 @@
     "other_families": [],
     "release_date": "2016年10月6日",
     "voice_actor": "-",
-    "related_items": ["-"],
+    "related_items": [],
     "related_characters": []
   },
   {
@@ -101,7 +125,7 @@
     "other_families": [],
     "release_date": "2026年12月3日",
     "voice_actor": "-",
-    "related_items": ["-"],
+    "related_items": [],
     "related_characters": []
   },
   {
