@@ -8591,6 +8591,11 @@
         "result_id": "127",
         "type": "special",
         "partners": ["524"]
+      },
+      {
+        "result_id": "444",
+        "type": "special",
+        "partners": ["435"]
       }
     ],
 
