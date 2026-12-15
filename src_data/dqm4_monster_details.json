@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "369",
+    "dqm4_name": "てんのもんばん",
+    "dqm4_ruby": "てんのもんばん",
+    "dqm4_rank": "B",
+    "dqm4_family": "物質系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-てんのもんばん.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-てんのもんばん.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/06/11/tennomonban/#DQM4",
+    "dqm4_mamechishiki": "別名　黄金の裁断者。天界の領域を侵す者の前に　ことごとく立ちふさがり　おろかな侵入者を排除する。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["338", "363"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "null",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "0",
+      "water": "0",
+      "wind": "-25",
+      "earth": "0",
+      "explosion": "25",
+      "ice": "50",
+      "thunder": "50",
+      "light": "50",
+      "dark": "0",
+      "weaken": "25",
+      "dazzle": "0",
+      "seal": "0",
+      "mp_drain": "0",
+
+      "confusion": "100",
+      "sleep": "25",
+      "paralyze": "50",
+      "skip_turn": "100",
+      "poison": "100",
+      "death": "50"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "522",
     "dqm4_name": "デュラハンナイト",
     "dqm4_ruby": "でゅらはんないと",
