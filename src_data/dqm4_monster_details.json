@@ -1,6 +1,116 @@
 [
   {
     "id": "",
+    "dqm4_no": "284",
+    "dqm4_name": "ライオンヘッド",
+    "dqm4_ruby": "らいおんへっど",
+    "dqm4_rank": "C",
+    "dqm4_family": "魔獣系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ライオンヘッド.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ライオンヘッド.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/06/06/lion-head/#DQM4",
+    "dqm4_mamechishiki": "ライオンの顔を持った魔獣。見た目通りの　強さだが　足が6本もあるので　たまに　からまって　ズッコケてしまう。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "系統配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["魔獣系", "ドラゴン系"],
+        "note": "どちらかがCランクである必要があります。"
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "null",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "25",
+      "water": "0",
+      "wind": "25",
+      "earth": "0",
+      "explosion": "25",
+      "ice": "25",
+      "thunder": "0",
+      "light": "50",
+      "dark": "0",
+      "weaken": "25",
+      "dazzle": "0",
+      "seal": "0",
+      "mp_drain": "25",
+
+      "confusion": "50",
+      "sleep": "75",
+      "paralyze": "50",
+      "skip_turn": "100",
+      "poison": "75",
+      "death": "50"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "103",
     "dqm4_name": "ドラゴンライダー",
     "dqm4_ruby": "どらごんらいだー",
