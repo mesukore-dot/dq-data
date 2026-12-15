@@ -38,6 +38,29 @@
     "related_characters": []
   },
   {
+    "id": "4C09M0007",
+    "name": "えんまのつかい",
+    "furigana": "えんまのつかい",
+    "english_name": "-",
+    "page_url": "https://dqfan527.xsrv.jp/2026/12/15/enma-tsukai/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/えんまのつかい.webp",
+    "monster_family": "あおだけ童子族",
+    "search_keywords": ["公式イラストあり"],
+    "first_appearance": "DQ10",
+    "appearances": [
+      "DQ10",
+      "DQMJ3","DQM4",
+      "DQMSL","RIV"
+    ],
+    "main_family": "怪人系",
+    "sub_family":"-",
+    "other_families": [],
+    "release_date": "2012年8月2日",
+    "voice_actor": "-",
+    "related_items": ["-"],
+    "related_characters": []
+  },
+  {
     "id": "8SS07W0002",
     "name": "神獣カシャル",
     "furigana": "しんじゅうかしゃる",
