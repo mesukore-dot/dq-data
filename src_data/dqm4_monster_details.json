@@ -3058,6 +3058,11 @@
         "result_id": "373",
         "type": "special",
         "partners": ["291"]
+      },
+      {
+        "result_id": "369",
+        "type": "special",
+        "partners": ["338"]
       }
     ],
 
