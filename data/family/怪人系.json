@@ -1016,6 +1016,28 @@
     "zukan_no": "No.00549"
   },
   {
+    "id": "4C09M0007",
+    "name": "えんまのつかい",
+    "furigana": "えんまのつかい",
+    "page_url": "https://dqfan527.xsrv.jp/2026/12/15/enma-tsukai/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/えんまのつかい.webp",
+    "search_keywords": [
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQ10",
+    "appearances": [
+      "DQ10",
+      "DQMJ3",
+      "DQM4",
+      "DQMSL",
+      "RIV"
+    ],
+    "main_family": "怪人系",
+    "sub_family": "-",
+    "release_date": "2012年8月2日",
+    "zukan_no": "No.00550"
+  },
+  {
     "id": "5B09M0001",
     "name": "バーサーカー",
     "furigana": "ばーさーかー",
@@ -1049,6 +1071,6 @@
     "main_family": "怪人系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00704"
+    "zukan_no": "No.00705"
   }
 ]
