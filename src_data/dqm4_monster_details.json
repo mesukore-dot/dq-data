@@ -24337,6 +24337,11 @@
         "result_id": "223",
         "type": "special",
         "partners": ["227"]
+      },
+      {
+        "result_id": "194",
+        "type": "special",
+        "partners": ["180"]
       }
     ],
 
