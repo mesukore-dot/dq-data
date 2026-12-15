@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "444",
+    "dqm4_name": "ギガデーモン",
+    "dqm4_ruby": "ぎがでーもん",
+    "dqm4_rank": "A",
+    "dqm4_family": "悪魔系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ギガデーモン.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ギガデーモン.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/07/24/giga-demon/#DQM4",
+    "dqm4_mamechishiki": "おにこんぼう一族の中でも　最強とうたわれる魔物。あらゆるものを破壊しつくし　その後には　ガレキしか残らない。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["435", "120"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "455",
+        "type": "special",
+        "partners": ["203"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "25",
+      "water": "50",
+      "wind": "50",
+      "earth": "0",
+      "explosion": "50",
+      "ice": "0",
+      "thunder": "-25",
+      "light": "0",
+      "dark": "0",
+      "weaken": "0",
+      "dazzle": "0",
+      "seal": "0",
+      "mp_drain": "50",
+
+      "confusion": "100",
+      "sleep": "75",
+      "paralyze": "25",
+      "skip_turn": "50",
+      "poison": "75",
+      "death": "75"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "455",
     "dqm4_name": "妖魔軍王ブギー",
     "dqm4_ruby": "ようまぐんおうぶぎー",
