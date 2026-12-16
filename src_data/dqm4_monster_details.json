@@ -8168,9 +8168,9 @@
 
     "dqm4_children": [
       {
-        "result_id": "null",
+        "result_id": "516",
         "type": "special",
-        "partners": ["null"]
+        "partners": ["481"]
       }
     ],
 
@@ -19565,7 +19565,7 @@
     },
 
     "dqm4_obtain_methods": [
-      "系統配合"
+      "系統配合","特殊配合"
         ],
 
         "dqm4_habitats": [
@@ -19597,6 +19597,10 @@
         "type": "family",
         "materials": ["ゾンビ系", "ドラゴン系"],
         "note": "どちらかがCランクである必要があります。"
+      },
+      {
+        "type": "special",
+        "materials": ["481", "412"]
       }
     ],
 
