@@ -863,6 +863,24 @@
     "zukan_no": "No.00960"
   },
   {
+    "id": "9X11M0001",
+    "name": "ケイローン",
+    "furigana": "けいろーん",
+    "page_url": "https://dqfan527.xsrv.jp/2026/12/15/crown-head/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/ケイローン.webp",
+    "search_keywords": [
+      "公式イラスト待機中"
+    ],
+    "first_appearance": "DQM4",
+    "appearances": [
+      "DQM4"
+    ],
+    "main_family": "マシン系",
+    "sub_family": "-",
+    "release_date": "2026年12月3日",
+    "zukan_no": "No.00997"
+  },
+  {
     "id": "CPM-CVS_LW11M0001",
     "name": "ローソンキラーマシン2",
     "furigana": "ろーそんきらーましん2",
@@ -883,7 +901,7 @@
     "main_family": "マシン系",
     "sub_family": "-",
     "release_date": "2023年1月24日",
-    "zukan_no": "No.01036"
+    "zukan_no": "No.01037"
   },
   {
     "id": "CPM-DL_CO11M0001",
@@ -903,7 +921,7 @@
     "main_family": "マシン系",
     "sub_family": "-",
     "release_date": "2023年1月13日",
-    "zukan_no": "No.01045"
+    "zukan_no": "No.01046"
   },
   {
     "id": "CPM-MAG_TV11M0001",
@@ -923,6 +941,6 @@
     "main_family": "マシン系",
     "sub_family": "-",
     "release_date": "2026年12月3日",
-    "zukan_no": "No.01053"
+    "zukan_no": "No.01054"
   }
 ]
