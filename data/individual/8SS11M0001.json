@@ -39,7 +39,14 @@
   "prev_page_url": "https://dqfan527.xsrv.jp/2024/06/14/ruin/",
   "next_id": "8SS11M0002",
   "next_page_url": "https://dqfan527.xsrv.jp/2026/07/06/dragon-machine/",
-  "color_variants": [],
+  "color_variants": [
+    {
+      "id": "9X11M0001",
+      "name": "ケイローン",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/ケイローン.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2026/12/15/crown-head/"
+    }
+  ],
   "related_items_details": [],
   "related_characters_details": []
 }
