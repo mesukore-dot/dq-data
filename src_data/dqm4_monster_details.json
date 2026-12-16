@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "191",
+    "dqm4_name": "クリオドラゴ",
+    "dqm4_ruby": "くりおどらご",
+    "dqm4_rank": "C",
+    "dqm4_family": "自然系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-クリオドラゴ.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-クリオドラゴ.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2026/11/12/clione-dragon/#DQM4",
+    "dqm4_mamechishiki": "夜の海に映った満月を　うかつに　のぞきこんではいけない。金色にかがやく魔物の瞳は　いつも　あなたを見つめているのだから。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["100", "392"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "119",
+        "type": "special",
+        "partners": ["169"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "0",
+      "water": "75",
+      "wind": "0",
+      "earth": "-25",
+      "explosion": "0",
+      "ice": "75",
+      "thunder": "-25",
+      "light": "0",
+      "dark": "50",
+      "weaken": "-25",
+      "dazzle": "50",
+      "seal": "25",
+      "mp_drain": "25",
+
+      "confusion": "75",
+      "sleep": "75",
+      "paralyze": "100",
+      "skip_turn": "25",
+      "poison": "75",
+      "death": "25"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "124",
     "dqm4_name": "バトルレックス",
     "dqm4_ruby": "ばとるれっくす",
