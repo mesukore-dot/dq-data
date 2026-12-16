@@ -1,0 +1,59 @@
+{
+  "id": "4C03B0033",
+  "name": "ごわごわコットン",
+  "furigana": "ごわごわこっとん",
+  "english_name": "-",
+  "page_url": "https://dqfan527.xsrv.jp/2026/12/16/gowagowa-cotton/",
+  "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/ごわごわコットン.webp",
+  "monster_family": "ファーラット族",
+  "search_keywords": [
+    "公式イラスト待機中"
+  ],
+  "first_appearance": "DQM4",
+  "appearances": [
+    "DQM4"
+  ],
+  "main_family": "けもの系",
+  "sub_family": "-",
+  "other_families": [],
+  "release_date": "2026年12月3日",
+  "voice_actor": "-",
+  "related_items": [],
+  "related_characters": [],
+  "zukan_no": "No.00518",
+  "prev_id": "4C03B0032",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2024/08/18/bad-hare/",
+  "next_id": "4C04P0001",
+  "next_page_url": "https://dqfan527.xsrv.jp/2023/05/29/udora/",
+  "mamechishiki_pages": [
+    {
+      "first_appearance": "（令和8年）2026年12月3日「ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ（DQM4）」から登場。",
+      "works_count": "1作品 (リメイク・アニメ・漫画等は含めない数字)",
+      "links": {
+        "variants_url": "#色違い"
+      }
+    }
+  ],
+  "color_variants": [
+    {
+      "id": "1F03B0001",
+      "name": "ファーラット",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/07/ファーラット.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/09/21/farrat/"
+    },
+    {
+      "id": "1F03B0001-1",
+      "name": "ピンクボンボン",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/06/ピンクボンボン.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2026/06/08/pink-bonbon/"
+    },
+    {
+      "id": "2E03B0014",
+      "name": "モコモコじゅう",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/10/モコモコじゅう.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/11/30/mokomokoju/"
+    }
+  ],
+  "related_items_details": [],
+  "related_characters_details": []
+}
