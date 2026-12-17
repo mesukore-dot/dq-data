@@ -967,7 +967,7 @@
       {
         "result_id": "554",
         "type": "four_body",
-        "materials": ["449","445","140"]
+        "partners": ["449","445","140"]
       }
     ],
 
