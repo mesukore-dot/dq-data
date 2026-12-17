@@ -7398,6 +7398,11 @@
         "result_id": "067",
         "type": "special",
         "partners": ["036"]
+      },
+      {
+        "result_id": "133",
+        "type": "special",
+        "partners": ["066"]
       }
     ],
 
