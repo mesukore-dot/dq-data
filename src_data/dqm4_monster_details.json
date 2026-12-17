@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "222",
+    "dqm4_name": "ロイヤルブルーム",
+    "dqm4_ruby": "ろいやるぶるーむ",
+    "dqm4_rank": "S",
+    "dqm4_family": "自然系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ロイヤルブルーム.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ロイヤルブルーム.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/12/11/royal-bloom/#DQM4",
+    "dqm4_mamechishiki": "ファビュラスな香りで　ただよう　優雅なバラの魔物。まばゆい黄金のツタで　エモノを惑わせ　つかまえる。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["220","055"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "null",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "0",
+      "water": "59",
+      "wind": "25",
+      "earth": "50",
+      "explosion": "-25",
+      "ice": "25",
+      "thunder": "0",
+      "light": "25",
+      "dark": "0",
+      "weaken": "0",
+      "dazzle": "0",
+      "seal": "25",
+      "mp_drain": "-25",
+
+      "confusion": "75",
+      "sleep": "100",
+      "paralyze": "100",
+      "skip_turn": "25",
+      "poison": "100",
+      "death": "50"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "109",
     "dqm4_name": "ガメゴンロード",
     "dqm4_ruby": "がめごんろーど",
