@@ -8954,6 +8954,11 @@
         "result_id": "068",
         "type": "special",
         "partners": ["064"]
+      },
+      {
+        "result_id": "133",
+        "type": "special",
+        "partners": ["121"]
       }
     ],
 
