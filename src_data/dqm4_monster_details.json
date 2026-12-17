@@ -1,6 +1,120 @@
 [
   {
     "id": "",
+    "dqm4_no": "354",
+    "dqm4_name": "プロトキラー",
+    "dqm4_ruby": "ぷろときらー",
+    "dqm4_rank": "C",
+    "dqm4_family": "物質系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-プロトキラー.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-プロトキラー.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2024/08/29/stainless-scrapper/#DQM4",
+    "dqm4_mamechishiki": "ドクター・デロトという科学者が　開発した　殺りく兵器の試作品。実験中に逃げ出したものが　今も荒野をさまよっている。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "系統配合","特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["物質系", "自然系"],
+        "note": "どちらかがCランクである必要があります。"
+      },
+      {
+        "type": "special",
+        "materials": ["322", "038"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "360",
+        "type": "special",
+        "materials": ["354"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "25",
+      "water": "-25",
+      "wind": "-25",
+      "earth": "50",
+      "explosion": "25",
+      "ice": "50",
+      "thunder": "25",
+      "light": "0",
+      "dark": "25",
+      "weaken": "25",
+      "dazzle": "0",
+      "seal": "0",
+      "mp_drain": "50",
+
+      "confusion": "-25",
+      "sleep": "50",
+      "paralyze": "-25",
+      "skip_turn": "0",
+      "poison": "50",
+      "death": "25"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "421",
     "dqm4_name": "エビルマスター",
     "dqm4_ruby": "えびるますたー",
