@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "537",
+    "dqm4_name": "カカロン",
+    "dqm4_ruby": "かかろん",
+    "dqm4_rank": "A",
+    "dqm4_family": "？？？系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-カカロン.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-カカロン.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2026/12/17/kakaron/#DQM4",
+    "dqm4_mamechishiki": "幻魔四天王の　ひとり。きゃしゃな身体とは　うらはらに　食いしん坊で　なんでも食べる。おなかが空くと　怒りっぽくなる。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["543","217"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "565",
+        "type": "special",
+        "partners": ["221"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "-25",
+      "water": "75",
+      "wind": "0",
+      "earth": "0",
+      "explosion": "-25",
+      "ice": "100",
+      "thunder": "25",
+      "light": "0",
+      "dark": "0",
+      "weaken": "25",
+      "dazzle": "0",
+      "seal": "0",
+      "mp_drain": "25",
+
+      "confusion": "0",
+      "sleep": "25",
+      "paralyze": "0",
+      "skip_turn": "25",
+      "poison": "0",
+      "death": "50"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "133",
     "dqm4_name": "はくりゅうおう",
     "dqm4_ruby": "はくりゅうおう",
@@ -6155,6 +6264,11 @@
         "result_id": "551",
         "type": "special",
         "partners": ["221"]
+      },
+      {
+        "result_id": "537",
+        "type": "special",
+        "partners": ["543"]
       }
     ],
 
@@ -8161,6 +8275,11 @@
         "result_id": "551",
         "type": "special",
         "partners": ["217"]
+      },
+      {
+        "result_id": "565",
+        "type": "special",
+        "partners": ["537"]
       }
     ],
 
