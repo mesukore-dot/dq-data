@@ -3051,9 +3051,9 @@
 
     "dqm4_children": [
       {
-        "result_id": "null",
+        "result_id": "554",
         "type": "special",
-        "partners": ["null"]
+        "partners": ["449","448","445"]
       }
     ],
 
@@ -8387,9 +8387,9 @@
 
     "dqm4_children": [
       {
-        "result_id": "null",
+        "result_id": "554",
         "type": "special",
-        "partners": ["null"]
+        "partners": ["449","448","140"]
       }
     ],
 
@@ -10072,9 +10072,9 @@
 
     "dqm4_children": [
       {
-        "result_id": "null",
+        "result_id": "554",
         "type": "special",
-        "partners": ["null"]
+        "partners": ["448","445","140"]
       }
     ],
 
