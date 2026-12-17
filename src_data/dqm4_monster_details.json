@@ -16841,7 +16841,7 @@
     },
 
     "dqm4_obtain_methods": [
-      "特殊配合"
+      "4体配合"
         ],
 
         "dqm4_habitats": [
@@ -16877,9 +16877,14 @@
 
     "dqm4_children": [
       {
-        "result_id": "null",
+        "result_id": "558",
+        "type": "four_body",
+        "partners": ["443","451","452"]
+      },
+      {
+        "result_id": "538",
         "type": "special",
-        "partners": ["null"]
+        "partners": ["429"]
       }
     ],
 
