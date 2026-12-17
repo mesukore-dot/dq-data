@@ -12738,8 +12738,13 @@
     "dqm4_children": [
       {
         "result_id": "371",
-        "type": "special",
+        "type": "four_body",
         "partners": ["370","376","438"]
+      },
+      {
+        "result_id": "378",
+        "type": "special",
+        "partners": ["359"]
       }
     ],
 
@@ -26803,6 +26808,11 @@
         "result_id": "533",
         "type": "special",
         "partners": ["526"]
+      },
+      {
+        "result_id": "378",
+        "type": "special",
+        "partners": ["374"]
       }
     ],
 
