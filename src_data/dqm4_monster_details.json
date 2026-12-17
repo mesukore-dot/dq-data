@@ -17640,7 +17640,7 @@
     },
 
     "dqm4_obtain_methods": [
-      "特殊配合"
+      "系統配合","特殊配合"
         ],
 
         "dqm4_habitats": [
@@ -17668,6 +17668,11 @@
     ],
 
     "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["物質系", "悪魔系"],
+        "note": "どちらかがBランクである必要があります。"
+      },
       {
         "type": "special",
         "materials": ["331", "508"]
