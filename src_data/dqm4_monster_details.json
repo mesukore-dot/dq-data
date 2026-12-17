@@ -21610,6 +21610,16 @@
         "result_id": "093",
         "type": "special",
         "partners": ["魔獣系"]
+      },
+      {
+        "result_id": "180",
+        "type": "special",
+        "partners": ["090"]
+      },
+      {
+        "result_id": "109",
+        "type": "special",
+        "partners": ["194"]
       }
     ],
 
