@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "138",
+    "dqm4_name": "グレイナル",
+    "dqm4_ruby": "ぐれいなる",
+    "dqm4_rank": "S",
+    "dqm4_family": "ドラゴン系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-グレイナル.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-グレイナル.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/03/25/gireinaru/#DQM4",
+    "dqm4_mamechishiki": "いにしえの時代に　闇と戦い　空の英雄と呼ばれた　光の竜。普段は人間のフリをしており　大酒飲みの老人として有名。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["133", "065"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "140",
+        "type": "special",
+        "partners": ["298"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "50",
+      "water": "-25",
+      "wind": "50",
+      "earth": "-25",
+      "explosion": "50",
+      "ice": "-25",
+      "thunder": "50",
+      "light": "25",
+      "dark": "0",
+      "weaken": "0",
+      "dazzle": "50",
+      "seal": "0",
+      "mp_drain": "0",
+
+      "confusion": "50",
+      "sleep": "50",
+      "paralyze": "75",
+      "skip_turn": "100",
+      "poison": "25",
+      "death": "100"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "548",
     "dqm4_name": "シドー",
     "dqm4_ruby": "しどー",
