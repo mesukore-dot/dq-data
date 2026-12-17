@@ -6176,9 +6176,9 @@
 
     "dqm4_children": [
       {
-        "result_id": "null",
+        "result_id": "222",
         "type": "special",
-        "partners": ["null"]
+        "partners": ["055"]
       }
     ],
 
@@ -19454,6 +19454,11 @@
         "result_id": "066",
         "type": "special",
         "partners": ["056"]
+      },
+      {
+        "result_id": "222",
+        "type": "special",
+        "partners": ["220"]
       }
     ],
 
