@@ -6845,9 +6845,9 @@
 
     "dqm4_children": [
       {
-        "result_id": "066",
+        "result_id": "065",
         "type": "special",
-        "partners": ["056"]
+        "partners": ["058"]
       }
     ],
 
