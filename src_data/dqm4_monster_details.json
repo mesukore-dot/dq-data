@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "208",
+    "dqm4_name": "デスコピオン",
+    "dqm4_ruby": "ですこぴおん",
+    "dqm4_rank": "B",
+    "dqm4_family": "自然系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-デスコピオン.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-デスコピオン.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2024/05/24/slayer-of-the-sands/#DQM4",
+    "dqm4_mamechishiki": "別名　砂漠の殺し屋。風もないのに砂ぼこりが舞ったら　要注意。砂の中で　こいつが　身をひそめているはずだ。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["190","112"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "529",
+        "type": "special",
+        "partners": ["530"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "25",
+      "water": "0",
+      "wind": "25",
+      "earth": "50",
+      "explosion": "25",
+      "ice": "0",
+      "thunder": "-25",
+      "light": "25",
+      "dark": "25",
+      "weaken": "25",
+      "dazzle": "0",
+      "seal": "0",
+      "mp_drain": "25",
+
+      "confusion": "0",
+      "sleep": "50",
+      "paralyze": "25",
+      "skip_turn": "0",
+      "poison": "0",
+      "death": "25"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "529",
     "dqm4_name": "屍騎軍王ゾルデ",
     "dqm4_ruby": "しきぐんおうぞるで",
