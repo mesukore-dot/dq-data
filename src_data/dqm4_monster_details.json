@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "529",
+    "dqm4_name": "屍騎軍王ゾルデ",
+    "dqm4_ruby": "しきぐんおうぞるで",
+    "dqm4_rank": "A",
+    "dqm4_family": "ゾンビ系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-屍騎軍王ゾルデ.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-屍騎軍王ゾルデ.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2024/06/10/tyriant/#DQM4",
+    "dqm4_mamechishiki": "死霊兵士団を率いる　屍騎軍王。戦いの日々で荒れた心を　暗闇の中に平安を見出し　光を憎む戦士となった。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["530","208"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "560",
+        "type": "special",
+        "partners": ["130"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "0",
+      "water": "0",
+      "wind": "25",
+      "earth": "25",
+      "explosion": "0",
+      "ice": "50",
+      "thunder": "0",
+      "light": "-25",
+      "dark": "75",
+      "weaken": "50",
+      "dazzle": "25",
+      "seal": "0",
+      "mp_drain": "0",
+
+      "confusion": "0",
+      "sleep": "-25",
+      "paralyze": "50",
+      "skip_turn": "0",
+      "poison": "25",
+      "death": "25"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "560",
     "dqm4_name": "魔軍司令ホメロス",
     "dqm4_ruby": "まぐんしれいほめろす",
