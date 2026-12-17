@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "126",
+    "dqm4_name": "やまたのおろち",
+    "dqm4_ruby": "やまたのおろち",
+    "dqm4_rank": "B",
+    "dqm4_family": "ドラゴン系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-やまたのおろち.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-やまたのおろち.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/06/05/yamatanoorochi/#DQM4",
+    "dqm4_mamechishiki": "獄炎を吐く　5つ首の邪竜。その知能は非常に高く　とある世界では　恐怖の化身として　語りづがれている。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["109","284"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "129",
+        "type": "special",
+        "partners": ["216"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "75",
+      "water": "-25",
+      "wind": "0",
+      "earth": "0",
+      "explosion": "25",
+      "ice": "-25",
+      "thunder": "0",
+      "light": "50",
+      "dark": "50",
+      "weaken": "0",
+      "dazzle": "50",
+      "seal": "0",
+      "mp_drain": "25",
+
+      "confusion": "25",
+      "sleep": "50",
+      "paralyze": "100",
+      "skip_turn": "100",
+      "poison": "25",
+      "death": "75"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "129",
     "dqm4_name": "キングヒドラ",
     "dqm4_ruby": "きんぐひどら",
