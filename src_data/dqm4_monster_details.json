@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "499",
+    "dqm4_name": "デッドエンペラー",
+    "dqm4_ruby": "でっどえんぺらー",
+    "dqm4_rank": "D",
+    "dqm4_family": "ゾンビ系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-デッドエンペラー.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-デッドエンペラー.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2024/07/12/wight-prince/#DQM4",
+    "dqm4_mamechishiki": "亡国の皇帝が　闇のチカラで　よみがえった姿。過去の栄光を求め　その身が　くち果てるまで　世界中をさまよい続ける。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["482","403"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "528",
+        "type": "special",
+        "partners": ["123"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "-25",
+      "water": "0",
+      "wind": "25",
+      "earth": "50",
+      "explosion": "25",
+      "ice": "50",
+      "thunder": "0",
+      "light": "0",
+      "dark": "25",
+      "weaken": "0",
+      "dazzle": "0",
+      "seal": "25",
+      "mp_drain": "0",
+
+      "confusion": "0",
+      "sleep": "25",
+      "paralyze": "25",
+      "skip_turn": "0",
+      "poison": "50",
+      "death": "25"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "528",
     "dqm4_name": "ワイトキング",
     "dqm4_ruby": "わいときんぐ",
