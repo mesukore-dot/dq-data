@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "297",
+    "dqm4_name": "キングレオ",
+    "dqm4_ruby": "きんぐれお",
+    "dqm4_rank": "A",
+    "dqm4_family": "魔獣系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-キングレオ.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-キングレオ.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/07/13/king-reo/#DQM4",
+    "dqm4_mamechishiki": "もとは　人間だったが　おそるべき秘法により魔物化した。4本のウデと　4本の足で　連続攻撃をくり出す。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["272","295"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "453",
+        "type": "special",
+        "partners": ["420"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "50",
+      "water": "25",
+      "wind": "50",
+      "earth": "0",
+      "explosion": "50",
+      "ice": "-25",
+      "thunder": "0",
+      "light": "0",
+      "dark": "0",
+      "weaken": "0",
+      "dazzle": "25",
+      "seal": "0",
+      "mp_drain": "0",
+
+      "confusion": "25",
+      "sleep": "100",
+      "paralyze": "75",
+      "skip_turn": "100",
+      "poison": "50",
+      "death": "75"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "515",
     "dqm4_name": "やみよの暴霊",
     "dqm4_ruby": "やみよのぼうれい",
