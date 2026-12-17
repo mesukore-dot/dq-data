@@ -7512,6 +7512,11 @@
         "result_id": "207",
         "type": "special",
         "partners": ["176"]
+      },
+      {
+        "result_id": "109",
+        "type": "special",
+        "partners": ["090"]
       }
     ],
 
