@@ -1,6 +1,116 @@
 [
   {
     "id": "",
+    "dqm4_no": "421",
+    "dqm4_name": "エビルマスター",
+    "dqm4_ruby": "えびるますたー",
+    "dqm4_rank": "C",
+    "dqm4_family": "悪魔系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-エビルマスター.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-エビルマスター.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2024/07/16/beastmaster/#DQM4",
+    "dqm4_mamechishiki": "素性がナゾに包まれた　邪悪な魔物使い。使役される　魔物の立場になり　魔物の心を学ぼうとしている。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "系統配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["悪魔系", "魔獣系"],
+        "note": "どちらかがCランクである必要があります。"
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "437",
+        "type": "special",
+        "materials": ["057"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "50",
+      "water": "25",
+      "wind": "0",
+      "earth": "25",
+      "explosion": "25",
+      "ice": "25",
+      "thunder": "-25",
+      "light": "0",
+      "dark": "25",
+      "weaken": "0",
+      "dazzle": "0",
+      "seal": "25",
+      "mp_drain": "50",
+
+      "confusion": "50",
+      "sleep": "0",
+      "paralyze": "-25",
+      "skip_turn": "0",
+      "poison": "0",
+      "death": "50"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "340",
     "dqm4_name": "シーゴーレム",
     "dqm4_ruby": "しーごーれむ",
