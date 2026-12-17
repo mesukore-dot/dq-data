@@ -183,7 +183,7 @@
       {
         "result_id": "360",
         "type": "special",
-        "materials": ["354"]
+        "partners": ["354"]
       }
     ],
 
@@ -293,7 +293,7 @@
       {
         "result_id": "437",
         "type": "special",
-        "materials": ["057"]
+        "partners": ["057"]
       }
     ],
 
@@ -740,12 +740,12 @@
       {
         "result_id": "454",
         "type": "special",
-        "materials": ["361"]
+        "partners": ["361"]
       },
       {
         "result_id": "454",
         "type": "special",
-        "materials": ["211"]
+        "partners": ["211"]
       }
     ],
 
@@ -858,7 +858,7 @@
       {
         "result_id": "null",
         "type": "special",
-        "materials": ["null"]
+        "partners": ["null"]
       }
     ],
 
