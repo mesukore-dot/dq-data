@@ -11710,6 +11710,11 @@
         "result_id": "127",
         "type": "special",
         "partners": ["120"]
+      },
+      {
+        "result_id": "451",
+        "type": "special",
+        "partners": ["413"]
       }
     ],
 
