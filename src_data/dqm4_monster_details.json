@@ -21501,6 +21501,11 @@
         "result_id": "049",
         "type": "special",
         "partners": ["025"]
+      },
+      {
+        "result_id": "204",
+        "type": "special",
+        "partners": ["052"]
       }
     ],
 
