@@ -4351,9 +4351,9 @@
 
     "dqm4_children": [
       {
-        "result_id": "null",
-        "type": "special",
-        "partners": ["null"]
+        "result_id": "553",
+        "type": "four_body",
+        "partners": ["132","373","560"]
       }
     ],
 
@@ -9729,9 +9729,9 @@
 
     "dqm4_children": [
       {
-        "result_id": "null",
-        "type": "special",
-        "partners": ["null"]
+        "result_id": "553",
+        "type": "four_body",
+        "partners": ["132","455","560"]
       }
     ],
 
