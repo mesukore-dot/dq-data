@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "447",
+    "dqm4_name": "ゲモン",
+    "dqm4_ruby": "げもん",
+    "dqm4_rank": "A",
+    "dqm4_family": "悪魔系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ゲモン.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ゲモン.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2024/06/14/gemon/#DQM4",
+    "dqm4_mamechishiki": "漆黒の身体と　3つの目を持つ　いかにも　あやしい鳥の悪魔。目的のためなら　どんな　卑怯な手段もいとわない。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["410", "287"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "544",
+        "type": "special",
+        "partners": ["557"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "25",
+      "water": "0",
+      "wind": "25",
+      "earth": "0",
+      "explosion": "25",
+      "ice": "0",
+      "thunder": "0",
+      "light": "-25",
+      "dark": "100",
+      "weaken": "50",
+      "dazzle": "25",
+      "seal": "0",
+      "mp_drain": "0",
+
+      "confusion": "0",
+      "sleep": "0",
+      "paralyze": "25",
+      "skip_turn": "25",
+      "poison": "0",
+      "death": "25"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "048",
     "dqm4_name": "ダークキング",
     "dqm4_ruby": "だーくきんぐ",
