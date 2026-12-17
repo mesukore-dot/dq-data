@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "109",
+    "dqm4_name": "ガメゴンロード",
+    "dqm4_ruby": "がめごんろーど",
+    "dqm4_rank": "C",
+    "dqm4_family": "ドラゴン系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ガメゴンロード.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ガメゴンロード.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/06/04/gamegon-lord/#DQM4",
+    "dqm4_mamechishiki": "魔法も使える　ガメゴン族のエリート。手足を甲羅に引っ込めての　大回転火炎放射で　旅人を襲う。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["090", "194"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "126",
+        "type": "special",
+        "partners": ["284"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "50",
+      "water": "0",
+      "wind": "25",
+      "earth": "0",
+      "explosion": "50",
+      "ice": "0",
+      "thunder": "0",
+      "light": "0",
+      "dark": "25",
+      "weaken": "-25",
+      "dazzle": "50",
+      "seal": "0",
+      "mp_drain": "50",
+
+      "confusion": "0",
+      "sleep": "25",
+      "paralyze": "25",
+      "skip_turn": "50",
+      "poison": "-25",
+      "death": "25"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "126",
     "dqm4_name": "やまたのおろち",
     "dqm4_ruby": "やまたのおろち",
