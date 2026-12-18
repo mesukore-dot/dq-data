@@ -11189,9 +11189,21 @@
 
         "dqm4_habitats": [
           {
-            "region": "null",
-            "area": "null",
-            "time": "null",
+            "region": "魔界",
+            "area": "愁嘆の魔巣・12階",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "魔界",
+            "area": "愁嘆の魔巣・14階",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "魔界",
+            "area": "愁嘆の魔巣・15階",
+            "time": "昼夜",
             "weather": ""
           }
         ],
@@ -16612,9 +16624,9 @@
             "weather": ""
           },
           {
-            "region": "null",
-            "area": "null",
-            "time": "null",
+            "region": "魔界",
+            "area": "愁嘆の魔巣・3階",
+            "time": "昼夜",
             "weather": ""
           }
         ],
@@ -20696,9 +20708,27 @@
 
         "dqm4_habitats": [
           {
-            "region": "null",
-            "area": "null",
-            "time": "null",
+            "region": "魔界",
+            "area": "愁嘆の魔巣・8階",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "魔界",
+            "area": "愁嘆の魔巣・10階",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "魔界",
+            "area": "愁嘆の魔巣・11階",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "魔界",
+            "area": "愁嘆の魔巣・12階",
+            "time": "昼夜",
             "weather": ""
           }
         ],
@@ -24629,8 +24659,8 @@
         "dqm4_habitats": [
           {
             "region": "タイジュ地方",
-            "area": "null",
-            "time": "null",
+            "area": "豊作の神殿・地下1階",
+            "time": "昼夜",
             "weather": ""
           }
         ],
@@ -24960,9 +24990,21 @@
 
         "dqm4_habitats": [
           {
-            "region": "null",
-            "area": "null",
-            "time": "null",
+            "region": "魔界",
+            "area": "愁嘆の魔巣・10階",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "魔界",
+            "area": "愁嘆の魔巣・11階",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "魔界",
+            "area": "愁嘆の魔巣・12階",
+            "time": "昼夜",
             "weather": ""
           }
         ],
@@ -25421,9 +25463,21 @@
 
         "dqm4_habitats": [
           {
-            "region": "null",
-            "area": "null",
-            "time": "null",
+            "region": "魔界",
+            "area": "愁嘆の魔巣・11階",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "魔界",
+            "area": "愁嘆の魔巣・14階",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "魔界",
+            "area": "愁嘆の魔巣・15階",
+            "time": "昼夜",
             "weather": ""
           }
         ],
@@ -25537,8 +25591,8 @@
         "dqm4_habitats": [
           {
             "region": "タイジュ地方",
-            "area": "null",
-            "time": "null",
+            "area": "もぎもぎ台地",
+            "time": "昼夜（強敵）",
             "weather": ""
           }
         ],
@@ -27704,8 +27758,8 @@
           },
           {
             "region": "ジュヒョウ地方",
-            "area": "null",
-            "time": "null",
+            "area": "シバレル雪原",
+            "time": "昼",
             "weather": ""
           }
         ],
@@ -27819,8 +27873,20 @@
         "dqm4_habitats": [
           {
             "region": "ジュヒョウ地方",
-            "area": "null",
-            "time": "null",
+            "area": "わざわいの塔・1階",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "ジュヒョウ地方",
+            "area": "わざわいの塔・2階",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "ジュヒョウ地方",
+            "area": "わざわいの塔・3階",
+            "time": "昼夜",
             "weather": ""
           }
         ],
@@ -30028,9 +30094,9 @@
 
         "dqm4_habitats": [
           {
-            "region": "null",
-            "area": "null",
-            "time": "null",
+            "region": "タイジュ地方",
+            "area": "豊作の神殿・2階",
+            "time": "昼夜",
             "weather": ""
           }
         ],
@@ -31531,9 +31597,15 @@
 
         "dqm4_habitats": [
           {
-            "region": "null",
-            "area": "null",
-            "time": "null",
+            "region": "ジュヒョウ地方",
+            "area": "ガチゴチ氷河",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "ジュヒョウ地方",
+            "area": "シバレル雪原",
+            "time": "昼夜",
             "weather": ""
           }
         ],
@@ -32004,9 +32076,9 @@
 
         "dqm4_habitats": [
           {
-            "region": "null",
-            "area": "null",
-            "time": "null",
+            "region": "タイボク地方",
+            "area": "シデン棚田",
+            "time": "昼夜",
             "weather": ""
           }
         ],
@@ -32342,9 +32414,21 @@
 
         "dqm4_habitats": [
           {
-            "region": "null",
-            "area": "null",
-            "time": "null",
+            "region": "タイジュ地方",
+            "area": "リョクオー平野",
+            "time": "昼",
+            "weather": ""
+          },
+          {
+            "region": "タイジュ地方",
+            "area": "もぎもぎ台地",
+            "time": "昼",
+            "weather": ""
+          },
+          {
+            "region": "タイジュ地方",
+            "area": "ネクタリア湖",
+            "time": "昼",
             "weather": ""
           }
         ],
@@ -32671,9 +32755,9 @@
 
         "dqm4_habitats": [
           {
-            "region": "null",
-            "area": "null",
-            "time": "null",
+            "region": "タイジュ地方",
+            "area": "ネクタリア湖",
+            "time": "昼夜",
             "weather": ""
           }
         ],
