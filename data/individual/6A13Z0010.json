@@ -34,12 +34,18 @@
   "release_date": "1995年12月9日",
   "related_items": [],
   "related_characters": [],
-  "zukan_no": "No.00854",
+  "zukan_no": "No.00855",
   "prev_id": "6A13Z0009",
   "prev_page_url": "https://dqfan527.xsrv.jp/2024/08/01/grim-keeper/",
   "next_id": "6A13Z0011",
   "next_page_url": "https://dqfan527.xsrv.jp/2024/08/15/prison-guard/",
   "color_variants": [
+    {
+      "id": "3D13Z0020",
+      "name": "むくろむしゃ",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/むくろむしゃ.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2026/12/18/mukuro-musha/"
+    },
     {
       "id": "5B13Z0013",
       "name": "ヘルクラッシャー",
