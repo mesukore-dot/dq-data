@@ -27,12 +27,18 @@
   "release_date": "2004年11月27日",
   "related_items": [],
   "related_characters": [],
-  "zukan_no": "No.00922",
+  "zukan_no": "No.00923",
   "prev_id": "7S13Z0003",
   "prev_page_url": "https://dqfan527.xsrv.jp/2024/06/09/maeve/",
   "next_id": "7S13Z0005",
   "next_page_url": "https://dqfan527.xsrv.jp/2023/03/11/tukiyonosyou/",
   "color_variants": [
+    {
+      "id": "3D13Z0020",
+      "name": "むくろむしゃ",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/むくろむしゃ.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2026/12/18/mukuro-musha/"
+    },
     {
       "id": "5B13Z0013",
       "name": "ヘルクラッシャー",

@@ -35,12 +35,18 @@
   "release_date": "1995年12月9日",
   "related_items": [],
   "related_characters": [],
-  "zukan_no": "No.00750",
+  "zukan_no": "No.00751",
   "prev_id": "5B13Z0012",
   "prev_page_url": "https://dqfan527.xsrv.jp/2024/07/15/necromancer/",
   "next_id": "5B13Z0014",
   "next_page_url": "https://dqfan527.xsrv.jp/2024/06/06/haunted-housekeeper/",
   "color_variants": [
+    {
+      "id": "3D13Z0020",
+      "name": "むくろむしゃ",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/むくろむしゃ.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2026/12/18/mukuro-musha/"
+    },
     {
       "id": "6A13Z0010",
       "name": "ボーンファイター",
