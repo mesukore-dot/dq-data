@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "546",
+    "dqm4_name": "？？？？？？？？（ネタバレ注意）",
+    "dqm4_ruby": "きょうざちょうぐるごーま",
+    "dqm4_rank": "S",
+    "dqm4_family": "？？？系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/DQM4-凶座長グルゴーマ.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/DQM4アイコン-ネタバレ注意Sランク.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2026/12/18/kyouzachou-gurugoma/#DQM4",
+    "dqm4_mamechishiki": "グルゴーマが進化して　嘆きの化身となった姿。おぞましい笑い声と共に　人々を絶望に　いたらしめる。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["539","378"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "549",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "25",
+      "water": "0",
+      "wind": "0",
+      "earth": "25",
+      "explosion": "50",
+      "ice": "25",
+      "thunder": "-25",
+      "light": "-25",
+      "dark": "75",
+      "weaken": "0",
+      "dazzle": "25",
+      "seal": "0",
+      "mp_drain": "25",
+
+      "confusion": "100",
+      "sleep": "100",
+      "paralyze": "25",
+      "skip_turn": "50",
+      "poison": "25",
+      "death": "100"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "428",
     "dqm4_name": "バエジェンヌ",
     "dqm4_ruby": "ばえじぇんぬ",
