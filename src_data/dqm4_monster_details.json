@@ -14686,6 +14686,11 @@
         "result_id": "456",
         "type": "special",
         "partners": ["532"]
+      },
+      {
+        "result_id": "515",
+        "type": "special",
+        "partners": ["488"]
       }
     ],
 
@@ -27749,9 +27754,19 @@
 
     "dqm4_children": [
       {
-        "result_id": "null",
+        "result_id": "498",
         "type": "special",
-        "partners": ["null"]
+        "partners": ["480"]
+      },
+      {
+        "result_id": "515",
+        "type": "special",
+        "partners": ["338"]
+      },
+      {
+        "result_id": "515",
+        "type": "special",
+        "partners": ["415"]
       }
     ],
 
