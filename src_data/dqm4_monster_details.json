@@ -20279,7 +20279,7 @@
         "partners": ["182"]
       },
       {
-        "result_id": "null",
+        "result_id": "280",
         "type": "special",
         "partners": ["268"]
       },
@@ -26480,6 +26480,11 @@
     ],
 
     "dqm4_children": [
+      {
+        "result_id": "280",
+        "type": "special",
+        "partners": ["091"]
+      },
       {
         "result_id": "299",
         "type": "special",
