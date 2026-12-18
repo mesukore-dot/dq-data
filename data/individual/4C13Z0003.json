@@ -37,12 +37,18 @@
     "-"
   ],
   "related_characters": [],
-  "zukan_no": "No.00579",
+  "zukan_no": "No.00580",
   "prev_id": "4C13Z0002",
   "prev_page_url": "https://dqfan527.xsrv.jp/2026/09/23/akkimaru/",
   "next_id": "4C13Z0004",
   "next_page_url": "https://dqfan527.xsrv.jp/2023/06/12/bernabath/",
   "color_variants": [
+    {
+      "id": "3D13Z0019",
+      "name": "ドクロイド",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/ドクロイド.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2026/12/18/dokuroid/"
+    },
     {
       "id": "5B13Z0002",
       "name": "キャプテンクック",

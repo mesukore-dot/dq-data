@@ -1,0 +1,57 @@
+{
+  "id": "3D13Z0019",
+  "name": "ドクロイド",
+  "furigana": "どくろいど",
+  "english_name": "-",
+  "page_url": "https://dqfan527.xsrv.jp/2026/12/18/dokuroid/",
+  "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/ドクロイド.webp",
+  "monster_family": "ゆうれいせんちょう族",
+  "search_keywords": [
+    "ボス",
+    "海賊バロウ",
+    "かいぞくばろう",
+    "公式イラスト待機中"
+  ],
+  "first_appearance": "DQM4",
+  "appearances": [
+    "DQM4"
+  ],
+  "main_family": "ゾンビ系",
+  "sub_family": "-",
+  "other_families": [],
+  "release_date": "2026年12月3日",
+  "voice_actor": "佐藤せつじ",
+  "related_items": [],
+  "related_characters": [],
+  "zukan_no": "No.00419",
+  "prev_id": "3D13Z0018",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2025/07/06/venom-finger/",
+  "next_id": "3D14Q1N030001",
+  "next_page_url": "https://dqfan527.xsrv.jp/2023/06/11/kandatakobun/",
+  "mamechishiki_pages": [
+    {
+      "first_appearance": "（令和8年）2026年12月3日「ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ（DQM4）」から登場。",
+      "works_count": "1作品 (リメイク・アニメ・漫画等は含めない数字)",
+      "variants_size": "海賊バロウ",
+      "links": {
+        "variants_url": "#色違い"
+      }
+    }
+  ],
+  "color_variants": [
+    {
+      "id": "4C13Z0003",
+      "name": "ゆうれいせんちょう",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/09/ゆうれいせんちょう.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2024/07/14/cross-bones/"
+    },
+    {
+      "id": "5B13Z0002",
+      "name": "キャプテンクック",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/09/キャプテンクック.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2024/07/14/poltarrrgeist/"
+    }
+  ],
+  "related_items_details": [],
+  "related_characters_details": []
+}

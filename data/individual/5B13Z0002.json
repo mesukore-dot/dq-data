@@ -28,12 +28,18 @@
   "related_characters": [
     "2E01S0029"
   ],
-  "zukan_no": "No.00738",
+  "zukan_no": "No.00739",
   "prev_id": "5B13Z0001",
   "prev_page_url": "https://dqfan527.xsrv.jp/2023/11/30/grotwyrm/",
   "next_id": "5B13Z0003",
   "next_page_url": "https://dqfan527.xsrv.jp/2023/06/12/dragon-zombie/",
   "color_variants": [
+    {
+      "id": "3D13Z0019",
+      "name": "ドクロイド",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/ドクロイド.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2026/12/18/dokuroid/"
+    },
     {
       "id": "4C13Z0003",
       "name": "ゆうれいせんちょう",
