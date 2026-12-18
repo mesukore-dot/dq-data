@@ -26427,9 +26427,19 @@
 
     "dqm4_children": [
       {
+        "result_id": "016",
+        "type": "special",
+        "partners": ["233"]
+      },
+      {
         "result_id": "025",
         "type": "special",
         "partners": ["246"]
+      },
+      {
+        "result_id": "061",
+        "type": "special",
+        "partners": ["045"]
       }
     ],
 
@@ -27101,9 +27111,9 @@
 
     "dqm4_children": [
       {
-        "result_id": "null",
+        "result_id": "061",
         "type": "special",
-        "partners": ["null"]
+        "partners": ["003"]
       }
     ],
 
