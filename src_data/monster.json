@@ -38,6 +38,27 @@
     "related_characters": []
   },
   {
+    "id": "3D13Z0020",
+    "name": "むくろむしゃ",
+    "furigana": "むくろむしゃ",
+    "english_name": "-",
+    "page_url": "https://dqfan527.xsrv.jp/2026/12/18/mukuro-musha/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/むくろむしゃ.webp",
+    "monster_family": "まおうのつかい族",
+    "search_keywords": ["ボス","暗黒武将カツナリ","あんこくぶしょうかつなり","公式イラスト待機中"],
+    "first_appearance": "DQM4",
+    "appearances": [
+      "DQM4"
+    ],
+    "main_family": "ゾンビ系",
+    "sub_family":"-",
+    "other_families": [],
+    "release_date": "2026年12月3日",
+    "voice_actor": "小山剛志",
+    "related_items": [],
+    "related_characters": []
+  },
+  {
     "id": "3D13Z0019",
     "name": "ドクロイド",
     "furigana": "どくろいど",
