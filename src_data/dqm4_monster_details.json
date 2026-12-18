@@ -1,8 +1,127 @@
 [
   {
     "id": "",
+    "dqm4_no": "016",
+    "dqm4_name": "スライムナイト",
+    "dqm4_ruby": "すらいむないと",
+    "dqm4_rank": "F",
+    "dqm4_family": "スライム系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-スライムナイト.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-スライムナイト.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/08/07/slime-knight/#DQM4",
+    "dqm4_mamechishiki": "卑怯な　おこないを嫌う　誇り高い　スライム族の騎士。仲間たちの平和を守るため　今日もパトロール。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "系統配合","特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["スライム系", "悪魔系"],
+        "note": "どちらかがFランクである必要があります。"
+      },
+      {
+        "type": "special",
+        "materials": ["003", "233"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "043",
+        "type": "special",
+        "partners": ["033"]
+      },
+      {
+        "result_id": "535",
+        "type": "special",
+        "partners": ["257"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "25",
+      "water": "25",
+      "wind": "25",
+      "earth": "-25",
+      "explosion": "25",
+      "ice": "25",
+      "thunder": "50",
+      "light": "25",
+      "dark": "-25",
+      "weaken": "25",
+      "dazzle": "50",
+      "seal": "0",
+      "mp_drain": "-25",
+
+      "confusion": "0",
+      "sleep": "25",
+      "paralyze": "75",
+      "skip_turn": "0",
+      "poison": "0",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "546",
-    "dqm4_name": "？？？？？？？？ ネタバレ注意",
+    "dqm4_name": "ネタバレ注意？？？？？？？？",
     "dqm4_ruby": "きょうざちょうぐるごーま",
     "dqm4_rank": "S",
     "dqm4_family": "？？？系",
