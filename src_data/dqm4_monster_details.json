@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "518",
+    "dqm4_name": "おやぶんゴースト",
+    "dqm4_ruby": "おやぶんごーすと",
+    "dqm4_rank": "B",
+    "dqm4_family": "ゾンビ系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-おやぶんゴースト.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-おやぶんゴースト.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2024/06/06/haunted-housekeeper/#DQM4",
+    "dqm4_mamechishiki": "周りになじめない魔物たちを　束ねる　アニキ肌の魔法使い。幽霊たちの踊りが大好きで　毎日舞踏会を開催していた時期も。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["398", "527"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "547",
+        "type": "four_body",
+        "partners": ["375","288","286"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "0",
+      "water": "-25",
+      "wind": "0",
+      "earth": "50",
+      "explosion": "0",
+      "ice": "50",
+      "thunder": "0",
+      "light": "-25",
+      "dark": "100",
+      "weaken": "25",
+      "dazzle": "0",
+      "seal": "25",
+      "mp_drain": "0",
+
+      "confusion": "0",
+      "sleep": "0",
+      "paralyze": "50",
+      "skip_turn": "-25",
+      "poison": "0",
+      "death": "75"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "182",
     "dqm4_name": "枯れころがし",
     "dqm4_ruby": "かれころがし",
