@@ -13146,9 +13146,9 @@
 
     "dqm4_children": [
       {
-        "result_id": "null",
+        "result_id": "121",
         "type": "special",
-        "partners": ["null"]
+        "partners": ["215"]
       }
     ],
 
@@ -18640,6 +18640,11 @@
         "result_id": "448",
         "type": "special",
         "partners": ["528"]
+      },
+      {
+        "result_id": "121",
+        "type": "special",
+        "partners": ["110"]
       }
     ],
 
