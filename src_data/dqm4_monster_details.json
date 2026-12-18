@@ -3101,6 +3101,11 @@
         "result_id": "300",
         "type": "special",
         "partners": ["287"]
+      },
+      {
+        "result_id": "448",
+        "type": "special",
+        "partners": ["215"]
       }
     ],
 
@@ -17139,6 +17144,11 @@
         "result_id": "221",
         "type": "four_body",
         "partners": ["210","212","218"]
+      },
+      {
+        "result_id": "448",
+        "type": "special",
+        "partners": ["528"]
       }
     ],
 
