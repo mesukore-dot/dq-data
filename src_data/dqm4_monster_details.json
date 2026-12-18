@@ -9872,6 +9872,11 @@
         "result_id": "064",
         "type": "special",
         "partners": ["363"]
+      },
+      {
+        "result_id": "219",
+        "type": "special",
+        "partners": ["192"]
       }
     ],
 
