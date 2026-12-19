@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "556",
+    "dqm4_name": "デスピサロ",
+    "dqm4_ruby": "ですぴさろ",
+    "dqm4_rank": "S",
+    "dqm4_family": "？？？系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-デスピサロ.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-デスピサロ.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/04/09/deathpisaro/#DQM4",
+    "dqm4_mamechishiki": "進化の秘法のチカラによって　変わり果てた　魔族の姿。記憶をなくした彼の心には　憎しむだけが燃えさかる。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "4体配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "four_body",
+        "materials": ["127","444","453","457"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "567",
+        "type": "special",
+        "partners": ["301","561","564"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "0",
+      "water": "0",
+      "wind": "25",
+      "earth": "0",
+      "explosion": "25",
+      "ice": "25",
+      "thunder": "25",
+      "light": "25",
+      "dark": "25",
+      "weaken": "0",
+      "dazzle": "0",
+      "seal": "-25",
+      "mp_drain": "0",
+
+      "confusion": "50",
+      "sleep": "75",
+      "paralyze": "100",
+      "skip_turn": "75",
+      "poison": "75",
+      "death": "100"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "301",
     "dqm4_name": "ブオーン",
     "dqm4_ruby": "ぶおーん",
@@ -57,9 +166,9 @@
 
     "dqm4_children": [
       {
-        "result_id": "null",
-        "type": "special",
-        "partners": ["null"]
+        "result_id": "567",
+        "type": "four_body",
+        "partners": ["556","561","564"]
       }
     ],
 
@@ -6804,6 +6913,11 @@
     ],
 
     "dqm4_children": [
+      {
+        "result_id": "137",
+        "type": "special",
+        "partners": ["127"]
+      },
       {
         "result_id": "548",
         "type": "special",
@@ -17649,9 +17763,14 @@
 
     "dqm4_children": [
       {
-        "result_id": "null",
+        "result_id": "137",
         "type": "special",
-        "partners": ["null"]
+        "partners": ["558"]
+      },
+      {
+        "result_id": "556",
+        "type": "four_body",
+        "partners": ["444","453","457"]
       }
     ],
 
