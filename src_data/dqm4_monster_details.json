@@ -1,6 +1,120 @@
 [
   {
     "id": "",
+    "dqm4_no": "139",
+    "dqm4_name": "じげんりゅう",
+    "dqm4_ruby": "じげんりゅう",
+    "dqm4_rank": "S",
+    "dqm4_family": "ドラゴン系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-じげんりゅう.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-じげんりゅう.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/11/30/jigenryu/#DQM4",
+    "dqm4_mamechishiki": "次元を自由に行き来し　どこにでも現れる　ナゾの竜。古代種族の使い魔だったとも　いわれている。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["140","559"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "301",
+        "type": "special",
+        "partners": ["290"]
+      },
+      {
+        "result_id": "564",
+        "type": "four_body",
+        "partners": ["297","457","550"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "50",
+      "water": "-25",
+      "wind": "-25",
+      "earth": "-25",
+      "explosion": "50",
+      "ice": "0",
+      "thunder": "50",
+      "light": "75",
+      "dark": "0",
+      "weaken": "-25",
+      "dazzle": "50",
+      "seal": "0",
+      "mp_drain": "25",
+
+      "confusion": "50",
+      "sleep": "50",
+      "paralyze": "100",
+      "skip_turn": "100",
+      "poison": "25",
+      "death": "75"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "361",
     "dqm4_name": "くもの大王",
     "dqm4_ruby": "くものだいおう",
