@@ -415,25 +415,6 @@
     "zukan_no": "No.00930"
   },
   {
-    "id": "7S14Q2M040001",
-    "name": "グルゴーマ",
-    "furigana": "ぐるごーま",
-    "page_url": "https://dqfan527.xsrv.jp/2026/12/18/gurugoma/",
-    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/グルゴーマ.webp",
-    "search_keywords": [
-      "浪川大輔",
-      "公式イラストあり"
-    ],
-    "first_appearance": "DQM4",
-    "appearances": [
-      "DQM4"
-    ],
-    "main_family": "？？？系",
-    "sub_family": "-",
-    "release_date": "2026年12月3日",
-    "zukan_no": "No.00931"
-  },
-  {
     "id": "7S14Q2M040001-1",
     "name": "ネタバレ注意（2027年2月3日に正式公開）",
     "furigana": "きょうざちょうぐるごーま",
@@ -450,7 +431,7 @@
     "main_family": "？？？系",
     "sub_family": "-",
     "release_date": "2026年12月3日",
-    "zukan_no": "No.00932"
+    "zukan_no": "No.00931"
   },
   {
     "id": "8SS14Q1N020001",
@@ -494,7 +475,7 @@
     "main_family": "？？？系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00980"
+    "zukan_no": "No.00979"
   },
   {
     "id": "8SS14Q1N020002",
@@ -516,7 +497,7 @@
     "main_family": "？？？系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00981"
+    "zukan_no": "No.00980"
   },
   {
     "id": "8SS14Q1N020002-1",
@@ -537,7 +518,7 @@
     "main_family": "？？？系",
     "sub_family": "-",
     "release_date": "2025年10月30日",
-    "zukan_no": "No.00982"
+    "zukan_no": "No.00981"
   },
   {
     "id": "8SS14Q1N030001",
@@ -586,7 +567,7 @@
     "main_family": "？？？系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00983"
+    "zukan_no": "No.00982"
   },
   {
     "id": "8SS14Q1N030002",
@@ -621,7 +602,7 @@
     "main_family": "？？？系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00984"
+    "zukan_no": "No.00983"
   },
   {
     "id": "8SS14Q1N040001",
@@ -650,7 +631,7 @@
     "main_family": "？？？系",
     "sub_family": "-",
     "release_date": "2001年11月22日",
-    "zukan_no": "No.00985"
+    "zukan_no": "No.00984"
   },
   {
     "id": "8SS14Q1N040002",
@@ -679,7 +660,7 @@
     "main_family": "？？？系",
     "sub_family": "-",
     "release_date": "2001年11月22日",
-    "zukan_no": "No.00986"
+    "zukan_no": "No.00985"
   },
   {
     "id": "8SS14Q1N060001",
@@ -721,7 +702,7 @@
     "main_family": "？？？系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00987"
+    "zukan_no": "No.00986"
   },
   {
     "id": "8SS14Q1N080001",
@@ -750,7 +731,7 @@
     "main_family": "？？？系",
     "sub_family": "-",
     "release_date": "2004年11月27日",
-    "zukan_no": "No.00988"
+    "zukan_no": "No.00987"
   },
   {
     "id": "8SS14Q1N080002",
@@ -790,7 +771,7 @@
     "main_family": "？？？系",
     "sub_family": "-",
     "release_date": "2004年11月27日",
-    "zukan_no": "No.00989"
+    "zukan_no": "No.00988"
   },
   {
     "id": "8SS14Q1N080003",
@@ -816,7 +797,7 @@
     "main_family": "？？？系",
     "sub_family": "-",
     "release_date": "2004年11月27日",
-    "zukan_no": "No.00990"
+    "zukan_no": "No.00989"
   },
   {
     "id": "8SS14Q1N080004",
@@ -841,7 +822,7 @@
     "main_family": "？？？系",
     "sub_family": "-",
     "release_date": "2015年8月27日",
-    "zukan_no": "No.00991"
+    "zukan_no": "No.00990"
   },
   {
     "id": "8SS14Q1N090001",
@@ -871,7 +852,7 @@
     "main_family": "？？？系",
     "sub_family": "-",
     "release_date": "2009年7月11日",
-    "zukan_no": "No.00992"
+    "zukan_no": "No.00991"
   },
   {
     "id": "8SS14Q1N090002",
@@ -896,7 +877,7 @@
     "main_family": "？？？系",
     "sub_family": "-",
     "release_date": "2009年11月13日",
-    "zukan_no": "No.00993"
+    "zukan_no": "No.00992"
   },
   {
     "id": "8SS14Q1N100201",
@@ -925,6 +906,25 @@
     "main_family": "？？？系",
     "sub_family": "-",
     "release_date": "2013年12月5日",
+    "zukan_no": "No.00993"
+  },
+  {
+    "id": "8SS14Q2M040001",
+    "name": "グルゴーマ",
+    "furigana": "ぐるごーま",
+    "page_url": "https://dqfan527.xsrv.jp/2026/12/18/gurugoma/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/グルゴーマ.webp",
+    "search_keywords": [
+      "浪川大輔",
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQM4",
+    "appearances": [
+      "DQM4"
+    ],
+    "main_family": "？？？系",
+    "sub_family": "-",
+    "release_date": "2026年12月3日",
     "zukan_no": "No.00994"
   },
   {
