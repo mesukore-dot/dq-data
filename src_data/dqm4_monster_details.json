@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "446",
+    "dqm4_name": "グラコス",
+    "dqm4_ruby": "ぐらこす",
+    "dqm4_rank": "A",
+    "dqm4_family": "悪魔系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-グラコス.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-グラコス.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2024/08/13/gracos/#DQM4",
+    "dqm4_mamechishiki": "海の魔物を支配する　魔神。ヤリの名人としても知られ　その名を冠したヤリは　業物として　珍重されている。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["397","452"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "542",
+        "type": "special",
+        "partners": ["536"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "25",
+      "water": "75",
+      "wind": "0",
+      "earth": "0",
+      "explosion": "0",
+      "ice": "50",
+      "thunder": "-25",
+      "light": "0",
+      "dark": "25",
+      "weaken": "0",
+      "dazzle": "50",
+      "seal": "0",
+      "mp_drain": "25",
+
+      "confusion": "50",
+      "sleep": "0",
+      "paralyze": "-25",
+      "skip_turn": "25",
+      "poison": "0",
+      "death": "25"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "547",
     "dqm4_name": "ゲマ",
     "dqm4_ruby": "げま",
