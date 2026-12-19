@@ -5606,6 +5606,11 @@
 
     "dqm4_children": [
       {
+        "result_id": "536",
+        "type": "special",
+        "partners": ["274"]
+      },
+      {
         "result_id": "375",
         "type": "four_body",
         "partners": ["355","353","439"]
@@ -13072,6 +13077,11 @@
     ],
 
     "dqm4_children": [
+      {
+        "result_id": "296",
+        "type": "special",
+        "partners": ["536"]
+      },
       {
         "result_id": "445",
         "type": "special",
@@ -25697,7 +25707,7 @@
           {
             "region": "タイボク地方",
             "area": "からくり庭園",
-            "time": "昼夜",
+            "time": "昼夜（強敵）",
             "weather": ""
           }
         ],
@@ -25735,6 +25745,11 @@
         "result_id": "289",
         "type": "special",
         "partners": ["276"]
+      },
+      {
+        "result_id": "535",
+        "type": "special",
+        "partners": ["536"]
       }
     ],
 
