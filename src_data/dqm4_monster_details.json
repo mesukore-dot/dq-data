@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "301",
+    "dqm4_name": "ブオーン",
+    "dqm4_ruby": "ぶおーん",
+    "dqm4_rank": "S",
+    "dqm4_family": "魔獣系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ブオーン.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ブオーン.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2024/06/12/bjorn-the-behemoose/#DQM4",
+    "dqm4_mamechishiki": "3つの目と　するどいツノと　山のような巨体を持つ　魔獣。鼻息ひとつで　嵐を起こし　ひとつの町を壊滅させたことも。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["290","139"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "null",
+        "type": "special",
+        "partners": ["null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "25",
+      "water": "-25",
+      "wind": "25",
+      "earth": "25",
+      "explosion": "25",
+      "ice": "50",
+      "thunder": "25",
+      "light": "0",
+      "dark": "0",
+      "weaken": "0",
+      "dazzle": "50",
+      "seal": "0",
+      "mp_drain": "0",
+
+      "confusion": "100",
+      "sleep": "25",
+      "paralyze": "50",
+      "skip_turn": "100",
+      "poison": "50",
+      "death": "75"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "292",
     "dqm4_name": "プオーン",
     "dqm4_ruby": "ぷおーん",
