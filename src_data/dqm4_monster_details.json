@@ -6245,9 +6245,9 @@
 
     "dqm4_children": [
       {
-        "result_id": "null",
+        "result_id": "571",
         "type": "four_body",
-        "partners": ["null","null","null"]
+        "partners": ["129","534","569"]
       }
     ],
 
@@ -7786,9 +7786,9 @@
 
     "dqm4_children": [
       {
-        "result_id": "null",
+        "result_id": "571",
         "type": "four_body",
-        "partners": ["null","null","null"]
+        "partners": ["534","548","569"]
       }
     ],
 
@@ -17914,7 +17914,7 @@
     "id": "",
     "dqm4_no": "534",
     "dqm4_name": "バラモスゾンビ",
-    "dqm4_ruby": "ばらもずそんび",
+    "dqm4_ruby": "ばらもすぞんび",
     "dqm4_rank": "S",
     "dqm4_family": "ゾンビ系",
     "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-バラモスゾンビ.webp",
@@ -17968,9 +17968,9 @@
 
     "dqm4_children": [
       {
-        "result_id": "null",
-        "type": "special",
-        "partners": ["null"]
+        "result_id": "571",
+        "type": "four_body",
+        "partners": ["129","548","569"]
       }
     ],
 
