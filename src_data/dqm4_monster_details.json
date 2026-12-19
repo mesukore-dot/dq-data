@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "563",
+    "dqm4_name": "冥獣王ネルゲル",
+    "dqm4_ruby": "めいじゅうおうねるげる",
+    "dqm4_rank": "S",
+    "dqm4_family": "？？？系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-冥獣王ネルゲル.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-冥獣王ネルゲル.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/11/30/nelgel2/#DQM4",
+    "dqm4_mamechishiki": "大いなる闇のチカラを得て　冥王ネルゲルが変身した姿。すべての死を創り出し　すべてを死に帰せし者。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["550","554"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "569",
+        "type": "four_body",
+        "partners": ["379","458","553"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "0",
+      "water": "-25",
+      "wind": "25",
+      "earth": "0",
+      "explosion": "50",
+      "ice": "50",
+      "thunder": "0",
+      "light": "0",
+      "dark": "50",
+      "weaken": "0",
+      "dazzle": "25",
+      "seal": "0",
+      "mp_drain": "0",
+
+      "confusion": "75",
+      "sleep": "50",
+      "paralyze": "75",
+      "skip_turn": "50",
+      "poison": "50",
+      "death": "125"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "458",
     "dqm4_name": "邪神の子",
     "dqm4_ruby": "じゃしんのこ",
