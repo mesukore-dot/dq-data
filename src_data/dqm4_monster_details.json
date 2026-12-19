@@ -1,6 +1,120 @@
 [
   {
     "id": "",
+    "dqm4_no": "559",
+    "dqm4_name": "ぴぴぼう",
+    "dqm4_ruby": "ぴぴぼう",
+    "dqm4_rank": "A",
+    "dqm4_family": "？？？系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ぴぴぼう.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ぴぴぼう.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2026/12/19/pipibou/#DQM4",
+    "dqm4_mamechishiki": "才能あるモンスターマスターを探し　旅をする　ゆるふわギャルな精霊。そのモフモフの身体は　キャラメルポップコーンの香り。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["302","538"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "139",
+        "type": "special",
+        "partners": ["140"]
+      },
+      {
+        "result_id": "null",
+        "type": "four_body",
+        "partners": ["null","null","null"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "-25",
+      "water": "25",
+      "wind": "-25",
+      "earth": "50",
+      "explosion": "-25",
+      "ice": "0",
+      "thunder": "50",
+      "light": "125",
+      "dark": "-25",
+      "weaken": "25",
+      "dazzle": "0",
+      "seal": "-25",
+      "mp_drain": "0",
+
+      "confusion": "25",
+      "sleep": "0",
+      "paralyze": "25",
+      "skip_turn": "25",
+      "poison": "25",
+      "death": "50"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "536",
     "dqm4_name": "カンダタ",
     "dqm4_ruby": "かんだた",
