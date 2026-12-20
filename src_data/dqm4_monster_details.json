@@ -5345,7 +5345,7 @@
     "dqm4_parents": [
       {
         "type": "family",
-        "materials": ["悪魔系", "魔獣系"],
+        "materials": ["悪魔系", "物質系"],
         "note": "どちらかがCランクである必要があります。"
       }
     ],
