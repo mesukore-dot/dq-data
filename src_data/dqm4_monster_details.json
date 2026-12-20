@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "562",
+    "dqm4_name": "ムドー",
+    "dqm4_ruby": "むどー",
+    "dqm4_rank": "S",
+    "dqm4_family": "？？？系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ムドー.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ムドー.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/11/30/murdaw/#DQM4",
+    "dqm4_mamechishiki": "夢の世界から　世界を支配しようとした魔王。死に等しき石化の術など　おそるべき邪術をあやつる。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["541","531"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "555",
+        "type": "special",
+        "partners": ["377"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "25",
+      "water": "0",
+      "wind": "25",
+      "earth": "0",
+      "explosion": "25",
+      "ice": "50",
+      "thunder": "0",
+      "light": "-25",
+      "dark": "50",
+      "weaken": "25",
+      "dazzle": "0",
+      "seal": "-25",
+      "mp_drain": "-25",
+
+      "confusion": "50",
+      "sleep": "25",
+      "paralyze": "25",
+      "skip_turn": "25",
+      "poison": "0",
+      "death": "50"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "555",
     "dqm4_name": "デスタムーア",
     "dqm4_ruby": "ですたむーあ",
@@ -18931,6 +19040,11 @@
         "result_id": "370",
         "type": "special",
         "partners": ["360"]
+      },
+      {
+        "result_id": "562",
+        "type": "special",
+        "partners": ["541"]
       }
     ],
 
@@ -19159,6 +19273,11 @@
         "result_id": "379",
         "type": "special",
         "partners": ["371"]
+      },
+      {
+        "result_id": "555",
+        "type": "special",
+        "partners": ["562"]
       }
     ],
 
@@ -19605,6 +19724,11 @@
         "result_id": "534",
         "type": "special",
         "partners": ["521"]
+      },
+      {
+        "result_id": "562",
+        "type": "special",
+        "partners": ["531"]
       }
     ],
 
