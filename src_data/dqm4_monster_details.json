@@ -392,6 +392,11 @@
         "result_id": "542",
         "type": "special",
         "partners": ["536"]
+      },
+      {
+        "result_id": "545",
+        "type": "four_body",
+        "partners": ["372","424","454"]
       }
     ],
 
@@ -1401,7 +1406,7 @@
     "dqm4_children": [
       {
         "result_id": "567",
-        "type": "special",
+        "type": "four_body",
         "partners": ["301","561","564"]
       }
     ],
@@ -5477,8 +5482,13 @@
     "dqm4_children": [
       {
         "result_id": "540",
-        "type": "special",
+        "type": "four_body",
         "partners": ["537","538","542"]
+      },
+      {
+        "result_id": "545",
+        "type": "four_body",
+        "partners": ["372","424","454"]
       }
     ],
 
@@ -19811,9 +19821,9 @@
 
     "dqm4_children": [
       {
-        "result_id": "null",
-        "type": "special",
-        "partners": ["null"]
+        "result_id": "545",
+        "type": "four_body",
+        "partners": ["372","446","454"]
       }
     ],
 
