@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "137",
+    "dqm4_name": "イブール",
+    "dqm4_ruby": "いぶーる",
+    "dqm4_rank": "S",
+    "dqm4_family": "？？？系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-イブール.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-イブール.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/08/30/ibu-ru/#DQM4",
+    "dqm4_mamechishiki": "とある教団の教祖。布教活動にチカラを入れており　信者の数自体は多いのだが　経典は　あまり読まれていない。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["127","558"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "561",
+        "type": "special",
+        "partners": ["547"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "0",
+      "water": "-25",
+      "wind": "0",
+      "earth": "-25",
+      "explosion": "50",
+      "ice": "50",
+      "thunder": "0",
+      "light": "50",
+      "dark": "50",
+      "weaken": "0",
+      "dazzle": "50",
+      "seal": "25",
+      "mp_drain": "0",
+
+      "confusion": "0",
+      "sleep": "0",
+      "paralyze": "0",
+      "skip_turn": "75",
+      "poison": "-25",
+      "death": "25"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "561",
     "dqm4_name": "ミルドラース",
     "dqm4_ruby": "みるどらーす",
