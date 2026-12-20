@@ -1,4 +1,116 @@
-[
+[  {
+  "id": "",
+  "dqm4_no": "519",
+  "dqm4_name": "じごくの番人",
+  "dqm4_ruby": "じごくのばんにん",
+  "dqm4_rank": "B",
+  "dqm4_family": "ゾンビ系",
+  "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-じごくの番人.webp",
+  "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-じごくの番人.webp",
+  "dqm4_page_url": "https://dqfan527.xsrv.jp/2025/02/10/jigoku-keeper/#DQM4",
+  "dqm4_mamechishiki": "弱った人間を　助けるフリをして　地獄へ導く。夜　道に迷っても　灯りに近づいてはいけないと　言い伝える地域もあるとか。",
+
+  "dqm4_max_stats": {
+    "hp": null,
+    "mp": null,
+    "atk": null,
+    "def": null,
+    "spd": null,
+    "int": null
+  },
+
+  "dqm4_obtain_methods": [
+    "特殊配合"
+      ],
+
+      "dqm4_habitats": [
+      ],
+      
+
+  "dqm4_drops": {
+    "normal": "",
+    "rare": ""
+  },
+
+  "dqm4_default_skill": "",
+  "dqm4_wild_skills": ["", ""],
+    
+  "dqm4_traits_s": [
+    { "level": 1, "trait_id": "" },
+    { "level": 20, "trait_id": "" },
+    { "level": 40, "trait_id": "" }
+  ],
+
+  "dqm4_traits_l": [
+    { "level": 1, "trait_id": "" },
+    { "level": 1, "trait_id": "" },
+    { "level": 60, "trait_id": "" }
+  ],
+
+  "dqm4_parents": [
+    {
+      "type": "special",
+      "materials": ["497","193"]
+    },
+    {
+      "type": "special",
+      "materials": ["497","348"]
+    }
+  ],
+
+  "dqm4_children": [
+    {
+      "result_id": "null",
+      "type": "special",
+      "partners": ["null"]
+    }
+  ],
+
+  "dqm4_resistances_s": {
+    "fire": "25",
+    "water": "75",
+    "wind": "0",
+    "earth": "0",
+    "explosion": "0",
+    "ice": "50",
+    "thunder": "-25",
+    "light": "0",
+    "dark": "25",
+    "weaken": "0",
+    "dazzle": "50",
+    "seal": "0",
+    "mp_drain": "25",
+
+    "confusion": "50",
+    "sleep": "0",
+    "paralyze": "-25",
+    "skip_turn": "25",
+    "poison": "0",
+    "death": "25"
+  },
+  "dqm4_resistances_l": {
+    "fire": "?",
+    "water": "?",
+    "wind": "?",
+    "earth": "?",
+    "explosion": "?",
+    "ice": "?",
+    "thunder": "?",
+    "light": "?",
+    "dark": "?",
+    "weaken": "?",
+    "dazzle": "?",
+    "seal": "?",
+    "mp_drain": "?",
+
+    "confusion": "?",
+    "sleep": "?",
+    "paralyze": "?",
+    "skip_turn": "?",
+    "poison": "?",
+    "death": "?"
+  }
+},
   {
     "id": "",
     "dqm4_no": "446",
@@ -64,26 +176,26 @@
     ],
 
     "dqm4_resistances_s": {
-      "fire": "25",
-      "water": "75",
-      "wind": "0",
-      "earth": "0",
-      "explosion": "0",
-      "ice": "50",
-      "thunder": "-25",
+      "fire": "0",
+      "water": "25",
+      "wind": "25",
+      "earth": "25",
+      "explosion": "25",
+      "ice": "25",
+      "thunder": "0",
       "light": "0",
       "dark": "25",
       "weaken": "0",
-      "dazzle": "50",
-      "seal": "0",
+      "dazzle": "25",
+      "seal": "25",
       "mp_drain": "25",
 
       "confusion": "50",
       "sleep": "0",
-      "paralyze": "-25",
+      "paralyze": "0",
       "skip_turn": "25",
       "poison": "0",
-      "death": "25"
+      "death": "0"
     },
     "dqm4_resistances_l": {
       "fire": "?",
