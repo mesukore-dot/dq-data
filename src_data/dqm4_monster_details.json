@@ -15695,6 +15695,11 @@
         "result_id": "130",
         "type": "special",
         "partners": ["134"]
+      },
+      {
+        "result_id": "531",
+        "type": "special",
+        "partners": ["525"]
       }
     ],
 
@@ -21249,14 +21254,14 @@
         "partners": ["123"]
       },
       {
-        "result_id": "532",
+        "result_id": "531",
         "type": "special",
-        "partners": ["473"]
+        "partners": ["368"]
       },
       {
         "result_id": "532",
         "type": "special",
-        "partners": ["368"]
+        "partners": ["473"]
       }
     ],
 
