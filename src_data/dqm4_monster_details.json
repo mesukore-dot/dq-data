@@ -603,6 +603,11 @@
   
     "dqm4_children": [
       {
+        "result_id": "120",
+        "type": "special",
+        "partners": ["091"]
+      },
+      {
         "result_id": "295",
         "type": "special",
         "partners": ["060"]
