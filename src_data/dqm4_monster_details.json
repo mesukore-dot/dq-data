@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "453",
+    "dqm4_name": "ヘルバトラー",
+    "dqm4_ruby": "へるばとらー",
+    "dqm4_rank": "A",
+    "dqm4_family": "悪魔系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ヘルバトラー.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ヘルバトラー.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/07/24/hell-butler/#DQM4",
+    "dqm4_mamechishiki": "無敵の強さを誇る　常闇の闘士。ドラゴンを素手で瞬殺するほどの　剛腕で　戦場を地獄へと変える。魔界の玉座を狙う野心家でもある。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["420","297"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "556",
+        "type": "four_body",
+        "partners": ["127","444","457"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "0",
+      "water": "0",
+      "wind": "25",
+      "earth": "0",
+      "explosion": "25",
+      "ice": "25",
+      "thunder": "25",
+      "light": "25",
+      "dark": "25",
+      "weaken": "0",
+      "dazzle": "0",
+      "seal": "-25",
+      "mp_drain": "0",
+
+      "confusion": "50",
+      "sleep": "75",
+      "paralyze": "100",
+      "skip_turn": "75",
+      "poison": "75",
+      "death": "100"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "540",
     "dqm4_name": "ドメディ",
     "dqm4_ruby": "どめでぃ",
