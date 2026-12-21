@@ -24377,6 +24377,10 @@
       {
         "type": "special",
         "materials": ["185", "358"]
+      },
+      {
+        "type": "special",
+        "materials": ["185", "114"]
       }
     ],
 
