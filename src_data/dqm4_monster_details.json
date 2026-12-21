@@ -1835,9 +1835,9 @@
 
     "dqm4_children": [
       {
-        "result_id": "null",
+        "result_id": "568",
         "type": "special",
-        "partners": ["null"]
+        "partners": ["540"]
       }
     ],
 
@@ -9964,6 +9964,11 @@
         "result_id": "138",
         "type": "special",
         "partners": ["065"]
+      },
+      {
+        "result_id": "143",
+        "type": "four_body",
+        "partners": ["141","544","568"]
       }
     ],
 
@@ -10843,9 +10848,9 @@
 
     "dqm4_children": [
       {
-        "result_id": "null",
+        "result_id": "143",
         "type": "special",
-        "partners": ["null"]
+        "partners": ["133","141","568"]
       }
     ],
 
@@ -21860,6 +21865,11 @@
         "result_id": "548",
         "type": "special",
         "partners": ["558"]
+      },
+      {
+        "result_id": "143",
+        "type": "four_body",
+        "partners": ["133","544","568"]
       }
     ],
 
