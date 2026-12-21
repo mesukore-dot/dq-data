@@ -1,6 +1,224 @@
 [
   {
     "id": "",
+    "dqm4_no": "075",
+    "dqm4_name": "ピクシードラゴン",
+    "dqm4_ruby": "ぴくしーどらごん",
+    "dqm4_rank": "G",
+    "dqm4_family": "ドラゴン系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ピクシードラゴン.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ピクシードラゴン.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2025/01/23/pixie-dragon/#DQM4",
+    "dqm4_mamechishiki": "妖精のような姿をした　かわいらしい　小さなドラゴン。氷のかたまりが大好物だが　すぐに　おなかを壊してしまう。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["010","073"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "128",
+        "type": "special",
+        "partners": ["218"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "25",
+      "water": "0",
+      "wind": "25",
+      "earth": "0",
+      "explosion": "50",
+      "ice": "25",
+      "thunder": "25",
+      "light": "0",
+      "dark": "0",
+      "weaken": "0",
+      "dazzle": "50",
+      "seal": "0",
+      "mp_drain": "0",
+
+      "confusion": "25",
+      "sleep": "0",
+      "paralyze": "0",
+      "skip_turn": "50",
+      "poison": "0",
+      "death": "25"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
+    "dqm4_no": "190",
+    "dqm4_name": "むつでエビ",
+    "dqm4_ruby": "むつでえび",
+    "dqm4_rank": "D",
+    "dqm4_family": "自然系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-むつでエビ.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-むつでエビ.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2025/01/13/shrimp-in-mutsu/#DQM4",
+    "dqm4_mamechishiki": "凶暴な大エビの怪物。攻撃のためだけに進化した　2本のカマが　大岩をも両断する　おそろしい切れ味を持つ。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["186","397"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "208",
+        "type": "special",
+        "partners": ["112"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "0",
+      "water": "0",
+      "wind": "25",
+      "earth": "50",
+      "explosion": "25",
+      "ice": "25",
+      "thunder": "0",
+      "light": "0",
+      "dark": "25",
+      "weaken": "25",
+      "dazzle": "25",
+      "seal": "0",
+      "mp_drain": "25",
+
+      "confusion": "0",
+      "sleep": "0",
+      "paralyze": "0",
+      "skip_turn": "25",
+      "poison": "25",
+      "death": "25"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "347",
     "dqm4_name": "ようがんまじん",
     "dqm4_ruby": "ようがんまじん",
