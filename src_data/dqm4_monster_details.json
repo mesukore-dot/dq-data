@@ -1,6 +1,133 @@
 [
   {
     "id": "",
+    "dqm4_no": "212",
+    "dqm4_name": "ホークブリザード",
+    "dqm4_ruby": "ほーくぶりざーど",
+    "dqm4_rank": "B",
+    "dqm4_family": "自然系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ホークブリザード.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ホークブリザード.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/11/30/fork-blizzard/#DQM4",
+    "dqm4_mamechishiki": "全身に冷気をまとった怪鳥。吹雪と共に姿を現す。はばたき　ひとつで　冬を呼び　周囲は極寒の地と化す。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "野生","特殊配合"
+        ],
+
+        "dqm4_habitats": [
+          {
+            "region": "魔界",
+            "area": "愁嘆の魔巣・12階",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "魔界",
+            "area": "愁嘆の魔巣・14階",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "魔界",
+            "area": "愁嘆の魔巣・15階",
+            "time": "昼夜",
+            "weather": ""
+          }
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "null",
+      "rare": "null"
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["201", "353"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "221",
+        "type": "four_body",
+        "partners": ["210","215","218"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "-25",
+      "water": "25",
+      "wind": "25",
+      "earth": "25",
+      "explosion": "0",
+      "ice": "100",
+      "thunder": "0",
+      "light": "0",
+      "dark": "0",
+      "weaken": "0",
+      "dazzle": "0",
+      "seal": "0",
+      "mp_drain": "25",
+
+      "confusion": "25",
+      "sleep": "50",
+      "paralyze": "25",
+      "skip_turn": "0",
+      "poison": "25",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "473",
     "dqm4_name": "シャドー",
     "dqm4_ruby": "しゃどー",
