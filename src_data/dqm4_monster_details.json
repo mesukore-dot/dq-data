@@ -1,6 +1,132 @@
 [
   {
     "id": "",
+    "dqm4_no": "294",
+    "dqm4_name": "れんごく天馬",
+    "dqm4_ruby": "れんごくてんま",
+    "dqm4_rank": "B",
+    "dqm4_family": "魔獣系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-れんごく天馬.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-れんごく天馬.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/11/30/rengokutenma/#DQM4",
+    "dqm4_mamechishiki": "天国と地獄の狭間の世界から　やってきた　燃えさかる神馬。罪深き死者を浄化するため　責め苦を与えるのが得意。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "野生","系統配合","特殊配合"
+        ],
+
+        "dqm4_habitats": [
+          {
+            "region": "魔界",
+            "area": "愁嘆の魔巣・14階",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "魔界",
+            "area": "愁嘆の魔巣・15階",
+            "time": "昼夜",
+            "weather": ""
+          }
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "null",
+      "rare": "null"
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["魔獣系", "ドラゴン系"],
+        "note": "どちらかがBランクである必要があります。"
+      },
+      {
+        "type": "special",
+        "materials": ["270","202"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "298",
+        "type": "special",
+        "partners": ["125"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "50",
+      "water": "0",
+      "wind": "50",
+      "earth": "0",
+      "explosion": "0",
+      "ice": "-25",
+      "thunder": "0",
+      "light": "50",
+      "dark": "25",
+      "weaken": "0",
+      "dazzle": "0",
+      "seal": "50",
+      "mp_drain": "0",
+
+      "confusion": "-25",
+      "sleep": "50",
+      "paralyze": "0",
+      "skip_turn": "50",
+      "poison": "25",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "075",
     "dqm4_name": "ピクシードラゴン",
     "dqm4_ruby": "ぴくしーどらごん",
