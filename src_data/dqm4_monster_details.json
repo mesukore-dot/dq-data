@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "347",
+    "dqm4_name": "ようがんまじん",
+    "dqm4_ruby": "ようがんまじん",
+    "dqm4_rank": "D",
+    "dqm4_family": "物質系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ようがんまじん.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ようがんまじん.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/06/10/youganmajin/#DQM4",
+    "dqm4_mamechishiki": "マグマの身体を持つ魔神。溶岩と融合した　巨大なマドハンドという説もある。大きな手で岩石をぶん投げる。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["346","337"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "363",
+        "type": "four_body",
+        "partners": ["343","340","364"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "125",
+      "water": "-25",
+      "wind": "-25",
+      "earth": "0",
+      "explosion": "0",
+      "ice": "25",
+      "thunder": "50",
+      "light": "0",
+      "dark": "0",
+      "weaken": "0",
+      "dazzle": "0",
+      "seal": "0",
+      "mp_drain": "50",
+
+      "confusion": "50",
+      "sleep": "-25",
+      "paralyze": "0",
+      "skip_turn": "25",
+      "poison": "50",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "190",
     "dqm4_name": "むつでエビ",
     "dqm4_ruby": "むつでえび",
