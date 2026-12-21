@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "572",
+    "dqm4_name": "ダークドレアム",
+    "dqm4_ruby": "だーくどれあむ",
+    "dqm4_rank": "X",
+    "dqm4_family": "？？？系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-ダークドレアム.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-ダークドレアム.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/11/30/nokturnus/#DQM4",
+    "dqm4_mamechishiki": "破壊と殺りくの神を名乗る　伝説の魔神。チカラを認めた者の願いを　叶えてくれる。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "4体配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "four_body",
+        "materials": ["130","143","556","555"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "570",
+        "type": "four_body",
+        "partners": ["549","567","571"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "50",
+      "water": "-25",
+      "wind": "0",
+      "earth": "0",
+      "explosion": "25",
+      "ice": "0",
+      "thunder": "50",
+      "light": "0",
+      "dark": "50",
+      "weaken": "0",
+      "dazzle": "0",
+      "seal": "-25",
+      "mp_drain": "25",
+
+      "confusion": "100",
+      "sleep": "50",
+      "paralyze": "50",
+      "skip_turn": "100",
+      "poison": "25",
+      "death": "125"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "277",
     "dqm4_name": "くろももじゃ",
     "dqm4_ruby": "くろももじゃ",
