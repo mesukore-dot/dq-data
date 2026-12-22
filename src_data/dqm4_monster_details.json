@@ -15255,9 +15255,9 @@
 
     "dqm4_children": [
       {
-        "result_id": "null",
+        "result_id": "457",
         "type": "special",
-        "partners": ["null"]
+        "partners": ["541"]
       }
     ],
 
@@ -23056,6 +23056,11 @@
 
     "dqm4_children": [
       {
+        "result_id": "457",
+        "type": "special",
+        "partners": ["434"]
+      },
+      {
         "result_id": "534",
         "type": "special",
         "partners": ["521"]
@@ -23388,6 +23393,11 @@
     ],
 
     "dqm4_children": [
+      {
+        "result_id": "434",
+        "type": "special",
+        "partners": ["433"]
+      },
       {
         "result_id": "545",
         "type": "four_body",
