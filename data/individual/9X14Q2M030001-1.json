@@ -1,0 +1,49 @@
+{
+  "id": "9X14Q2M030001-1",
+  "name": "ランディオル大帝",
+  "furigana": "らんでぃおるたいてい",
+  "english_name": "-",
+  "page_url": "https://dqfan527.xsrv.jp/2026/12/22/randeorutaitei-2/",
+  "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/ランディオル大帝（最終形態）.webp",
+  "monster_family": "ランディオル大帝族",
+  "search_keywords": [
+    "山路和弘",
+    "公式イラストあり"
+  ],
+  "first_appearance": "DQM3",
+  "appearances": [
+    "DQM3",
+    "DQM4"
+  ],
+  "main_family": "？？？系",
+  "sub_family": "-",
+  "other_families": [],
+  "release_date": "2023年12月1日",
+  "voice_actor": "山路和弘",
+  "related_items": [],
+  "related_characters": [],
+  "zukan_no": "No.01046",
+  "prev_id": "9X14Q2M030001",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2025/07/06/randexiorutaitei1/",
+  "next_id": "9X14Q2M040001",
+  "next_page_url": "https://dqfan527.xsrv.jp/2026/12/14/seicho-elro/",
+  "mamechishiki_pages": [
+    {
+      "first_appearance": "（令和5年）2023年12月1日「ドラゴンクエストモンスターズ3 魔族の王子とエルフの旅（DQM3）」から登場。",
+      "works_count": "2作品 (リメイク・アニメ・漫画等は含めない数字)",
+      "links": {
+        "variants_url": "#色違い"
+      }
+    }
+  ],
+  "color_variants": [
+    {
+      "id": "9X14Q2M030001",
+      "name": "ランディオル大帝",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/ランディオル大帝.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2025/07/06/randexiorutaitei1/"
+    }
+  ],
+  "related_items_details": [],
+  "related_characters_details": []
+}
