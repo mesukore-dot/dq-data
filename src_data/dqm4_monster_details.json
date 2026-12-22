@@ -6520,6 +6520,11 @@
         "result_id": "436",
         "type": "special",
         "partners": ["283"]
+      },
+      {
+        "result_id": "541",
+        "type": "special",
+        "partners": ["456"]
       }
     ],
 
