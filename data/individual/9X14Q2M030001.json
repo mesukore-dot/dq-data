@@ -13,7 +13,6 @@
   "first_appearance": "DQM3",
   "appearances": [
     "DQM3",
-    "DQM4",
     "TACT"
   ],
   "main_family": "？？？系",
@@ -26,9 +25,16 @@
   "zukan_no": "No.01045",
   "prev_id": "9X14Q1N110003",
   "prev_page_url": "https://dqfan527.xsrv.jp/2023/11/30/mordragon-tail/",
-  "next_id": "9X14Q2M040001",
-  "next_page_url": "https://dqfan527.xsrv.jp/2026/12/14/seicho-elro/",
-  "color_variants": [],
+  "next_id": "9X14Q2M030001-1",
+  "next_page_url": "https://dqfan527.xsrv.jp/2026/12/22/randeorutaitei-2/",
+  "color_variants": [
+    {
+      "id": "9X14Q2M030001-1",
+      "name": "ランディオル大帝",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/ランディオル大帝（最終形態）.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2026/12/22/randeorutaitei-2/"
+    }
+  ],
   "related_items_details": [],
   "related_characters_details": []
 }
