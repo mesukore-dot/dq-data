@@ -1,6 +1,133 @@
 [
   {
     "id": "",
+    "dqm4_no": "482",
+    "dqm4_name": "しりょうのきし",
+    "dqm4_ruby": "しりょうのきし",
+    "dqm4_rank": "E",
+    "dqm4_family": "ゾンビ系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-しりょうのきし.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-しりょうのきし.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/05/17/shiryounokishi/#DQM4",
+    "dqm4_mamechishiki": "無念の死をとげた騎士が　死霊となって　よみがえった。亡国の主を想い　永遠に剣を振り続ける。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "野生","特殊配合"
+        ],
+
+        "dqm4_habitats": [
+          {
+            "region": "ジュヒョウ地方",
+            "area": "わざわいの塔・1階",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "ジュヒョウ地方",
+            "area": "わざわいの塔・2階",
+            "time": "昼夜",
+            "weather": ""
+          },
+          {
+            "region": "ジュヒョウ地方",
+            "area": "わざわいの塔・3階",
+            "time": "昼夜",
+            "weather": ""
+          }
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "null",
+      "rare": "null"
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["462", "322"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "499",
+        "type": "special",
+        "partners": ["403"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "-25",
+      "water": "0",
+      "wind": "25",
+      "earth": "50",
+      "explosion": "0",
+      "ice": "50",
+      "thunder": "0",
+      "light": "0",
+      "dark": "50",
+      "weaken": "25",
+      "dazzle": "-25",
+      "seal": "0",
+      "mp_drain": "50",
+
+      "confusion": "0",
+      "sleep": "0",
+      "paralyze": "25",
+      "skip_turn": "0",
+      "poison": "50",
+      "death": "25"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "427",
     "dqm4_name": "ネーレウス",
     "dqm4_ruby": "ねーれうす",
