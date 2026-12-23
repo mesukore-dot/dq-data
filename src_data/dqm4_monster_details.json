@@ -1,6 +1,115 @@
 [
   {
     "id": "",
+    "dqm4_no": "549",
+    "dqm4_name": "邪黒鳥テペル",
+    "dqm4_ruby": "じゃこくちょうてぺる",
+    "dqm4_rank": "S",
+    "dqm4_family": "？？？系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-邪黒鳥テペル.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-邪黒鳥テペル.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2026/12/23/jakokucho-tepel/#DQM4",
+    "dqm4_mamechishiki": "伝説の聖鳥テペルが　闇に堕ちて　死の神となった姿。あらゆる命を奪い尽くし　世界に終末をもたらすという。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["552","546"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "570",
+        "type": "four_body",
+        "partners": ["571","572","567"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "0",
+      "water": "0",
+      "wind": "50",
+      "earth": "0",
+      "explosion": "25",
+      "ice": "25",
+      "thunder": "0",
+      "light": "-25",
+      "dark": "75",
+      "weaken": "25",
+      "dazzle": "0",
+      "seal": "0",
+      "mp_drain": "25",
+
+      "confusion": "50",
+      "sleep": "75",
+      "paralyze": "50",
+      "skip_turn": "75",
+      "poison": "50",
+      "death": "100"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "570",
     "dqm4_name": "真邪黒鳥テペル",
     "dqm4_ruby": "しんじゃこくちょうてぺる",
