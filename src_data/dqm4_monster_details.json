@@ -649,6 +649,11 @@
         "result_id": "218",
         "type": "special",
         "partners": ["059"]
+      },
+      {
+        "result_id": "218",
+        "type": "special",
+        "partners": ["121"]
       }
     ],
 
@@ -15490,6 +15495,10 @@
       {
         "type": "special",
         "materials": ["201", "059"]
+      },
+      {
+        "type": "special",
+        "materials": ["201", "121"]
       }
     ],
 
@@ -19494,6 +19503,11 @@
         "result_id": "136",
         "type": "special",
         "partners": ["525"]
+      },
+      {
+        "result_id": "218",
+        "type": "special",
+        "partners": ["201"]
       }
     ],
 
