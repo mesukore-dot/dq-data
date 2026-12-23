@@ -301,6 +301,11 @@
         "result_id": "549",
         "type": "special",
         "partners": ["546"]
+      },
+      {
+        "result_id": "573",
+        "type": "special",
+        "partners": ["142"]
       }
     ],
 
