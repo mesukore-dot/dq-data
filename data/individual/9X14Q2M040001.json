@@ -23,8 +23,8 @@
   "zukan_no": "No.01047",
   "prev_id": "9X14Q2M030001-1",
   "prev_page_url": "https://dqfan527.xsrv.jp/2026/12/22/randeorutaitei-2/",
-  "next_id": "9X14Q2MJ30004",
-  "next_page_url": "https://dqfan527.xsrv.jp/2026/07/10/daimao-madexuraja/",
+  "next_id": "9X14Q2M040003",
+  "next_page_url": "https://dqfan527.xsrv.jp/2026/12/23/jakokucho-tepel/",
   "mamechishiki_pages": [
     {
       "first_appearance": "（令和8年）2026年12月3日「ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ（DQM4）」から登場。",
@@ -34,7 +34,14 @@
       }
     }
   ],
-  "color_variants": [],
+  "color_variants": [
+    {
+      "id": "9X14Q2M040003",
+      "name": "ネタバレ注意（2027年2月3日に正式公開）",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/？？？魔王.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2026/12/23/jakokucho-tepel/"
+    }
+  ],
   "related_items_details": [],
   "related_characters_details": []
 }

@@ -2198,6 +2198,44 @@
     "zukan_no": "No.01047"
   },
   {
+    "id": "9X14Q2M040003",
+    "name": "ネタバレ注意（2027年2月3日に正式公開）",
+    "furigana": "じゃこくちょうてぺる",
+    "page_url": "https://dqfan527.xsrv.jp/2026/12/23/jakokucho-tepel/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/？？？魔王.webp",
+    "search_keywords": [
+      "武内駿輔",
+      "公式イラスト待機中"
+    ],
+    "first_appearance": "DQM4",
+    "appearances": [
+      "DQM4"
+    ],
+    "main_family": "？？？系",
+    "sub_family": "-",
+    "release_date": "2026年12月3日",
+    "zukan_no": "No.01048"
+  },
+  {
+    "id": "9X14Q2M040003-1",
+    "name": "ネタバレ注意（2027年2月3日に正式公開）",
+    "furigana": "しんじゃこくちょうてぺる",
+    "page_url": "https://dqfan527.xsrv.jp/2026/12/23/shinjakokucho-tepel/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/？？？魔王.webp",
+    "search_keywords": [
+      "武内駿輔",
+      "公式イラスト待機中"
+    ],
+    "first_appearance": "DQM4",
+    "appearances": [
+      "DQM4"
+    ],
+    "main_family": "？？？系",
+    "sub_family": "-",
+    "release_date": "2026年12月3日",
+    "zukan_no": "No.01049"
+  },
+  {
     "id": "9X14Q2MJ30004",
     "name": "大魔王マデュラージャ",
     "furigana": "だいまおうまでゅらーじゃ",
@@ -2216,7 +2254,7 @@
     "main_family": "？？？系",
     "sub_family": "-",
     "release_date": "2017年2月9日",
-    "zukan_no": "No.01048"
+    "zukan_no": "No.01050"
   },
   {
     "id": "9X14Q2MJ30004-1",
@@ -2237,6 +2275,6 @@
     "main_family": "？？？系",
     "sub_family": "-",
     "release_date": "2017年2月9日",
-    "zukan_no": "No.01049"
+    "zukan_no": "No.01051"
   }
 ]
