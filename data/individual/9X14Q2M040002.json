@@ -1,0 +1,45 @@
+{
+  "id": "9X14Q2M040002",
+  "name": "聖鳥テペル",
+  "furigana": "せいちょうてぺる",
+  "english_name": "-",
+  "page_url": "https://dqfan527.xsrv.jp/2026/12/23/seicho-tepel/",
+  "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/聖鳥テペル.webp",
+  "monster_family": "聖鳥エルロ族",
+  "search_keywords": [
+    "武内駿輔",
+    "公式イラスト待機中"
+  ],
+  "first_appearance": "DQM4",
+  "appearances": [
+    "DQM4"
+  ],
+  "main_family": "？？？系",
+  "sub_family": "-",
+  "other_families": [],
+  "release_date": "2026年12月3日",
+  "voice_actor": "武内駿輔",
+  "related_items": [],
+  "related_characters": [],
+  "zukan_no": "No.01048",
+  "prev_id": "9X14Q2M040001",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2026/12/14/seicho-elro/",
+  "next_id": "9X14Q2M040003",
+  "next_page_url": "https://dqfan527.xsrv.jp/2026/12/23/jakokucho-tepel/",
+  "color_variants": [
+    {
+      "id": "9X14Q2M040001",
+      "name": "聖鳥エルロ",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/聖鳥エルロ.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2026/12/14/seicho-elro/"
+    },
+    {
+      "id": "9X14Q2M040003",
+      "name": "ネタバレ注意（2027年2月3日に正式公開）",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/？？？魔王.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2026/12/23/jakokucho-tepel/"
+    }
+  ],
+  "related_items_details": [],
+  "related_characters_details": []
+}
