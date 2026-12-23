@@ -19489,6 +19489,11 @@
         "result_id": "133",
         "type": "special",
         "partners": ["066"]
+      },
+      {
+        "result_id": "136",
+        "type": "special",
+        "partners": ["525"]
       }
     ],
 
@@ -23967,6 +23972,10 @@
       {
         "type": "special",
         "materials": ["206", "450"]
+      },
+      {
+        "type": "special",
+        "materials": ["121", "525"]
       }
     ],
 
@@ -24829,6 +24838,11 @@
     ],
 
     "dqm4_children": [
+      {
+        "result_id": "136",
+        "type": "special",
+        "partners": ["121"]
+      },
       {
         "result_id": "531",
         "type": "special",
