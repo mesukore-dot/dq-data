@@ -2390,7 +2390,7 @@
   {
     "id": "9X14Q1N100002",
     "name": "冥獣王ネルゲル",
-    "furigana": "めいじゅうねるげる",
+    "furigana": "めいじゅうおうねるげる",
     "english_name": "Nelgel",
     "page_url": "https://dqfan527.xsrv.jp/2023/11/30/nelgel2/",
     "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/冥獣王ネルゲル-1.webp",
@@ -2399,7 +2399,7 @@
     "first_appearance": "DQ10",
     "appearances": [
       "DQ10","DQ10_OFF",
-      "DQM2_3DS","DQM2_SP","DQM3","DQMJ3","DQMJ3_P",
+      "DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ3","DQMJ3_P",
       "DQBS",
       "DQMSL","STAR","WALK","KSKS"
     ],
@@ -2634,7 +2634,7 @@
     "first_appearance": "DQ7",
     "appearances": [
       "DQ7","DQ7_3D","DQ7_RM",
-      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQMJ2","DQMJ2_P","DQMJ3_P",
+      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ2","DQMJ2_P","DQMJ3_P",
       "DQBS","XB",
       "DQMSL","STAR","RIV","WALK","TACT","KSKS"
     ],
@@ -3039,7 +3039,7 @@
     "first_appearance": "DQ11",
     "appearances": [
       "DQ11",
-      "DQM1_SP","DQM2_SP",
+      "DQM1_SP","DQM2_SP","DQM4",
       "DQMSL","STAR","RIV"
     ],
     "main_family": "ドラゴン系",
@@ -4572,7 +4572,7 @@
     "first_appearance": "DQ6",
     "appearances": [
       "DQ6","DQ9",
-      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQMJ","DQMJ2","DQMJ2_P","DQMJ3","DQMJ3_P",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ","DQMJ2","DQMJ2_P","DQMJ3","DQMJ3_P",
       "DQBS","XB",
       "DQMSL","MSP","STAR","RIV","WALK","TACT","KSKS","DQSG"
     ],
@@ -4690,7 +4690,7 @@
     "first_appearance": "DQ6",
     "appearances": [
       "DQ6","DQ9","DQ10",
-      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQMJ2","DQMJ2_P","DQMJ3_P",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ2","DQMJ2_P","DQMJ3_P",
       "DQMB","XB",
       "DQMSL","STAR","RIV","WALK","TACT","KSKS","DQSG"
     ],
@@ -9869,7 +9869,7 @@
     "appearances": [
       "DQ2_HD2D","DQ3","DQ3_SFC","DQ3_GBC","DQ3_HD2D","DQ4","DQ4_PS",
       "DQ7_RM","DQ8","DQ8_3D","DQ9","DQ10","DQ11",
-      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQMJ","DQMJ2","DQMJ2_P","DQMJ3","DQMJ3_P",
+      "DQM1_3DS","DQM1_SP","DQM2_3DS","DQM2_SP","DQM4","DQMJ","DQMJ2","DQMJ2_P","DQMJ3","DQMJ3_P",
       "FTR2","FTR3","FY1","DQSW","DQH1","DQH2",
       "DQMB","DQBS",
       "DQMSL","MSP","STAR","RIV","WALK","TACT","champ"
@@ -9987,7 +9987,7 @@
     "first_appearance": "DQ3",
     "appearances": [
       "DQ2_HD2D","DQ3","DQ3_SFC","DQ3_GBC","DQ3_HD2D",
-      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQMJ3","DQMJ3_P",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMJ3","DQMJ3_P",
       "DQMSL","RIV","WALK","TACT"
     ],
     "main_family": "鳥系",
@@ -18865,7 +18865,7 @@
     "search_keywords": ["Xenlon","ボス","公式イラストあり"],
     "first_appearance": "DQ3_SFC",
     "appearances": ["DQ2_HD2D","DQ3_SFC","DQ3_GBC","DQ3_HD2D","DQ7_RM",
-      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQMCH","DQMJ2","DQMJ2_P","DQMJ3_P",
+      "DQM1","DQM1_3DS","DQM1_SP","DQM2","DQM2_3DS","DQM2_SP","DQM3","DQM4","DQMCH","DQMJ2","DQMJ2_P","DQMJ3_P",
       "DQBS","XB",
       "DQMSL","MSP","STAR","RIV","TACT","KSKS"],
     "main_family": "ドラゴン系",
@@ -19040,7 +19040,7 @@
     "search_keywords": ["春","和風","Dumpling slime","たべもの","公式イラストあり"],
     "first_appearance": "MSP",
     "appearances": [
-      "DQM3",
+      "DQM3","DQM4",
       "MSP","RIV","TACT"
       ],
     "main_family": "スライム系",
