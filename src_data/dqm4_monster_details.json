@@ -1,6 +1,121 @@
 [
   {
     "id": "",
+    "dqm4_no": "101",
+    "dqm4_name": "スノードラゴン",
+    "dqm4_ruby": "すのーどらごん",
+    "dqm4_rank": "D",
+    "dqm4_family": "ドラゴン系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-スノードラゴン.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-スノードラゴン.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/06/04/snow-dragon/#DQM4",
+    "dqm4_mamechishiki": "雪山にいる　青いドラゴン。吹雪の夜に見かけた者は　魂を奪われるという　古い言い伝えがある。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "野生","特殊配合"
+        ],
+
+        "dqm4_habitats": [
+          {
+            "region": "ジュヒョウ地方",
+            "area": "ゴウセツ岳",
+            "time": "昼夜",
+            "weather": ""
+          }
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "null",
+      "rare": "null"
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "special",
+        "materials": ["083","089"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "142",
+        "type": "four_body",
+        "partners": ["138","143","218"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "-25",
+      "water": "-25",
+      "wind": "25",
+      "earth": "0",
+      "explosion": "50",
+      "ice": "100",
+      "thunder": "25",
+      "light": "0",
+      "dark": "0",
+      "weaken": "-25",
+      "dazzle": "50",
+      "seal": "0",
+      "mp_drain": "50",
+
+      "confusion": "50",
+      "sleep": "100",
+      "paralyze": "50",
+      "skip_turn": "100",
+      "poison": "25",
+      "death": "50"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "482",
     "dqm4_name": "しりょうのきし",
     "dqm4_ruby": "しりょうのきし",
