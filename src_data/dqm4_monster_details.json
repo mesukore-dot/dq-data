@@ -1,6 +1,120 @@
 [
   {
     "id": "",
+    "dqm4_no": "206",
+    "dqm4_name": "スターキメラ",
+    "dqm4_ruby": "すたーきめら",
+    "dqm4_rank": "B",
+    "dqm4_family": "自然系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-スターキメラ.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-スターキメラ.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2023/01/27/%e3%82%b9%e3%82%bf%e3%83%bc%e3%82%ad%e3%83%a1%e3%83%a9/#DQM4",
+    "dqm4_mamechishiki": "すぐれたチカラを持つ　キメラの中のエリート。魔王たちからの信頼も厚く　幹部として扱われる者も。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "系統配合","特殊配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "family",
+        "materials": ["自然系", "魔獣系"],
+        "note": "どちらかがBランクである必要があります。"
+      },
+      {
+        "type": "special",
+        "materials": ["174", "283"]
+      }
+    ],
+
+    "dqm4_children": [
+      {
+        "result_id": "136",
+        "type": "special",
+        "partners": ["450"]
+      }
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "0",
+      "water": "50",
+      "wind": "25",
+      "earth": "50",
+      "explosion": "-25",
+      "ice": "0",
+      "thunder": "0",
+      "light": "25",
+      "dark": "25",
+      "weaken": "0",
+      "dazzle": "0",
+      "seal": "0",
+      "mp_drain": "0",
+
+      "confusion": "25",
+      "sleep": "50",
+      "paralyze": "50",
+      "skip_turn": "-25",
+      "poison": "50",
+      "death": "0"
+    },
+    "dqm4_resistances_l": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "062",
     "dqm4_name": "ふうらいスライム",
     "dqm4_ruby": "ふうらいすらいむ",
