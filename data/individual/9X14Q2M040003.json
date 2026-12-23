@@ -21,9 +21,9 @@
   "voice_actor": "武内駿輔",
   "related_items": [],
   "related_characters": [],
-  "zukan_no": "No.01048",
-  "prev_id": "9X14Q2M040001",
-  "prev_page_url": "https://dqfan527.xsrv.jp/2026/12/14/seicho-elro/",
+  "zukan_no": "No.01049",
+  "prev_id": "9X14Q2M040002",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2026/12/23/seicho-tepel/",
   "next_id": "9X14Q2M040003-1",
   "next_page_url": "https://dqfan527.xsrv.jp/2026/12/23/shinjakokucho-tepel/",
   "color_variants": [
@@ -32,6 +32,12 @@
       "name": "聖鳥エルロ",
       "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/聖鳥エルロ.webp",
       "page_url": "https://dqfan527.xsrv.jp/2026/12/14/seicho-elro/"
+    },
+    {
+      "id": "9X14Q2M040002",
+      "name": "聖鳥テペル",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/聖鳥テペル.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2026/12/23/seicho-tepel/"
     }
   ],
   "related_items_details": [],
