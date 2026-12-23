@@ -1,6 +1,110 @@
 [
   {
     "id": "",
+    "dqm4_no": "570",
+    "dqm4_name": "真邪黒鳥テペル",
+    "dqm4_ruby": "しんじゃこくちょうてぺる",
+    "dqm4_rank": "X",
+    "dqm4_family": "？？？系",
+    "dqm4_image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4-真邪黒鳥テペル.webp",
+    "dqm4_icon_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/11/DQM4アイコン-真邪黒鳥テペル.webp",
+    "dqm4_page_url": "https://dqfan527.xsrv.jp/2026/12/23/shinjakokucho-tepel/#DQM4",
+    "dqm4_mamechishiki": "邪黒鳥テペルがすべてのチカラを　解き放ち　完全体となった姿。抑えきれぬ破壊衝動により　あらゆるものを闇へとほうむる。",
+
+    "dqm4_max_stats": {
+      "hp": null,
+      "mp": null,
+      "atk": null,
+      "def": null,
+      "spd": null,
+      "int": null
+    },
+
+    "dqm4_obtain_methods": [
+      "4体配合"
+        ],
+
+        "dqm4_habitats": [
+        ],
+        
+
+    "dqm4_drops": {
+      "normal": "",
+      "rare": ""
+    },
+
+    "dqm4_default_skill": "",
+    "dqm4_wild_skills": ["", ""],
+      
+    "dqm4_traits_s": [
+      { "level": 1, "trait_id": "" },
+      { "level": 20, "trait_id": "" },
+      { "level": 40, "trait_id": "" }
+    ],
+
+    "dqm4_traits_l": [
+      { "level": 1, "trait_id": "" },
+      { "level": 1, "trait_id": "" },
+      { "level": 60, "trait_id": "" }
+    ],
+
+    "dqm4_parents": [
+      {
+        "type": "four_body",
+        "materials": ["549","571","567","572"]
+      }
+    ],
+
+    "dqm4_children": [
+    ],
+
+    "dqm4_resistances_s": {
+      "fire": "?",
+      "water": "?",
+      "wind": "?",
+      "earth": "?",
+      "explosion": "?",
+      "ice": "?",
+      "thunder": "?",
+      "light": "?",
+      "dark": "?",
+      "weaken": "?",
+      "dazzle": "?",
+      "seal": "?",
+      "mp_drain": "?",
+
+      "confusion": "?",
+      "sleep": "?",
+      "paralyze": "?",
+      "skip_turn": "?",
+      "poison": "?",
+      "death": "?"
+    },
+    "dqm4_resistances_l": {
+      "fire": "0",
+      "water": "-25",
+      "wind": "50",
+      "earth": "0",
+      "explosion": "50",
+      "ice": "25",
+      "thunder": "-25",
+      "light": "-25",
+      "dark": "100",
+      "weaken": "0",
+      "dazzle": "-25",
+      "seal": "50",
+      "mp_drain": "0",
+
+      "confusion": "25",
+      "sleep": "100",
+      "paralyze": "50",
+      "skip_turn": "75",
+      "poison": "75",
+      "death": "100"
+    }
+  },
+  {
+    "id": "",
     "dqm4_no": "567",
     "dqm4_name": "エスターク",
     "dqm4_ruby": "えすたーく",
