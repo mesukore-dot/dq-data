@@ -1991,6 +1991,7 @@
       "DQ11",
       "DQM1_SP",
       "DQM2_SP",
+      "DQM4",
       "DQMSL",
       "STAR",
       "RIV"
@@ -3733,6 +3734,7 @@
       "DQM2_3DS",
       "DQM2_SP",
       "DQM3",
+      "DQM4",
       "DQMCH",
       "DQMJ2",
       "DQMJ2_P",
