@@ -30,6 +30,17 @@
   "prev_page_url": "https://dqfan527.xsrv.jp/2023/09/23/whip-ghost/",
   "next_id": "1F12E0003",
   "next_page_url": "https://dqfan527.xsrv.jp/2023/06/09/gizumo/",
+  "mamechishiki_pages": [
+    {
+      "first_appearance": "（昭和62年）1987年1月26日、ファミコン版「ドラゴンクエストII 悪霊の神々（DQ2）」から登場。",
+      "works_count": "5作品 (リメイク・アニメ・漫画等は含めない数字)",
+      "what_kind": "もやもやした　灰色のケムリのまもの。森の霧にまぎれて　冒険者におそいかかる。",
+      "ecology": "意外にも　くらやみがニガテ。スモーク同士で　ケムリが混ざってしまうことも…。",
+      "links": {
+        "variants_url": "#色違い"
+      }
+    }
+  ],
   "color_variants": [
     {
       "id": "4C12E0001",
