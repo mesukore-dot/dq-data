@@ -382,7 +382,8 @@
       "RIV",
       "WALK",
       "TACT",
-      "KSKS"
+      "KSKS",
+      "DQSG"
     ],
     "main_family": "けもの系",
     "sub_family": "-",
@@ -1365,7 +1366,7 @@
     "main_family": "けもの系",
     "sub_family": "魔獣系",
     "release_date": "1986年5月27日",
-    "zukan_no": "No.00306"
+    "zukan_no": "No.00307"
   },
   {
     "id": "3D03B0002",
@@ -1390,7 +1391,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00307"
+    "zukan_no": "No.00308"
   },
   {
     "id": "3D03B0003",
@@ -1418,7 +1419,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00308"
+    "zukan_no": "No.00309"
   },
   {
     "id": "3D03B0004",
@@ -1476,7 +1477,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00309"
+    "zukan_no": "No.00310"
   },
   {
     "id": "3D03B0005",
@@ -1510,7 +1511,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00310"
+    "zukan_no": "No.00311"
   },
   {
     "id": "3D03B0005-1",
@@ -1535,7 +1536,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2013年7月25日",
-    "zukan_no": "No.00311"
+    "zukan_no": "No.00312"
   },
   {
     "id": "3D03B0006",
@@ -1563,7 +1564,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00312"
+    "zukan_no": "No.00313"
   },
   {
     "id": "3D03B0007",
@@ -1596,7 +1597,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00313"
+    "zukan_no": "No.00314"
   },
   {
     "id": "3D03B0008",
@@ -1622,7 +1623,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00314"
+    "zukan_no": "No.00315"
   },
   {
     "id": "3D03B0009",
@@ -1650,7 +1651,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00315"
+    "zukan_no": "No.00316"
   },
   {
     "id": "3D03B0010",
@@ -1672,7 +1673,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00316"
+    "zukan_no": "No.00317"
   },
   {
     "id": "3D03B0011",
@@ -1693,7 +1694,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2001年3月9日",
-    "zukan_no": "No.00317"
+    "zukan_no": "No.00318"
   },
   {
     "id": "3D03B0012",
@@ -1730,7 +1731,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00318"
+    "zukan_no": "No.00319"
   },
   {
     "id": "3D03B0013",
@@ -1765,7 +1766,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00319"
+    "zukan_no": "No.00320"
   },
   {
     "id": "3D03B0014",
@@ -1796,7 +1797,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2000年8月26日",
-    "zukan_no": "No.00320"
+    "zukan_no": "No.00321"
   },
   {
     "id": "3D03B0015",
@@ -1825,7 +1826,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00321"
+    "zukan_no": "No.00322"
   },
   {
     "id": "3D03B0015-1",
@@ -1849,7 +1850,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2017年7月29日",
-    "zukan_no": "No.00322"
+    "zukan_no": "No.00323"
   },
   {
     "id": "3D03B0016",
@@ -1872,7 +1873,7 @@
     "main_family": "けもの系",
     "sub_family": "氷・雪",
     "release_date": "2017年7月29日",
-    "zukan_no": "No.00323"
+    "zukan_no": "No.00324"
   },
   {
     "id": "3D03B0017",
@@ -1903,7 +1904,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2012年10月9日",
-    "zukan_no": "No.00324"
+    "zukan_no": "No.00325"
   },
   {
     "id": "3D03B0018",
@@ -1927,7 +1928,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00325"
+    "zukan_no": "No.00326"
   },
   {
     "id": "3D03B0019",
@@ -1946,7 +1947,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2026年12月3日",
-    "zukan_no": "No.00326"
+    "zukan_no": "No.00327"
   },
   {
     "id": "3D03B0020",
@@ -1973,7 +1974,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00327"
+    "zukan_no": "No.00328"
   },
   {
     "id": "3D03B0021",
@@ -2002,7 +2003,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00328"
+    "zukan_no": "No.00329"
   },
   {
     "id": "3D03B0022",
@@ -2027,7 +2028,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00329"
+    "zukan_no": "No.00330"
   },
   {
     "id": "3D03B0023",
@@ -2062,7 +2063,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00330"
+    "zukan_no": "No.00331"
   },
   {
     "id": "3D03B0024",
@@ -2094,7 +2095,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00331"
+    "zukan_no": "No.00332"
   },
   {
     "id": "3D03B0025",
@@ -2117,7 +2118,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00332"
+    "zukan_no": "No.00333"
   },
   {
     "id": "3D03B0026",
@@ -2142,7 +2143,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00333"
+    "zukan_no": "No.00334"
   },
   {
     "id": "3D03B0027",
@@ -2164,7 +2165,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00334"
+    "zukan_no": "No.00335"
   },
   {
     "id": "4C03B0001",
@@ -2187,7 +2188,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00489"
+    "zukan_no": "No.00492"
   },
   {
     "id": "4C03B0002",
@@ -2210,7 +2211,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2014年2月27日",
-    "zukan_no": "No.00490"
+    "zukan_no": "No.00493"
   },
   {
     "id": "4C03B0003",
@@ -2234,7 +2235,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2004年11月27日",
-    "zukan_no": "No.00491"
+    "zukan_no": "No.00494"
   },
   {
     "id": "4C03B0004",
@@ -2268,7 +2269,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2004年11月27日",
-    "zukan_no": "No.00492"
+    "zukan_no": "No.00495"
   },
   {
     "id": "4C03B0005",
@@ -2300,7 +2301,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1986年5月27日",
-    "zukan_no": "No.00493"
+    "zukan_no": "No.00496"
   },
   {
     "id": "4C03B0006",
@@ -2334,7 +2335,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00494"
+    "zukan_no": "No.00497"
   },
   {
     "id": "4C03B0007",
@@ -2354,7 +2355,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00495"
+    "zukan_no": "No.00498"
   },
   {
     "id": "4C03B0008",
@@ -2392,7 +2393,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00496"
+    "zukan_no": "No.00499"
   },
   {
     "id": "4C03B0009",
@@ -2419,7 +2420,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00497"
+    "zukan_no": "No.00500"
   },
   {
     "id": "4C03B0010",
@@ -2442,7 +2443,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2016年3月24日",
-    "zukan_no": "No.00498"
+    "zukan_no": "No.00501"
   },
   {
     "id": "4C03B0011",
@@ -2476,7 +2477,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00499"
+    "zukan_no": "No.00502"
   },
   {
     "id": "4C03B0012",
@@ -2511,7 +2512,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00500"
+    "zukan_no": "No.00503"
   },
   {
     "id": "4C03B0013",
@@ -2532,7 +2533,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00501"
+    "zukan_no": "No.00504"
   },
   {
     "id": "4C03B0014",
@@ -2570,7 +2571,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00502"
+    "zukan_no": "No.00505"
   },
   {
     "id": "4C03B0015",
@@ -2628,7 +2629,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00503"
+    "zukan_no": "No.00506"
   },
   {
     "id": "4C03B0016",
@@ -2647,7 +2648,7 @@
     "main_family": "けもの系",
     "sub_family": "トロピカル",
     "release_date": "2025年8月7日",
-    "zukan_no": "No.00504"
+    "zukan_no": "No.00507"
   },
   {
     "id": "4C03B0017",
@@ -2671,7 +2672,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00505"
+    "zukan_no": "No.00508"
   },
   {
     "id": "4C03B0018",
@@ -2697,7 +2698,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2004年3月25日",
-    "zukan_no": "No.00506"
+    "zukan_no": "No.00509"
   },
   {
     "id": "4C03B0019",
@@ -2727,7 +2728,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2000年8月26日",
-    "zukan_no": "No.00507"
+    "zukan_no": "No.00510"
   },
   {
     "id": "4C03B0020",
@@ -2765,7 +2766,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00508"
+    "zukan_no": "No.00511"
   },
   {
     "id": "4C03B0021",
@@ -2793,7 +2794,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2000年8月26日",
-    "zukan_no": "No.00509"
+    "zukan_no": "No.00512"
   },
   {
     "id": "4C03B0022",
@@ -2822,7 +2823,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2004年11月27日",
-    "zukan_no": "No.00510"
+    "zukan_no": "No.00513"
   },
   {
     "id": "4C03B0023",
@@ -2849,7 +2850,7 @@
     "main_family": "けもの系",
     "sub_family": "炎・マグマ",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00511"
+    "zukan_no": "No.00514"
   },
   {
     "id": "4C03B0024",
@@ -2868,7 +2869,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00512"
+    "zukan_no": "No.00515"
   },
   {
     "id": "4C03B0025",
@@ -2894,7 +2895,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00513"
+    "zukan_no": "No.00516"
   },
   {
     "id": "4C03B0026",
@@ -2928,7 +2929,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00514"
+    "zukan_no": "No.00517"
   },
   {
     "id": "4C03B0027",
@@ -2948,7 +2949,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2025年10月30日",
-    "zukan_no": "No.00515"
+    "zukan_no": "No.00518"
   },
   {
     "id": "4C03B0028",
@@ -2981,7 +2982,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00516"
+    "zukan_no": "No.00519"
   },
   {
     "id": "4C03B0029",
@@ -3007,7 +3008,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00517"
+    "zukan_no": "No.00520"
   },
   {
     "id": "4C03B0030",
@@ -3028,7 +3029,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00518"
+    "zukan_no": "No.00521"
   },
   {
     "id": "4C03B0031",
@@ -3051,7 +3052,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00519"
+    "zukan_no": "No.00522"
   },
   {
     "id": "4C03B0032",
@@ -3076,7 +3077,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2012年8月2日",
-    "zukan_no": "No.00520"
+    "zukan_no": "No.00523"
   },
   {
     "id": "4C03B0033",
@@ -3094,7 +3095,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2026年12月3日",
-    "zukan_no": "No.00521"
+    "zukan_no": "No.00524"
   },
   {
     "id": "4C03B0034",
@@ -3112,7 +3113,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2026年12月3日",
-    "zukan_no": "No.00522"
+    "zukan_no": "No.00525"
   },
   {
     "id": "5B03B0001",
@@ -3139,7 +3140,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2012年8月2日",
-    "zukan_no": "No.00668"
+    "zukan_no": "No.00673"
   },
   {
     "id": "5B03B0002",
@@ -3171,7 +3172,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1986年5月27日",
-    "zukan_no": "No.00669"
+    "zukan_no": "No.00674"
   },
   {
     "id": "5B03B0003",
@@ -3192,7 +3193,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2015年12月24日",
-    "zukan_no": "No.00670"
+    "zukan_no": "No.00675"
   },
   {
     "id": "5B03B0004",
@@ -3213,7 +3214,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2023年12月1日",
-    "zukan_no": "No.00671"
+    "zukan_no": "No.00676"
   },
   {
     "id": "5B03B0005",
@@ -3237,7 +3238,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2012年8月2日",
-    "zukan_no": "No.00672"
+    "zukan_no": "No.00677"
   },
   {
     "id": "5B03B0006",
@@ -3258,7 +3259,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00673"
+    "zukan_no": "No.00678"
   },
   {
     "id": "5B03B0007",
@@ -3289,7 +3290,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00674"
+    "zukan_no": "No.00679"
   },
   {
     "id": "5B03B0008",
@@ -3312,7 +3313,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00675"
+    "zukan_no": "No.00680"
   },
   {
     "id": "5B03B0009",
@@ -3341,7 +3342,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00676"
+    "zukan_no": "No.00681"
   },
   {
     "id": "5B03B0010",
@@ -3377,7 +3378,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00677"
+    "zukan_no": "No.00682"
   },
   {
     "id": "5B03B0011",
@@ -3417,7 +3418,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2000年8月26日",
-    "zukan_no": "No.00678"
+    "zukan_no": "No.00683"
   },
   {
     "id": "5B03B0012",
@@ -3441,7 +3442,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2006年4月20日",
-    "zukan_no": "No.00679"
+    "zukan_no": "No.00684"
   },
   {
     "id": "5B03B0013",
@@ -3460,7 +3461,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00680"
+    "zukan_no": "No.00685"
   },
   {
     "id": "5B03B0014",
@@ -3484,7 +3485,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00681"
+    "zukan_no": "No.00686"
   },
   {
     "id": "5B03B0015",
@@ -3509,7 +3510,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00682"
+    "zukan_no": "No.00687"
   },
   {
     "id": "5B03B0016",
@@ -3529,7 +3530,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2025年10月30日",
-    "zukan_no": "No.00683"
+    "zukan_no": "No.00688"
   },
   {
     "id": "5B03B0017",
@@ -3553,7 +3554,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00684"
+    "zukan_no": "No.00689"
   },
   {
     "id": "5B03B0018",
@@ -3579,7 +3580,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00685"
+    "zukan_no": "No.00690"
   },
   {
     "id": "5B03B0019",
@@ -3606,7 +3607,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00686"
+    "zukan_no": "No.00691"
   },
   {
     "id": "5B03B0020",
@@ -3627,7 +3628,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00687"
+    "zukan_no": "No.00692"
   },
   {
     "id": "5B03B0021",
@@ -3648,7 +3649,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00688"
+    "zukan_no": "No.00693"
   },
   {
     "id": "6A03B0001",
@@ -3671,7 +3672,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00804"
+    "zukan_no": "No.00810"
   },
   {
     "id": "6A03B0002",
@@ -3714,7 +3715,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00805"
+    "zukan_no": "No.00811"
   },
   {
     "id": "6A03B0003",
@@ -3736,7 +3737,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00806"
+    "zukan_no": "No.00812"
   },
   {
     "id": "6A03B0004",
@@ -3770,7 +3771,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00807"
+    "zukan_no": "No.00813"
   },
   {
     "id": "6A03B0005",
@@ -3799,7 +3800,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00808"
+    "zukan_no": "No.00814"
   },
   {
     "id": "6A03B0006",
@@ -3826,7 +3827,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00809"
+    "zukan_no": "No.00815"
   },
   {
     "id": "6A03B0007",
@@ -3860,7 +3861,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00810"
+    "zukan_no": "No.00816"
   },
   {
     "id": "6A03B0008",
@@ -3891,7 +3892,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2000年8月26日",
-    "zukan_no": "No.00811"
+    "zukan_no": "No.00817"
   },
   {
     "id": "6A03B0009",
@@ -3912,7 +3913,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2003年3月29日",
-    "zukan_no": "No.00812"
+    "zukan_no": "No.00818"
   },
   {
     "id": "6A03B0010",
@@ -3931,7 +3932,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00813"
+    "zukan_no": "No.00819"
   },
   {
     "id": "6A03B0011",
@@ -3954,7 +3955,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2023年12月1日",
-    "zukan_no": "No.00814"
+    "zukan_no": "No.00820"
   },
   {
     "id": "6A03B0012",
@@ -3976,7 +3977,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2017年7月29日",
-    "zukan_no": "No.00815"
+    "zukan_no": "No.00821"
   },
   {
     "id": "6A03B0013",
@@ -4002,7 +4003,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00816"
+    "zukan_no": "No.00822"
   },
   {
     "id": "6A03B0014",
@@ -4022,7 +4023,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2025年10月30日",
-    "zukan_no": "No.00817"
+    "zukan_no": "No.00823"
   },
   {
     "id": "6A03B0015",
@@ -4042,7 +4043,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2025年10月30日",
-    "zukan_no": "No.00818"
+    "zukan_no": "No.00824"
   },
   {
     "id": "6A03B0016",
@@ -4066,7 +4067,7 @@
     "main_family": "けもの系",
     "sub_family": "氷・雪",
     "release_date": "2000年12月8日",
-    "zukan_no": "No.00819"
+    "zukan_no": "No.00825"
   },
   {
     "id": "6A03B0017",
@@ -4087,7 +4088,7 @@
     "main_family": "けもの系",
     "sub_family": "氷・雪",
     "release_date": "2000年12月8日",
-    "zukan_no": "No.00820"
+    "zukan_no": "No.00826"
   },
   {
     "id": "6A03B0018",
@@ -4115,7 +4116,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00821"
+    "zukan_no": "No.00827"
   },
   {
     "id": "7S03B0001",
@@ -4148,7 +4149,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2012年8月2日",
-    "zukan_no": "No.00902"
+    "zukan_no": "No.00909"
   },
   {
     "id": "7S03B0002",
@@ -4166,7 +4167,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2023年3月28日",
-    "zukan_no": "No.00903"
+    "zukan_no": "No.00910"
   },
   {
     "id": "7S03B0003",
@@ -4204,7 +4205,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00904"
+    "zukan_no": "No.00911"
   },
   {
     "id": "7S03B0004",
@@ -4242,7 +4243,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00905"
+    "zukan_no": "No.00912"
   },
   {
     "id": "7S03B0005",
@@ -4275,7 +4276,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2004年3月25日",
-    "zukan_no": "No.00906"
+    "zukan_no": "No.00913"
   },
   {
     "id": "7S03B0006",
@@ -4299,7 +4300,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2013年12月5日",
-    "zukan_no": "No.00907"
+    "zukan_no": "No.00914"
   },
   {
     "id": "8SS03B0001",
@@ -4347,7 +4348,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00958"
+    "zukan_no": "No.00965"
   },
   {
     "id": "8SS03B0002",
@@ -4374,7 +4375,7 @@
     "main_family": "けもの系",
     "sub_family": "美女系",
     "release_date": "2012年5月31日",
-    "zukan_no": "No.00959"
+    "zukan_no": "No.00966"
   },
   {
     "id": "8SS03B0003",
@@ -4399,7 +4400,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2001年3月9日",
-    "zukan_no": "No.00960"
+    "zukan_no": "No.00967"
   },
   {
     "id": "8SS03B0004",
@@ -4422,7 +4423,7 @@
     "main_family": "けもの系",
     "sub_family": "氷・雪",
     "release_date": "2014年2月6日",
-    "zukan_no": "No.00961"
+    "zukan_no": "No.00968"
   },
   {
     "id": "8SS03B0005",
@@ -4443,7 +4444,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2003年3月29日",
-    "zukan_no": "No.00962"
+    "zukan_no": "No.00969"
   },
   {
     "id": "8SS03B0006",
@@ -4481,7 +4482,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2004年11月27日",
-    "zukan_no": "No.00963"
+    "zukan_no": "No.00970"
   },
   {
     "id": "8SS03B0007",
@@ -4503,7 +4504,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2017年2月9日",
-    "zukan_no": "No.00964"
+    "zukan_no": "No.00971"
   },
   {
     "id": "9X03B0001",
@@ -4541,7 +4542,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.01007"
+    "zukan_no": "No.01014"
   },
   {
     "id": "CPM-DL_CO03B0001",
@@ -4561,7 +4562,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2022年11月11日",
-    "zukan_no": "No.01061"
+    "zukan_no": "No.01068"
   },
   {
     "id": "CPM-DL_CO03B0002",
@@ -4581,7 +4582,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2023年11月14日",
-    "zukan_no": "No.01062"
+    "zukan_no": "No.01069"
   },
   {
     "id": "CPM-DL_CO03B0003",
@@ -4601,7 +4602,7 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2025年10月30日",
-    "zukan_no": "No.01063"
+    "zukan_no": "No.01070"
   },
   {
     "id": "CPM-DL_SU03B0001",
@@ -4623,6 +4624,6 @@
     "main_family": "けもの系",
     "sub_family": "-",
     "release_date": "2026年12月3日",
-    "zukan_no": "No.01067"
+    "zukan_no": "No.01074"
   }
 ]

@@ -1,0 +1,50 @@
+{
+  "id": "6A08D0005",
+  "name": "はかいの神父",
+  "furigana": "はかいのしんぷ",
+  "english_name": "-",
+  "page_url": "https://dqfan527.xsrv.jp/2025/11/14/hakainoshinpu/",
+  "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/はかいの神父.webp",
+  "monster_family": "あくましんかん族",
+  "search_keywords": [
+    "ボス",
+    "公式イラスト待機中"
+  ],
+  "first_appearance": "DQ2_HD2D",
+  "appearances": [
+    "DQ2_HD2D"
+  ],
+  "main_family": "あくま系",
+  "sub_family": "-",
+  "other_families": [],
+  "release_date": "2025年10月30日",
+  "related_items": [],
+  "related_characters": [],
+  "zukan_no": "No.00841",
+  "prev_id": "6A08D0004",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2025/02/10/blood-mage/",
+  "next_id": "6A10M0001",
+  "next_page_url": "https://dqfan527.xsrv.jp/2023/04/17/go-remu/",
+  "color_variants": [
+    {
+      "id": "3D08D0007",
+      "name": "じごくのつかい",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/10/じごくのつかい.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/05/23/jigokunotukai/"
+    },
+    {
+      "id": "4C08D0007",
+      "name": "あくましんかん",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/10/あくましんかん.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/04/14/akumashinkan/"
+    },
+    {
+      "id": "6A08D0004",
+      "name": "ブラッドメイジ",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/10/ブラッドメイジ.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2025/02/10/blood-mage/"
+    }
+  ],
+  "related_items_details": [],
+  "related_characters_details": []
+}

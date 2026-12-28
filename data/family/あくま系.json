@@ -175,6 +175,26 @@
     "zukan_no": "No.00203"
   },
   {
+    "id": "2E08D0003",
+    "name": "カタブーラ",
+    "furigana": "かたぶーら",
+    "page_url": "https://dqfan527.xsrv.jp/2025/11/03/katabu-ra/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/カタブーラ.webp",
+    "search_keywords": [
+      "Cadabra",
+      "ボス",
+      "公式イラスト待機中"
+    ],
+    "first_appearance": "DQ2_HD2D",
+    "appearances": [
+      "DQ2_HD2D"
+    ],
+    "main_family": "あくま系",
+    "sub_family": "-",
+    "release_date": "2025年10月30日",
+    "zukan_no": "No.00204"
+  },
+  {
     "id": "3D08D0001",
     "name": "シャーマン",
     "furigana": "しゃーまん",
@@ -207,7 +227,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00370"
+    "zukan_no": "No.00371"
   },
   {
     "id": "3D08D0002",
@@ -229,7 +249,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00371"
+    "zukan_no": "No.00372"
   },
   {
     "id": "3D08D0003",
@@ -268,7 +288,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00372"
+    "zukan_no": "No.00373"
   },
   {
     "id": "3D08D0004",
@@ -299,7 +319,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00373"
+    "zukan_no": "No.00374"
   },
   {
     "id": "3D08D0005",
@@ -339,7 +359,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00374"
+    "zukan_no": "No.00375"
   },
   {
     "id": "3D08D0006",
@@ -370,7 +390,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00375"
+    "zukan_no": "No.00376"
   },
   {
     "id": "3D08D0007",
@@ -407,7 +427,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00376"
+    "zukan_no": "No.00377"
   },
   {
     "id": "3D08D0008",
@@ -426,7 +446,47 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "2021年11月11日",
-    "zukan_no": "No.00377"
+    "zukan_no": "No.00378"
+  },
+  {
+    "id": "3D08D0009",
+    "name": "フラフーラ",
+    "furigana": "ふらふーら",
+    "page_url": "https://dqfan527.xsrv.jp/2025/11/10/fura-fu-ra/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/フラフーラ.webp",
+    "search_keywords": [
+      "Hula Ruler",
+      "ボス",
+      "公式イラスト待機中"
+    ],
+    "first_appearance": "DQ2_HD2D",
+    "appearances": [
+      "DQ2_HD2D"
+    ],
+    "main_family": "あくま系",
+    "sub_family": "-",
+    "release_date": "2025年10月30日",
+    "zukan_no": "No.00379"
+  },
+  {
+    "id": "3D08D0010",
+    "name": "デビルマンボ",
+    "furigana": "でびるまんぼ",
+    "page_url": "https://dqfan527.xsrv.jp/2025/11/10/devil-mambo/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/デビルマンボ.webp",
+    "search_keywords": [
+      "Disco Demon",
+      "ボス",
+      "公式イラスト待機中"
+    ],
+    "first_appearance": "DQ2_HD2D",
+    "appearances": [
+      "DQ2_HD2D"
+    ],
+    "main_family": "あくま系",
+    "sub_family": "-",
+    "release_date": "2025年10月30日",
+    "zukan_no": "No.00380"
   },
   {
     "id": "4C08D0001",
@@ -460,7 +520,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1986年5月27日",
-    "zukan_no": "No.00541"
+    "zukan_no": "No.00544"
   },
   {
     "id": "4C08D0002",
@@ -486,7 +546,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00542"
+    "zukan_no": "No.00545"
   },
   {
     "id": "4C08D0003",
@@ -519,7 +579,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00543"
+    "zukan_no": "No.00546"
   },
   {
     "id": "4C08D0004",
@@ -540,7 +600,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "2023年12月1日",
-    "zukan_no": "No.00544"
+    "zukan_no": "No.00547"
   },
   {
     "id": "4C08D0005",
@@ -570,7 +630,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00545"
+    "zukan_no": "No.00548"
   },
   {
     "id": "4C08D0006",
@@ -591,7 +651,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00546"
+    "zukan_no": "No.00549"
   },
   {
     "id": "4C08D0007",
@@ -643,7 +703,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00547"
+    "zukan_no": "No.00550"
   },
   {
     "id": "4C08D0008",
@@ -700,7 +760,47 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00548"
+    "zukan_no": "No.00551"
+  },
+  {
+    "id": "4C08D0010",
+    "name": "ダークアーゴン",
+    "furigana": "だーくあーごん",
+    "page_url": "https://dqfan527.xsrv.jp/2025/11/06/dark-agon/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/ダークアーゴン.webp",
+    "search_keywords": [
+      "Midnight manguini",
+      "ボス",
+      "公式イラスト待機中"
+    ],
+    "first_appearance": "DQ2_HD2D",
+    "appearances": [
+      "DQ2_HD2D"
+    ],
+    "main_family": "あくま系",
+    "sub_family": "-",
+    "release_date": "2025年10月30日",
+    "zukan_no": "No.00553"
+  },
+  {
+    "id": "4C08D0011",
+    "name": "ガーゴフライ",
+    "furigana": "がーごふらい",
+    "page_url": "https://dqfan527.xsrv.jp/2025/11/06/gargoyle-fly/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/ガーゴフライ.webp",
+    "search_keywords": [
+      "Goyling",
+      "ボス",
+      "公式イラスト待機中"
+    ],
+    "first_appearance": "DQ2_HD2D",
+    "appearances": [
+      "DQ2_HD2D"
+    ],
+    "main_family": "あくま系",
+    "sub_family": "-",
+    "release_date": "2025年10月30日",
+    "zukan_no": "No.00554"
   },
   {
     "id": "5B08D0001",
@@ -719,7 +819,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "2022年1月27日",
-    "zukan_no": "No.00704"
+    "zukan_no": "No.00709"
   },
   {
     "id": "5B08D0002",
@@ -745,7 +845,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00705"
+    "zukan_no": "No.00710"
   },
   {
     "id": "5B08D0003",
@@ -771,7 +871,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00706"
+    "zukan_no": "No.00711"
   },
   {
     "id": "5B08D0004",
@@ -799,7 +899,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00707"
+    "zukan_no": "No.00712"
   },
   {
     "id": "5B08D0005",
@@ -837,7 +937,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00708"
+    "zukan_no": "No.00713"
   },
   {
     "id": "5B08D0006",
@@ -879,7 +979,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00709"
+    "zukan_no": "No.00714"
   },
   {
     "id": "5B08D0007",
@@ -938,7 +1038,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00710"
+    "zukan_no": "No.00715"
   },
   {
     "id": "5B08D0008",
@@ -959,7 +1059,27 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "2025年10月30日",
-    "zukan_no": "No.00711"
+    "zukan_no": "No.00716"
+  },
+  {
+    "id": "5B08D0009",
+    "name": "ヘルサイス",
+    "furigana": "へるさいす",
+    "page_url": "https://dqfan527.xsrv.jp/2025/11/07/hell-size/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/ヘルサイス.webp",
+    "search_keywords": [
+      "Scytan",
+      "ボス",
+      "公式イラスト待機中"
+    ],
+    "first_appearance": "DQ2_HD2D",
+    "appearances": [
+      "DQ2_HD2D"
+    ],
+    "main_family": "あくま系",
+    "sub_family": "-",
+    "release_date": "2025年10月30日",
+    "zukan_no": "No.00717"
   },
   {
     "id": "6A08D0001",
@@ -1001,7 +1121,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1986年5月27日",
-    "zukan_no": "No.00830"
+    "zukan_no": "No.00836"
   },
   {
     "id": "6A08D0001-1",
@@ -1025,7 +1145,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "2013年3月5日",
-    "zukan_no": "No.00831"
+    "zukan_no": "No.00837"
   },
   {
     "id": "6A08D0002",
@@ -1045,7 +1165,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "2023年10月15日",
-    "zukan_no": "No.00832"
+    "zukan_no": "No.00838"
   },
   {
     "id": "6A08D0003",
@@ -1110,7 +1230,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00833"
+    "zukan_no": "No.00839"
   },
   {
     "id": "6A08D0004",
@@ -1129,7 +1249,26 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "2014年12月25日",
-    "zukan_no": "No.00834"
+    "zukan_no": "No.00840"
+  },
+  {
+    "id": "6A08D0005",
+    "name": "はかいの神父",
+    "furigana": "はかいのしんぷ",
+    "page_url": "https://dqfan527.xsrv.jp/2025/11/14/hakainoshinpu/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/はかいの神父.webp",
+    "search_keywords": [
+      "ボス",
+      "公式イラスト待機中"
+    ],
+    "first_appearance": "DQ2_HD2D",
+    "appearances": [
+      "DQ2_HD2D"
+    ],
+    "main_family": "あくま系",
+    "sub_family": "-",
+    "release_date": "2025年10月30日",
+    "zukan_no": "No.00841"
   },
   {
     "id": "7S08D0001",
@@ -1175,7 +1314,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1986年5月27日",
-    "zukan_no": "No.00911"
+    "zukan_no": "No.00918"
   },
   {
     "id": "7S08D0002",
@@ -1228,7 +1367,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00912"
+    "zukan_no": "No.00919"
   },
   {
     "id": "7S08D0003",
@@ -1282,7 +1421,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00913"
+    "zukan_no": "No.00920"
   },
   {
     "id": "7S08D0004",
@@ -1335,7 +1474,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00914"
+    "zukan_no": "No.00921"
   },
   {
     "id": "CPM-CVS_LW09D0001",
@@ -1358,7 +1497,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "2014年7月22日",
-    "zukan_no": "No.01055"
+    "zukan_no": "No.01062"
   },
   {
     "id": "CPM-DL_SU08D0001",
@@ -1380,7 +1519,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "2026年12月3日",
-    "zukan_no": "No.01068"
+    "zukan_no": "No.01075"
   },
   {
     "id": "CPM-QSR_YS08D0001",
@@ -1401,6 +1540,6 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "2026年7月1日",
-    "zukan_no": "No.01084"
+    "zukan_no": "No.01091"
   }
 ]

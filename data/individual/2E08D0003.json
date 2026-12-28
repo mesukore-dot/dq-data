@@ -1,0 +1,51 @@
+{
+  "id": "2E08D0003",
+  "name": "カタブーラ",
+  "furigana": "かたぶーら",
+  "english_name": "Cadabra",
+  "page_url": "https://dqfan527.xsrv.jp/2025/11/03/katabu-ra/",
+  "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/カタブーラ.webp",
+  "monster_family": "シャーマン族",
+  "search_keywords": [
+    "Cadabra",
+    "ボス",
+    "公式イラスト待機中"
+  ],
+  "first_appearance": "DQ2_HD2D",
+  "appearances": [
+    "DQ2_HD2D"
+  ],
+  "main_family": "あくま系",
+  "sub_family": "-",
+  "other_families": [],
+  "release_date": "2025年10月30日",
+  "related_items": [],
+  "related_characters": [],
+  "zukan_no": "No.00204",
+  "prev_id": "2E08D0002",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2023/07/28/oomedama/",
+  "next_id": "2E09M0001",
+  "next_page_url": "https://dqfan527.xsrv.jp/2026/09/13/grublin/",
+  "color_variants": [
+    {
+      "id": "3D08D0001",
+      "name": "シャーマン",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/10/シャーマン.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/06/08/shaman/"
+    },
+    {
+      "id": "4C08D0002",
+      "name": "ゾンビマスター",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/10/ゾンビマスター.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/06/08/zombie-master/"
+    },
+    {
+      "id": "5B08D0002",
+      "name": "マクロベータ",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/10/マクロベータ.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2023/06/08/macrobeta/"
+    }
+  ],
+  "related_items_details": [],
+  "related_characters_details": []
+}

@@ -39,12 +39,18 @@
     "-"
   ],
   "related_characters": [],
-  "zukan_no": "No.00370",
+  "zukan_no": "No.00371",
   "prev_id": "3D07W0009",
   "prev_page_url": "https://dqfan527.xsrv.jp/2023/06/08/ma-man-dyne/",
   "next_id": "3D08D0002",
   "next_page_url": "https://dqfan527.xsrv.jp/2023/07/20/chameleon-man/",
   "color_variants": [
+    {
+      "id": "2E08D0003",
+      "name": "カタブーラ",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/カタブーラ.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2025/11/03/katabu-ra/"
+    },
     {
       "id": "4C08D0002",
       "name": "ゾンビマスター",
