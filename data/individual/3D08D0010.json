@@ -1,0 +1,45 @@
+{
+  "id": "3D08D0010",
+  "name": "デビルマンボ",
+  "furigana": "でびるまんぼ",
+  "english_name": "Disco Demon",
+  "page_url": "https://dqfan527.xsrv.jp/2025/11/10/devil-mambo/",
+  "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/デビルマンボ.webp",
+  "monster_family": "エンプーサ族",
+  "search_keywords": [
+    "Disco Demon",
+    "ボス",
+    "公式イラスト待機中"
+  ],
+  "first_appearance": "DQ2_HD2D",
+  "appearances": [
+    "DQ2_HD2D"
+  ],
+  "main_family": "あくま系",
+  "sub_family": "-",
+  "other_families": [],
+  "release_date": "2025年10月30日",
+  "related_items": [],
+  "related_characters": [],
+  "zukan_no": "No.00380",
+  "prev_id": "3D08D0009",
+  "prev_page_url": "https://dqfan527.xsrv.jp/2025/11/10/fura-fu-ra/",
+  "next_id": "3D09M0001",
+  "next_page_url": "https://dqfan527.xsrv.jp/2024/05/25/pious-dogra/",
+  "color_variants": [
+    {
+      "id": "3D08D0009",
+      "name": "フラフーラ",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/フラフーラ.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2025/11/10/fura-fu-ra/"
+    },
+    {
+      "id": "4C08D0009",
+      "name": "バエジェンヌ",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/バエジェンヌ.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2026/12/18/bae-jenne/"
+    }
+  ],
+  "related_items_details": [],
+  "related_characters_details": []
+}

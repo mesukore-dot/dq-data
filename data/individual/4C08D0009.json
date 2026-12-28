@@ -23,11 +23,11 @@
   "voice_actor": "新谷真弓",
   "related_items": [],
   "related_characters": [],
-  "zukan_no": "No.00549",
+  "zukan_no": "No.00552",
   "prev_id": "4C08D0008",
   "prev_page_url": "https://dqfan527.xsrv.jp/2023/05/26/silver-devil/",
-  "next_id": "4C09M0001",
-  "next_page_url": "https://dqfan527.xsrv.jp/2023/05/16/daimadou-dq1/",
+  "next_id": "4C08D0010",
+  "next_page_url": "https://dqfan527.xsrv.jp/2025/11/06/dark-agon/",
   "mamechishiki_pages": [
     {
       "first_appearance": "（令和8年）2026年12月3日「ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ（DQM4）」から登場。",
@@ -38,7 +38,20 @@
       }
     }
   ],
-  "color_variants": [],
+  "color_variants": [
+    {
+      "id": "3D08D0009",
+      "name": "フラフーラ",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/フラフーラ.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2025/11/10/fura-fu-ra/"
+    },
+    {
+      "id": "3D08D0010",
+      "name": "デビルマンボ",
+      "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/デビルマンボ.webp",
+      "page_url": "https://dqfan527.xsrv.jp/2025/11/10/devil-mambo/"
+    }
+  ],
   "related_items_details": [],
   "related_characters_details": []
 }
