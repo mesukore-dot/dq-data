@@ -985,6 +985,30 @@
     "zukan_no": "No.00398"
   },
   {
+    "id": "3D10M0012",
+    "name": "シーゴーレム",
+    "furigana": "しーごーれむ",
+    "page_url": "https://dqfan527.xsrv.jp/2023/11/30/sea-golem/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/シーゴーレム.webp",
+    "search_keywords": [
+      "Coralossus",
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQ11",
+    "appearances": [
+      "DQ11",
+      "DQM2_SP",
+      "DQM3",
+      "DQM4",
+      "STAR",
+      "RIV"
+    ],
+    "main_family": "物質系",
+    "sub_family": "-",
+    "release_date": "2017年7月29日",
+    "zukan_no": "No.00399"
+  },
+  {
     "id": "4C10M0001",
     "name": "ストーンマン",
     "furigana": "すとーんまん",
@@ -1038,7 +1062,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "1986年5月27日",
-    "zukan_no": "No.00562"
+    "zukan_no": "No.00563"
   },
   {
     "id": "4C10M0002",
@@ -1082,7 +1106,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00563"
+    "zukan_no": "No.00564"
   },
   {
     "id": "4C10M0003",
@@ -1100,7 +1124,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "2025年10月30日",
-    "zukan_no": "No.00564"
+    "zukan_no": "No.00565"
   },
   {
     "id": "4C10M0004",
@@ -1176,7 +1200,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00565"
+    "zukan_no": "No.00566"
   },
   {
     "id": "4C10M0005",
@@ -1232,7 +1256,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00566"
+    "zukan_no": "No.00567"
   },
   {
     "id": "4C10M0006",
@@ -1257,7 +1281,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "2017年7月29日",
-    "zukan_no": "No.00567"
+    "zukan_no": "No.00568"
   },
   {
     "id": "4C10M0007",
@@ -1276,7 +1300,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "2015年12月24日",
-    "zukan_no": "No.00568"
+    "zukan_no": "No.00569"
   },
   {
     "id": "4C10M0008",
@@ -1298,7 +1322,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "2016年3月24日",
-    "zukan_no": "No.00569"
+    "zukan_no": "No.00570"
   },
   {
     "id": "4C10M0009",
@@ -1322,7 +1346,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "2017年7月29日",
-    "zukan_no": "No.00570"
+    "zukan_no": "No.00571"
   },
   {
     "id": "4C10M0010",
@@ -1364,7 +1388,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00571"
+    "zukan_no": "No.00572"
   },
   {
     "id": "4C10M0011",
@@ -1404,7 +1428,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00572"
+    "zukan_no": "No.00573"
   },
   {
     "id": "4C10M0012",
@@ -1422,7 +1446,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "2022年12月9日",
-    "zukan_no": "No.00573"
+    "zukan_no": "No.00574"
   },
   {
     "id": "4C10M0013",
@@ -1458,7 +1482,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00574"
+    "zukan_no": "No.00575"
   },
   {
     "id": "4C10M0014",
@@ -1530,7 +1554,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00575"
+    "zukan_no": "No.00576"
   },
   {
     "id": "4C10M0015",
@@ -1552,7 +1576,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "2001年3月9日",
-    "zukan_no": "No.00576"
+    "zukan_no": "No.00577"
   },
   {
     "id": "4C10M0016",
@@ -1579,7 +1603,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "2000年8月26日",
-    "zukan_no": "No.00577"
+    "zukan_no": "No.00578"
   },
   {
     "id": "5B10M0001",
@@ -1638,7 +1662,7 @@
     "main_family": "物質系",
     "sub_family": "ゴールデン",
     "release_date": "1986年5月27日",
-    "zukan_no": "No.00719"
+    "zukan_no": "No.00720"
   },
   {
     "id": "5B10M0002",
@@ -1668,7 +1692,7 @@
     "main_family": "物質系",
     "sub_family": "氷・雪",
     "release_date": "2013年12月5日",
-    "zukan_no": "No.00720"
+    "zukan_no": "No.00721"
   },
   {
     "id": "5B10M0003",
@@ -1687,7 +1711,7 @@
     "main_family": "物質系",
     "sub_family": "氷・雪",
     "release_date": "2025年10月30日",
-    "zukan_no": "No.00721"
+    "zukan_no": "No.00722"
   },
   {
     "id": "5B10M0004",
@@ -1734,7 +1758,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00722"
+    "zukan_no": "No.00723"
   },
   {
     "id": "5B10M0005",
@@ -1753,7 +1777,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "2018年10月19日",
-    "zukan_no": "No.00723"
+    "zukan_no": "No.00724"
   },
   {
     "id": "5B10M0006",
@@ -1777,7 +1801,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "2017年7月29日",
-    "zukan_no": "No.00724"
+    "zukan_no": "No.00725"
   },
   {
     "id": "5B10M0007",
@@ -1803,7 +1827,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00725"
+    "zukan_no": "No.00726"
   },
   {
     "id": "5B10M0008",
@@ -1834,7 +1858,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "1996年12月6日",
-    "zukan_no": "No.00726"
+    "zukan_no": "No.00727"
   },
   {
     "id": "5B10M0009",
@@ -1857,7 +1881,7 @@
     "main_family": "物質系",
     "sub_family": "氷・雪",
     "release_date": "2016年5月27日",
-    "zukan_no": "No.00727"
+    "zukan_no": "No.00728"
   },
   {
     "id": "5B10M0010",
@@ -1885,7 +1909,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00728"
+    "zukan_no": "No.00729"
   },
   {
     "id": "5B10M0011",
@@ -1905,7 +1929,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "2000年8月26日",
-    "zukan_no": "No.00729"
+    "zukan_no": "No.00730"
   },
   {
     "id": "5B10M0012",
@@ -1934,7 +1958,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00730"
+    "zukan_no": "No.00731"
   },
   {
     "id": "5B10M0013",
@@ -1954,7 +1978,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "2015年8月27日",
-    "zukan_no": "No.00731"
+    "zukan_no": "No.00732"
   },
   {
     "id": "5B10M0014",
@@ -1977,7 +2001,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00732"
+    "zukan_no": "No.00733"
   },
   {
     "id": "5B10M0015",
@@ -1995,7 +2019,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "2026年12月3日",
-    "zukan_no": "No.00733"
+    "zukan_no": "No.00734"
   },
   {
     "id": "5B10M0016",
@@ -2024,7 +2048,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "2009年7月11日",
-    "zukan_no": "No.00734"
+    "zukan_no": "No.00735"
   },
   {
     "id": "6A10M0001",
@@ -2097,7 +2121,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "1986年5月27日",
-    "zukan_no": "No.00842"
+    "zukan_no": "No.00843"
   },
   {
     "id": "6A10M0002",
@@ -2120,7 +2144,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "2000年12月8日",
-    "zukan_no": "No.00843"
+    "zukan_no": "No.00844"
   },
   {
     "id": "6A10M0003",
@@ -2144,7 +2168,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "2017年7月29日",
-    "zukan_no": "No.00844"
+    "zukan_no": "No.00845"
   },
   {
     "id": "6A10M0004",
@@ -2186,7 +2210,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "1992年9月27日",
-    "zukan_no": "No.00845"
+    "zukan_no": "No.00846"
   },
   {
     "id": "6A10M0005",
@@ -2207,7 +2231,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "2000年12月8日",
-    "zukan_no": "No.00846"
+    "zukan_no": "No.00847"
   },
   {
     "id": "6A10M0006",
@@ -2228,7 +2252,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "2009年7月11日",
-    "zukan_no": "No.00847"
+    "zukan_no": "No.00848"
   },
   {
     "id": "7S10M0001",
@@ -2268,7 +2292,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00922"
+    "zukan_no": "No.00923"
   },
   {
     "id": "7S10M0002",
@@ -2291,7 +2315,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "1993年12月18日",
-    "zukan_no": "No.00923"
+    "zukan_no": "No.00924"
   },
   {
     "id": "7S10M0003",
@@ -2330,7 +2354,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00924"
+    "zukan_no": "No.00925"
   },
   {
     "id": "7S10M0004",
@@ -2356,7 +2380,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "2017年7月29日",
-    "zukan_no": "No.00925"
+    "zukan_no": "No.00926"
   },
   {
     "id": "7S10M0004-1",
@@ -2375,7 +2399,7 @@
     "main_family": "物質系",
     "sub_family": "ハロウィン",
     "release_date": "2021年10月22日",
-    "zukan_no": "No.00926"
+    "zukan_no": "No.00927"
   },
   {
     "id": "7S10M0005",
@@ -2404,7 +2428,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "1995年12月9日",
-    "zukan_no": "No.00927"
+    "zukan_no": "No.00928"
   },
   {
     "id": "8SS10M0001",
@@ -2427,7 +2451,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "2017年7月29日",
-    "zukan_no": "No.00974"
+    "zukan_no": "No.00975"
   },
   {
     "id": "8SS10M0002",
@@ -2463,7 +2487,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "2004年11月27日",
-    "zukan_no": "No.00975"
+    "zukan_no": "No.00976"
   },
   {
     "id": "CPM-QSR_YS10M0001",
@@ -2484,7 +2508,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "2026年7月1日",
-    "zukan_no": "No.01092"
+    "zukan_no": "No.01093"
   },
   {
     "id": "CPM-QSR_YS10M0002",
@@ -2505,6 +2529,6 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "2026年7月1日",
-    "zukan_no": "No.01093"
+    "zukan_no": "No.01094"
   }
 ]
