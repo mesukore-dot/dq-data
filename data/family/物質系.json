@@ -2490,6 +2490,42 @@
     "zukan_no": "No.00976"
   },
   {
+    "id": "8SS10M0003",
+    "name": "鉄鬼軍王キラゴルド",
+    "furigana": "てっきぐんおうきらごるど",
+    "page_url": "https://dqfan527.xsrv.jp/2024/06/14/gyldygga/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/鉄鬼軍王キラゴルド.webp",
+    "search_keywords": [
+      "gyldygga",
+      "六軍王",
+      "ボス",
+      "ゴールデン・黄金",
+      "水瀬いのり",
+      "みなせいのり",
+      "まや",
+      "マヤ",
+      "公式イラストあり"
+    ],
+    "first_appearance": "DQ11",
+    "appearances": [
+      "DQ10",
+      "DQ11",
+      "DQM2_SP",
+      "DQM4",
+      "DQBS",
+      "XB",
+      "DQMSL",
+      "STAR",
+      "RIV",
+      "TACT",
+      "KSKS"
+    ],
+    "main_family": "物質系",
+    "sub_family": "-",
+    "release_date": "2017年7月29日",
+    "zukan_no": "No.00977"
+  },
+  {
     "id": "CPM-QSR_YS10M0001",
     "name": "ギュウレム",
     "furigana": "ぎゅうれむ",
@@ -2508,7 +2544,7 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "2026年7月1日",
-    "zukan_no": "No.01093"
+    "zukan_no": "No.01094"
   },
   {
     "id": "CPM-QSR_YS10M0002",
@@ -2529,6 +2565,6 @@
     "main_family": "物質系",
     "sub_family": "-",
     "release_date": "2026年7月1日",
-    "zukan_no": "No.01094"
+    "zukan_no": "No.01095"
   }
 ]
