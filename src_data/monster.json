@@ -38,6 +38,30 @@
     "related_characters": []
   },
   {
+    "id": "8SS10M0003",
+    "name": "鉄鬼軍王キラゴルド",
+    "furigana": "てっきぐんおうきらごるど",
+    "english_name": "gyldygga",
+    "page_url": "https://dqfan527.xsrv.jp/2024/06/14/gyldygga/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/鉄鬼軍王キラゴルド.webp",
+    "monster_family": "獣魔ローガスト族",
+    "search_keywords": ["gyldygga","六軍王","ボス","水瀬いのり","みなせいのり","まや","マヤ","公式イラストあり"],
+    "first_appearance": "DQ11",
+    "appearances": [
+      "DQ10","DQ11",
+      "DQM2_SP","DQM4",
+      "DQBS","XB",
+      "DQMSL","STAR","RIV","TACT","KSKS"
+    ],
+    "main_family": "物質系",
+    "sub_family": "-",
+    "other_families": [],
+    "release_date": "2017年7月29日",
+    "voice_actor": "水瀬いのり",
+    "related_items": [],
+    "related_characters": []
+  },
+  {
     "id": "3D10M0012",
     "name": "シーゴーレム",
     "furigana": "しーごーれむ",
