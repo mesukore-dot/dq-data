@@ -38,6 +38,28 @@
     "related_characters": []
   },
   {
+    "id": "3D10M0012",
+    "name": "シーゴーレム",
+    "furigana": "しーごーれむ",
+    "english_name": "Coralossus",
+    "page_url": "https://dqfan527.xsrv.jp/2023/11/30/sea-golem/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/シーゴーレム.webp",
+    "monster_family": "シーゴーレム族",
+    "search_keywords": ["Coralossus","公式イラストあり"],
+    "first_appearance": "DQ11",
+    "appearances": [
+      "DQ11",
+      "DQM2_SP","DQM3","DQM4",
+      "STAR","RIV"
+    ],
+    "main_family": "物質系",
+    "sub_family": "-",
+    "other_families": [],
+    "release_date": "2017年7月29日",
+    "related_items": [],
+    "related_characters": []
+  },
+  {
     "id": "6A08D0005",
     "name": "はかいの神父",
     "furigana": "はかいのしんぷ",
