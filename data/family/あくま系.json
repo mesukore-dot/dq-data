@@ -175,26 +175,6 @@
     "zukan_no": "No.00203"
   },
   {
-    "id": "2E08D0003",
-    "name": "カタブーラ",
-    "furigana": "かたぶーら",
-    "page_url": "https://dqfan527.xsrv.jp/2025/11/03/katabu-ra/",
-    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/カタブーラ.webp",
-    "search_keywords": [
-      "Cadabra",
-      "ボス",
-      "公式イラスト待機中"
-    ],
-    "first_appearance": "DQ2_HD2D",
-    "appearances": [
-      "DQ2_HD2D"
-    ],
-    "main_family": "あくま系",
-    "sub_family": "-",
-    "release_date": "2025年10月30日",
-    "zukan_no": "No.00204"
-  },
-  {
     "id": "3D08D0001",
     "name": "シャーマン",
     "furigana": "しゃーまん",
@@ -227,7 +207,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1988年2月10日",
-    "zukan_no": "No.00371"
+    "zukan_no": "No.00370"
   },
   {
     "id": "3D08D0002",
@@ -249,7 +229,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00372"
+    "zukan_no": "No.00371"
   },
   {
     "id": "3D08D0003",
@@ -288,7 +268,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1990年2月11日",
-    "zukan_no": "No.00373"
+    "zukan_no": "No.00372"
   },
   {
     "id": "3D08D0004",
@@ -319,7 +299,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00374"
+    "zukan_no": "No.00373"
   },
   {
     "id": "3D08D0005",
@@ -359,7 +339,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00375"
+    "zukan_no": "No.00374"
   },
   {
     "id": "3D08D0006",
@@ -390,7 +370,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00376"
+    "zukan_no": "No.00375"
   },
   {
     "id": "3D08D0007",
@@ -427,7 +407,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "1987年1月26日",
-    "zukan_no": "No.00377"
+    "zukan_no": "No.00376"
   },
   {
     "id": "3D08D0008",
@@ -446,7 +426,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "2021年11月11日",
-    "zukan_no": "No.00378"
+    "zukan_no": "No.00377"
   },
   {
     "id": "3D08D0009",
@@ -466,7 +446,7 @@
     "main_family": "あくま系",
     "sub_family": "-",
     "release_date": "2025年10月30日",
-    "zukan_no": "No.00379"
+    "zukan_no": "No.00378"
   },
   {
     "id": "3D08D0010",
@@ -476,6 +456,26 @@
     "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/デビルマンボ.webp",
     "search_keywords": [
       "Disco Demon",
+      "ボス",
+      "公式イラスト待機中"
+    ],
+    "first_appearance": "DQ2_HD2D",
+    "appearances": [
+      "DQ2_HD2D"
+    ],
+    "main_family": "あくま系",
+    "sub_family": "-",
+    "release_date": "2025年10月30日",
+    "zukan_no": "No.00379"
+  },
+  {
+    "id": "3D08D0011",
+    "name": "カタブーラ",
+    "furigana": "かたぶーら",
+    "page_url": "https://dqfan527.xsrv.jp/2025/11/03/katabu-ra/",
+    "image_url": "https://dqfan527.xsrv.jp/wp-content/uploads/2026/12/カタブーラ.webp",
+    "search_keywords": [
+      "Cadabra",
       "ボス",
       "公式イラスト待機中"
     ],
